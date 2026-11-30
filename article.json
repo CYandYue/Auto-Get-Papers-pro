@@ -1,5 +1,190 @@
 [
   {
+    "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+    "url": "http://arxiv.org/abs/2611.37955v1",
+    "arxiv_id": "2611.37955v1",
+    "authors": [
+      "Anqi Li",
+      "Yijia Weng",
+      "Yang You",
+      "Yining Hong",
+      "Leonidas Guibas"
+    ],
+    "published": "2026-11-27T18:59:52+00:00",
+    "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set. To facilitate belief updates, it pairs each hypothesis with a test action that would settle it and the outcome expected if it holds, and updates hypothesis weights by comparing these predictions against subsequent observations. To systematically test planning under heterogeneous uncertainty, we introduce DUET-Bench, a benchmark built on BEHAVIOR-1K with eight household task families, where the initial configuration, the goal interpretation, or an external process is uncertain. On DUET-Bench, BeliefAct achieves the highest overall success rate of 86.7%, the fewest rounds at 61.4 versus 65.3-71.7 for baselines, and the lowest interaction cost of 169.7 m. Under a tighter 60-round budget, it completes 75.0% of episodes versus 65.0-67.5% for all four baselines. Qualitative analysis finds that on dynamic tasks, round savings emerge after the robot first observes an external change, highlighting the role of evidence-driven belief revision. It also transfers to two-agent Communicative Watch-and-Help, maintaining 100% completion with the fewest steps and shortest travel distance."
+  },
+  {
+    "title": "DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas",
+    "url": "http://arxiv.org/abs/2611.37914v1",
+    "arxiv_id": "2611.37914v1",
+    "authors": [
+      "Fan Zou",
+      "Elena Gallo",
+      "Tommaso Treu",
+      "Adriano Fontana",
+      "Guido Roberts-Borsani",
+      "Raunaq Singh Rai",
+      "Massimo Stiavelli",
+      "Giorgia Di Rosa",
+      "Daniel Gilman",
+      "Marco Lombardi",
+      "Piero Rosati",
+      "Paras Sharma",
+      "Ana Acebron",
+      "Lorenzo Bazzanini",
+      "Pietro Bergamini",
+      "Marusa Bradac",
+      "Antonello Calabro",
+      "Riccardo Caleno",
+      "Marco Castellano",
+      "Sunmyon Chon",
+      "Richard Ellis",
+      "Giovanni Gandolfi",
+      "Karl Glazebrook",
+      "Claudio Grillo",
+      "Matthew Malkan",
+      "Massimo Meneghetti",
+      "Matteo Messa",
+      "Takahiro Morishita",
+      "Themiya Nanayakkara",
+      "Evan Nunez-Cravin",
+      "Borja Perez-Diaz",
+      "Paola Santini",
+      "Raffaella Schneider",
+      "Michele Trenti",
+      "Eros Vanzella",
+      "Benedetta Vulcani",
+      "Tommaso Zana"
+    ],
+    "published": "2026-11-27T18:52:00+00:00",
+    "summary": "We investigate A2744-QSO1, a triply lensed little red dot at $z=7.04$, with new ultra-deep NIRSpec spectroscopy at $R\\sim1000$ from the Deep Amplified JWST Experiment (DAJE) and archival spectra. Accounting for the lensing time delays, microlensing and achromatic millilensing, we find no significant variability of the H$\u03b2$ and H$\u03b1$ equivalent widths in seven spectra spanning 2.8 rest-frame years. The variability reported earlier lies within the systematic uncertainties of the measurements, while our limits (15% in H$\u03b1$) still allow the $\\lesssim7\\%$ changes expected for an ordinary quasar. The Balmer line profiles reveal an intermediate-width H$\u03b1$ component (${\\rm FWHM}\\simeq700$ km s$^{-1}$), with no detected counterpart in H$\u03b2$, which likely arises outside the broad-line region. Once this component is excluded, broad H$\u03b2$ and H$\u03b1$ have comparable widths (${\\rm FWHM}\\simeq2000$ km s$^{-1}$) and imply a black hole mass of $10^{6.7}$-$10^{7.3}$ $M_\\odot$. Within the 0.4 dex scatter of single-epoch estimators, this mass agrees with the dynamical estimate of $10^{7.7\\pm0.3}$ $M_\\odot$, as expected if the lines are broadened by gravity rather than by electron scattering. We detect narrow He I $\\lambda5876$; its ratio to narrow H$\u03b2$ is several times the recombination value, requiring very dense gas ($n_e\\gtrsim10^{9}$ cm$^{-3}$) with a small velocity dispersion, outside the broad-line region. The broad Balmer decrement implies either 1.5-3 magnitudes of visual extinction or gas denser than $10^{8.5}$ cm$^{-3}$. Photoionization models of the narrow lines yield $12+\\log({\\rm O/H})=$6.0-7.1 (0.2-3% of the solar value), at which little dust is expected to form. These results point to a massive black hole enshrouded in dense, metal-poor gas."
+  },
+  {
+    "title": "Bayesian reconstruction of pixelated generalized parton distributions",
+    "url": "http://arxiv.org/abs/2611.37868v1",
+    "arxiv_id": "2611.37868v1",
+    "authors": [
+      "Zhite Yu",
+      "Marco Zaccheddu",
+      "W. Melnitchouk",
+      "Jian-Wei Qiu",
+      "Nobuo Sato"
+    ],
+    "published": "2026-11-27T18:24:28+00:00",
+    "summary": "Extracting generalized parton distributions (GPDs) from hard exclusive processes with their full dependence on the parton momentum fraction $x$, skewness $\u03be$, and four-momentum transfer squared~$t$, is an important but nontrivial task. We represent GPDs by pixels on an $(x, \u03be, t)$ grid, interpolated with finite elements, to turn their extraction into an exactly solvable linear Bayesian inference problem without parametric bias, having only to specify a prior. Among the observables tested, the nonscaling integrals of two specific exclusive processes ($\u03b3\u03b3$ mesoproduction and $\u03b3\u03c0$ photoproduction) provide the strongest constraints, although the GPDs themselves are never uniquely determined within controlled pointwise uncertainties. However, even when the GPDs are not constrained, one can still interpret existing exclusive scattering data through collinear GPD factorization and make predictions for other hard scattering processes that can be measured in future."
+  },
+  {
+    "title": "CiPAL: Scaling Probabilistic Learning Under Algebraic Constraints",
+    "url": "http://arxiv.org/abs/2611.37861v1",
+    "arxiv_id": "2611.37861v1",
+    "authors": [
+      "Leander Kurscheidt",
+      "Antonio Vergari"
+    ],
+    "published": "2026-11-27T18:18:17+00:00",
+    "summary": "Machine learning models often treat predictions as unconstrained points, although real outputs must satisfy semantic constraints: trajectories should avoid obstacles, physical quantities obey laws, and engineering designs must be feasible. To represent predictive uncertainty while respecting constraints, probabilistic algebraic layers compositionally combines unconstrained probabilistic predictions with domain-specific algebraic constraints, restricting their support to outputs that satisfy these constraints. However, exact normalization becomes inefficient as dimensionality grows. To overcome this limitation, we design a new family of plug-and-play differentiable prediction layers, CiPAL, that exploit structure common in real-world constrained problems: constraints often involve only subsets of variables; their feasibility boundaries are usually spatially localized; as well as data, requiring to deal with constraints in an adaptive way. We showcase CiPAL on real-world applications in trajectory prediction and optical engineering, where it outperforms existing methods in both log-likelihood and point-prediction metrics, while guaranteeing the satisfaction of the constraints."
+  },
+  {
+    "title": "The Pristine Inner Galaxy Survey (PIGS) XII: Photometric data release and follow-up strategy for 4MOST",
+    "url": "http://arxiv.org/abs/2611.37794v1",
+    "arxiv_id": "2611.37794v1",
+    "authors": [
+      "Anke Ardern-Arentsen",
+      "Nicolas F. Martin",
+      "Else Starkenburg",
+      "Zhen Yuan",
+      "Aleksandra Isajeva",
+      "Cristina Chiappini",
+      "Ivan Minchev",
+      "S\u00e9bastien Fabbro",
+      "Vanessa Hill",
+      "Pascale Jablonka",
+      "Georges Kordopatis",
+      "Julio F. Navarro",
+      "Rub\u00e9n S\u00e1nchez-Janssen",
+      "Akshara Viswanathan",
+      "Sara Vitali"
+    ],
+    "published": "2026-11-27T17:26:01+00:00",
+    "summary": "Metal-poor stars in the inner Galaxy are ancient probes of the early Milky Way. We present the photometric data release of the Pristine Inner Galaxy Survey (PIGS), designed to identify metal-poor stars in this region. PIGS is based on CFHT/MegaCam CaHK imaging over 340 deg^2 toward the Galactic bulge and the Sagittarius dwarf galaxy, and has been reprocessed and calibrated to the scale of the main Pristine survey. We release the CaHK photometry for 55 million stars in both PIGS and Gaia DR3, with typical CaHK uncertainties < 0.1 mag for G < 19.5, and photometric metallicities for ~36 million stars, of which ~11 million pass basic quality cuts. A comparison with spectroscopic metallicities shows that an empirical extinction rescaling is required to minimise photometric metallicity-extinction trends. After this correction, there is a good correlation between spectroscopic and photometric metallicities, with a systematic offset of ~0.35 dex and a dispersion increasing from ~0.2 dex for E(B-V) < 0.35 to 0.3-0.45 dex for E(B-V) up to 0.6-0.8. Over 1.2 million stars with G < 17 pass our stricter quality criteria, with ~20%, 1.4% and 0.04% having [Fe/H]_phot < -1, -2, and -3, respectively (after the 0.35 dex correction). Using high-resolution spectra of extremely metal-poor stars, we assess the potential effect of interstellar Ca H&K on PIGS photometric metallicities and find typical metallicity biases of ~0.05 dex, reaching ~0.2 dex in the strongest case. We present the strategy for the 4MOST 4MIDABLE-LR/VMP_PIGS sub-survey, which will result in R ~ 6,500 spectroscopy for ~20,000 inner-Galaxy stars with [Fe/H]_phot < -1.75. This dataset will enable unique chemo-dynamical studies of the ancient inner Milky Way."
+  },
+  {
+    "title": "Beyond two jets: recovering the CP information of QCD radiation in gluon-fusion $H\\to\u03b3\u03b3$ with matrix-element and transformer-learned observables",
+    "url": "http://arxiv.org/abs/2611.37733v1",
+    "arxiv_id": "2611.37733v1",
+    "authors": [
+      "Pratik Kafle",
+      "Kirtimaan Mohan",
+      "Marcel Yanez",
+      "Nityaansh Parekh",
+      "Joey Huston",
+      "Keping Xie"
+    ],
+    "published": "2026-11-27T16:46:34+00:00",
+    "summary": "Violation of charge-parity (CP) symmetry in the Higgs-top interaction leaves an imprint on the jets produced together with the Higgs boson. Parity-odd observables built from the jet momenta isolate the interference between the CP-even ($a_t$) and CP-odd ($b_t$) Higgs-gluon couplings. Existing experimental analyses build such observables from a two-jet system, typically the two jets with the highest transverse momentum. About a third of the selected signal events, however, contain a third reconstructed jet. This raises the question of how much CP information is lost when multijet events are reduced to a two-jet description, which we answer with the Fisher information on $b_t$ in $H\\to\u03b3\u03b3$ plus jets production at $\\sqrt{s}=13.6$ TeV. In events with a third hard parton, the two-jet optimal observables evaluated with the two leading jets retain only 41% of the information available in the hard process, and 27% when evaluated on reconstructed jets. We recover part of this information with observables that also use the additional jets: an analytic observable based on the matrix element for Higgs boson production with three jets, and learned observables from two transformer networks, a Particle Transformer and the Lorentz-equivariant L-GATr. In a realistic analysis with backgrounds and systematic uncertainties, the expected 68% CL half-width on $b_t$ at 300 fb$^{-1}$ is 0.263 with the two leading jets, 0.241 with all jets grouped into two, 0.227 with the analytic observable and 0.210 with the learned observables. An analysis based on the two leading jets would therefore need about 56% more integrated luminosity to match the learned observables. Pileup widens the intervals of the optimal and learned observables by 33-36% but leaves their ordering unchanged."
+  },
+  {
+    "title": "Disagreeing for All the Wrong Reasons",
+    "url": "http://arxiv.org/abs/2611.37730v1",
+    "arxiv_id": "2611.37730v1",
+    "authors": [
+      "Carlos Bernardino",
+      "Joao Tiago Aparicio"
+    ],
+    "published": "2026-11-27T16:44:58+00:00",
+    "summary": "Reviewers can inspect only a small fraction of a classifier's decisions, so a useful uncertainty score must bring its errors to the front of the queue. An ensemble offers two signals for this task, the entropy of its mean prediction and disagreement among its members. We compare them with the classifier's labels held fixed. In a two-regime Gaussian logit model, member scatter can help identify errors when its variance differs between regimes. The main result bounds the change in conditional error probability attributable to scatter by a quantity proportional to the inverse of ensemble size. More members can therefore make the regime easier to distinguish while reducing the extra error information it provides. This result concerns classification by the mean logit. Separately, simulations using mean probabilities cover ensembles of 3 to 50 members, five scatter ratios and 200 repeated studies per setting. At a 10\\% review budget, disagreement alone captures 13 to 65 percentage points fewer errors than entropy. A score derived from the mean-logit posterior gains at most 3.7 points; it is a comparator, not an optimal bound for the simulated classifier. These findings explain one reason why a clearer disagreement signal need not produce a better review queue."
+  },
+  {
+    "title": "PET-GeoM: Exact determination of two-photon geometric efficiency for arbitrary source positions in cylindrical PET scanners",
+    "url": "http://arxiv.org/abs/2611.37729v1",
+    "arxiv_id": "2611.37729v1",
+    "authors": [
+      "Wojciech Zdeb",
+      "Mateusz Ba\u0142a",
+      "Beatrix C. Hiesmayr",
+      "Konrad Klimaszewski",
+      "Micha\u0142 Obara",
+      "Lech Raczy\u0144ski",
+      "Roman Y. Shopa",
+      "Wojciech Krzemien"
+    ],
+    "published": "2026-11-27T16:44:44+00:00",
+    "summary": "The sensitivity of a positron emission tomography (PET) scanner depends on the source position, yet closed-form results for the two-photon geometric efficiency exist only on the scanner axis, and the off-centre behaviour remains debated. We present PET-GeoM, an exact method for the two-photon geometric efficiency at an arbitrary source position. For a cylindrical scanner, the resulting surface integral reduces analytically to a one-dimensional integral. The method, released as an open-source Python library, was validated against a geometric Monte Carlo (MC) model, compared with GATE simulations and an independent exact model, and applied to point and line sources and to organ-like regions in four clinical scanner geometries. PET-GeoM agrees with the MC reference within its statistical uncertainty and with the independent exact model to $5\\times10^{-9}$, at about 50 $\u03bc$s per evaluation. For a point source, the efficiency depends jointly on the transaxial and axial position: in the central plane it decreases with transaxial offset, by 12% at 10 cm for a scanner with the dimensions of the Philips Vereos. The reported increase for line sources is due to axial averaging. For organ-like regions, the sign of the change depends on the fraction of the axial field-of-view (AFOV) they cover. For a line source spanning the AFOV, geometry alone predicts an increase of only 0.6-1.7% at the NEMA 10 cm offset, comparable to detector effects. Approximations based on the nearer end cap hold only inside two cones spanned by the end-cap rims and the scanner centre, i.e. in one-third of the scanner volume. A transaxial offset therefore does not in general increase sensitivity."
+  },
+  {
+    "title": "SCF-NIO: Temporal Neural Inertial Odometry in a Shared Canonical Frame",
+    "url": "http://arxiv.org/abs/2611.37687v1",
+    "arxiv_id": "2611.37687v1",
+    "authors": [
+      "Qizhi Guo",
+      "Defu Lin",
+      "Shaoming He"
+    ],
+    "published": "2026-11-27T16:16:15+00:00",
+    "summary": "Inertial measurement units (IMUs) offer low cost motion tracking, yet pure inertial integration suffers from rapid trajectory drift. Neural inertial odometry reduces this drift with learned displacement priors. However, inconsistent motion representations can limit temporal displacement estimation, reducing the quality of the resulting priors. To address this, we present Shared Canonical Frame Neural Inertial Odometry (SCF-NIO), which incorporates temporal displacement priors into inertial state estimation. An equivariant frame network expresses IMU measurement sequences in a shared canonical frame, providing a consistent representation across windows. A temporal network uses this representation to estimate displacement and its uncertainty. The resulting displacement priors are fused with inertial propagation in an error state Kalman filter. Evaluations on TLIO and OxIOD show lower mean absolute trajectory error than three neural inertial baselines. Relative to TLIO, SCF-NIO reduces this error by 22.9% and 17.5% on the respective datasets."
+  },
+  {
+    "title": "Population Mixture Modeling of the Small Magellanic Cloud",
+    "url": "http://arxiv.org/abs/2611.37681v1",
+    "arxiv_id": "2611.37681v1",
+    "authors": [
+      "Andr\u00e9s Almeida",
+      "Steven R. Majewski",
+      "Sten Hasselquist",
+      "Claire E. Murray",
+      "Slater Oden",
+      "David L. Nidever",
+      "Vedant Chandra",
+      "Maria-Rosa L. Cioni",
+      "Xiaowei Ou",
+      "Bruno Dias",
+      "Danny Horta",
+      "Dhanesh Krishnarao"
+    ],
+    "published": "2026-11-27T16:15:02+00:00",
+    "summary": "The Small Magellanic Cloud (SMC), strongly disturbed by its interaction with the Large Magellanic Cloud (LMC), has a large line-of-sight depth that has often been interpreted as the manifestation of a single, highly inclined body. We test this hypothesis with 8,683 red giants from the SDSS-V Magellanic Genesis Survey, combining line-of-sight velocities and APOGEE-calibrated metallicities from optical spectra with Gaia DR3 proper motions. A Gaussian mixture model fitted to these observables alone, accounting for each star's uncertainties, favors four components with distinct, overlapping spatial distributions; we characterize them with distances from the tip of the red giant branch, kinematics, APOGEE abundances, and isochrone fits. A Foreground Component lies at a distance of 50.3 +/- 1.0 kpc, in front of the inner body, as a thin sheet. It has the metallicity and red giant branch of the inner SMC but moves at least 33 km/s relative to SMC Halo Candidate stars at the same positions, consistent with inner-SMC material pulled out on the LMC-facing side. The inner body divides into western and eastern components with similar metallicities, distances, and red giant branches but different mean motions, i.e., either two overlapping populations or one body in two kinematical states. Both have line-of-sight velocity gradients pointing away from the LMC, and neither shows detectable sky-plane rotation (<~5-8 km/s). A Halo Candidate, the most metal-poor, dynamically hottest, most extended, and oldest component, surrounds the others. Part of the SMC's depth is thus attributable to a superposition of populations in different kinematical states."
+  },
+  {
     "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
     "url": "http://arxiv.org/abs/2611.34928v1",
     "arxiv_id": "2611.34928v1",
