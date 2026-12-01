@@ -1,5 +1,141 @@
 [
   {
+    "title": "Variance-weighted measurement planning and rank-aware adaptive precision for quantum subspace eigensolvers",
+    "url": "http://arxiv.org/abs/2611.39733v1",
+    "arxiv_id": "2611.39733v1",
+    "authors": [
+      "Ginanjar Utama",
+      "Hermawan Kresno Dipojono"
+    ],
+    "published": "2026-11-29T14:55:02+00:00",
+    "summary": "Quantum subspace eigensolvers must control the joint sampling uncertainty of the projected Hamiltonian and overlap, not merely the number of measurement settings. We integrate variance-weighted commuting-Pauli grouping, independent paid-pilot Ritz replanning, and per-setting entangling-gate limits with a density-free, rank-aware adaptive precision controller. A preregistered study comprises \\wpTotalAcq{} acquisitions and \\wpTotalShotsB{} billion simulated physical shots on fixed eight- and ten-qubit molecular banks. Weighted sorted insertion meets the declared shot-cost and reliability criteria in \\wpPoneaPassCount{}/\\wpPoneaTotalCount{} matched-block comparisons, requiring \\wpPoneaSpeedupMin{}--\\wpPoneaSpeedupMax{} times fewer mean shots in the passing cells; the remaining cell ties on the discrete acquisition grid, so the global criterion fails. Paid-pilot replanning helps BeH\\(_2\\), but on LiH qubit-wise commuting (QWC) readout is cheaper than fully commuting readout, illustrating the limitations of state-independent variance proxies. Both weighted two-qubit-block arms meet the rank-stress criterion on stretched LiH, with no reduced-rank stops. An optional bootstrap-width guard instead incurs \\wpWidthMeanRatioMin{}--\\wpWidthMeanRatioMax{} times the mean shots, including \\wpExhausted{} exhaustions. Tight noise gating meets all \\wpPthreePassCount{}/\\wpPthreeTotalCount{} relative two-qubit-noise criteria, but does not ensure absolute accuracy: the combined readout-noise regime produces \\wpScFullBiasMin{}--\\wpScFullBiasMax{}~mHa systematic bias in all arms, including QWC. These are simulations with fixed-bank energy targets, not hardware demonstrations or quantum advantage claims."
+  },
+  {
+    "title": "Boosting Knowledge Diversity, Accuracy, and Stability via Tri-Enhanced Distillation for Domain Continual Medical Image Segmentation",
+    "url": "http://arxiv.org/abs/2611.39690v1",
+    "arxiv_id": "2611.39690v1",
+    "authors": [
+      "Zhanshi Zhu",
+      "Xinghua Ma",
+      "Wei Wang",
+      "Suyu Dong",
+      "Kuanquan Wang",
+      "Lianming Wu",
+      "Gongning Luo",
+      "Guohua Wang",
+      "Shuo Li"
+    ],
+    "published": "2026-11-29T14:09:10+00:00",
+    "summary": "Domain continual medical image segmentation plays a crucial role in clinical settings. This approach enables segmentation models to continually learn from a sequential data stream across multiple domains. However, it faces the challenge of catastrophic forgetting. Existing methods based on knowledge distillation show potential to address this challenge via a three-stage process: distillation, transfer, and fusion. Yet, each stage presents its unique issues that, collectively, amplify the problem of catastrophic forgetting. To address these issues at each stage, we propose a tri-enhanced distillation framework. (1) Stochastic Knowledge Augmentation reduces redundancy in knowledge, thereby increasing both the diversity and volume of knowledge derived from the old network. (2) Adaptive Knowledge Transfer selectively captures critical information from the old knowledge, facilitating a more accurate knowledge transfer. (3) Global Uncertainty-Guided Fusion introduces a global uncertainty view of the dataset to fuse the old and new knowledge with reduced bias, promoting a more stable knowledge fusion. Our experimental results not only validate the feasibility of our approach, but also demonstrate its superior performance compared to state-of-the-art methods. We suggest that our innovative tri-enhanced distillation framework may establish a robust benchmark for domain continual medical image segmentation. The source code is publicly available at: https://github.com/PerceptionComputingLab/TED_DCMIS ."
+  },
+  {
+    "title": "Cosmic rays in photodissociation regions I: Sensitivity of cosmic ray ionization rate calibrators",
+    "url": "http://arxiv.org/abs/2611.39574v1",
+    "arxiv_id": "2611.39574v1",
+    "authors": [
+      "Theodoros Topkaras",
+      "Volker Ossenkopf-Okada",
+      "Markus R\u00f6llig",
+      "Thomas G. Bisbas",
+      "Brandt Gaches",
+      "Aditi Sinha"
+    ],
+    "published": "2026-11-29T11:47:50+00:00",
+    "summary": "Low-energy cosmic rays (CRs) are a key ingredient of photodissociation regions (PDRs), shaping their chemistry and thermodynamics. We investigate how species correlate with the cosmic-ray ionization rate ($\u03b6_{\\rm CR}$) across environments, and quantify the impact of CR attenuation on common CR tracers. Using KOSMA-$\u03c4$ with a power-law attenuation of $\u03b6_{\\rm CR}$ and a UMIST22-based network of 202 species (including ices), we computed a constant-mass grid for 100 M$_\\odot$ clumps spanning $n_{\\rm tot}=10-10^6$ cm$^{-3}$, $\u03c7_0=1-10^5$ (Draine units) and $\u03b6_{\\rm CR}=10^{-18}-10^{-13}$ s$^{-1}$, quantified attenuation as an equivalent $\u03b6_{\\rm CR}$ shift $\u0394$, and measured the CR versus far-ultraviolet (FUV) sensitivity per species. CR heating exceeds photoelectric heating at low $\u03c7_0$ and high $\u03b6_{\\rm CR}$; with attenuation, this transition moves to $\u03b6_{\\rm CR}$ values $\\sim$1 dex higher. CR sensitivity depends strongly on environment: H$_3^+$ is CR-dominated over $\\sim$90\\% of the ($\u03c7_0$, $\u03b6_{\\rm CR}$) plane at $n_{\\rm tot}=10^5$ cm$^{-3}$ but only $\\sim$47\\% at $10^3$ cm$^{-3}$. HCO$^+$ traces $\u03b6_{\\rm CR}$ for $\u03c7_0\\lesssim10^3$ and N$_2$H$^+$ only for $\u03c7_0\\lesssim10^2$, while CO and C are insensitive to $\u03b6_{\\rm CR}$. Attenuation shifts the CR-dominated regime by $\\sim$0.1-1 dex, most strongly at low $\u03b6_{\\rm CR}$ and for species formed in the shielded interior. Single-species $\u03b6_{\\rm CR}$ estimates thus carry a systematic error from CR attenuation and an uncertainty from an FUV-CR degeneracy. In dense, shielded gas where H$_3^+$, HCO$^+$ and N$_2$H$^+$ are CR-dominated, constant-CR models measure the local attenuated rate, a factor $\\sim$2-5 below the incident one. The degeneracy matters most in lower-density, FUV-exposed gas, where a 1 dex uncertainty in $\u03c7_0$ adds $\\sim$0.4 dex to the inferred $\u03b6_{\\rm CR}$."
+  },
+  {
+    "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+    "url": "http://arxiv.org/abs/2611.39488v1",
+    "arxiv_id": "2611.39488v1",
+    "authors": [
+      "Jeahun Sung",
+      "Seungho Choi",
+      "Taekyung Kim",
+      "Jihyong Oh"
+    ],
+    "published": "2026-11-29T09:28:28+00:00",
+    "summary": "Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, requiring both physical updates and state preservation. To this end, we propose DOMINO, a training-free, cause-and-effect-aware graph-based agent for physically plausible multi-turn image editing. Our framework consists of two stages: cause-and-effect-aware planning (Stage 1) and physically plausible image editing (Stage 2). In Stage 1, Weaver builds a scene graph of physical states and interactions to support reasoning about physical consequences. Using this graph, Forecaster infers these consequences and constructs an editing plan specifying which attributes to update or preserve. Sentinel reviews the plan for physical plausibility and conflicts between update and preservation requirements, providing feedback for refinement. In Stage 2, Consequence-to-Region Attention (CRA) translates the reviewed plan into spatial guidance for a frozen editor. Each edited image provides the scene state for planning the next turn. We further construct DOMINO-Bench, a real-world benchmark comprising 151 editing sequences with single- and mixed-physics scenarios. It uses photographed outcomes to evaluate physical consequences and cause-and-effect continuity, testing how earlier changes affect later outcomes. Together, the framework and benchmark connect physical reasoning, spatial edit control, and real-world evaluation of state consistency across successive edits."
+  },
+  {
+    "title": "FoundationCov: Making Geometric Foundation Models Probabilistic with Predictive Covariances",
+    "url": "http://arxiv.org/abs/2611.39478v1",
+    "arxiv_id": "2611.39478v1",
+    "authors": [
+      "Ruogu Li",
+      "Xiang Fei",
+      "Jiting Cai",
+      "Hyeokjoon Kwon",
+      "Yutian Chen",
+      "Yuchen Zhang",
+      "Sebastian Scherer",
+      "Wenshan Wang"
+    ],
+    "published": "2026-11-29T09:16:58+00:00",
+    "summary": "Feed-forward geometric foundation models demonstrate remarkable capabilities in recovering 3D scene geometry and camera poses from a sequence of images. However, despite their impressive accuracy, these models typically provide deterministic predictions with limited characterization of their uncertainty, making it difficult to reliably incorporate their outputs into downstream geometric estimation and sensor fusion pipelines. In this work, we introduce FoundationCov, a general covariance prediction framework for feed-forward geometric foundation models that jointly estimates dense pixelwise depth uncertainty, full 6-DoF relative pose covariance, and camera intrinsics covariance. Extensive experiments demonstrate that FoundationCov produces covariances that reflect the observed errors on unseen datasets without test-time calibration and improves downstream performance in uncertainty-aware multi-view reconstruction and visual-inertial estimation. Our work takes a step toward transforming feed-forward geometric foundation models from standalone reconstruction systems into probabilistic measurement providers for downstream 3D perception and estimation. Our code and model checkpoints will be publicly available."
+  },
+  {
+    "title": "Plausible but Ungrounded: Etiology, Detection, and Verification Limits of LLM Hallucination",
+    "url": "http://arxiv.org/abs/2611.39468v1",
+    "arxiv_id": "2611.39468v1",
+    "authors": [
+      "Hillsea Rana",
+      "Amit Bhola",
+      "Piyush Singh",
+      "Yash Kumar"
+    ],
+    "published": "2026-11-29T09:02:12+00:00",
+    "summary": "Large language models (LLMs) write fluently on almost any topic, and that fluency is what makes their mistakes dangerous: hallucinated content reads as convincingly as correct content, and users often cannot tell the difference. This review explains why LLMs hallucinate and how such errors can be caught. The paper first brings together different taxonomies into a multidimensional framework that incorporates perspectives based on sources (both intrinsic and extrinsic), factuality, and faithfulness, along with some finer aspects such as FRANK, HILT, orientation, modality, and severity. It subsequently describes the origins of hallucination like noisy training data, static parametric knowledge, objectives that prefer likelihood and usefulness, variance in prompts, errors in retrieval, and low visual grounding in multimodal models, and explains its aggravation through such specific areas as medicine, programming, and spatial planning. Additionally, it compares the characteristics of different detection methods, starting from human judgment and reference-based NLI approaches to claim verification, token and semantic entropy, self-consistency, LLM-as-a-Judge, and specialized multimodal detection techniques. Finally, the paper identifies five major research gaps: hallucination origin attribution, calibrated uncertainty, generalization across domains and tasks, multilingual and multimodal robustness, and the reliability of verification methods. Researchers and practitioners building or deploying trustworthy LLM systems will find a map of what is known, what each detector can and cannot see, and what remains unsolved."
+  },
+  {
+    "title": "Observing the First Supermassive Black Holes with JWST",
+    "url": "http://arxiv.org/abs/2611.39430v1",
+    "arxiv_id": "2611.39430v1",
+    "authors": [
+      "Hyun Song",
+      "Junehyoung Jeon",
+      "Anthony Taylor",
+      "Volker Bromm"
+    ],
+    "published": "2026-11-29T07:46:53+00:00",
+    "summary": "Observing the first generation of supermassive black holes (SMBHs) is essential for understanding their origin and early evolution. The James Webb Space Telescope (JWST) has extended the observational frontier to earlier cosmic epochs than ever before. In this work, we investigate the redshift horizon out to which JWST can detect SMBHs under several representative scenarios. We determine this horizon using two criteria: the minimum SMBH mass required to exceed the JWST sensitivity, and the maximum mass estimated under each seeding and growth scenario. We explore three scenarios for SMBH evolution: (1) a feedback-regulated model, (2) a light seed (LS) scenario with continuous super-Eddington accretion, and (3) a direct-collapse black hole (DCBH) scenario with Eddington-limited accretion. We find that the feedback-regulated model predicts a redshift horizon of $z\\sim7$, already exceeded by several observed high-redshift SMBH candidates, but consistent with previous studies suggesting that this model cannot explain early SMBH growth. The LS and DCBH scenarios yield redshift horizons of $z\\sim15$ and $z\\sim17$, respectively, indicating that JWST may probe SMBHs at substantially earlier times, thus extending the current frontier. We further show that spectroscopic confirmation of SMBHs up to $z\\sim16$ may be feasible through [N V] detection with NIRSpec in $\\sim100\\,\\mathrm{hr}$ exposures, or through GN-z11-like spectroscopic diagnostics with longer integration times. Although significant uncertainties remain in the formation and early growth of seed black holes, future SMBH observations at the predicted redshift horizons may serve to distinguish SMBH seeding scenarios."
+  },
+  {
+    "title": "Proximal Soil Mapping in Precision Agriculture: Problem Formulation, Grand Architecture, and Open Research Questions",
+    "url": "http://arxiv.org/abs/2611.39398v1",
+    "arxiv_id": "2611.39398v1",
+    "authors": [
+      "Yann-M\u00e9ric Sossou",
+      "Kanji Tanaka"
+    ],
+    "published": "2026-11-29T06:36:59+00:00",
+    "summary": "Acquiring high-resolution, spatially explicit soil information is essential for precision agriculture, yet a persistent measurement gap separates sparse, labor-intensive chemical assays from coarse overhead remote sensing. In this paper, we formalize Proximal Soil Mapping under unstructured outdoor conditions as an integrated scientific problem that couples continuous proximal RGB observations with sparse, asynchronous in-situ sensor measurements to infer spatial soil properties and predictive uncertainty. To realize this vision end-to-end, we propose a five-module system architecture centered on SOP Mapping--a standardized field operating and multimodal synchronization protocol--followed by foundation visual representation, uncertainty-aware prediction, geospatial interpolation, and agronomic decision support. We articulate four open research questions (RQ1-RQ4) governing optical observability limits, semantic artifact disentanglement, spatial generalization, and operational scalability. Finally, we ground this agenda in a prototype field deployment ($N = 242$ synchronized samples; Supplementary Material A) and a diagnostic sanity check (Supplementary Material B), verifying non-trivial visual-to-chemical signal recovery for Nitrogen (OOF $R^2 = 0.24$) while demonstrating substantial open research headroom for subsurface macronutrients and spatial mapping."
+  },
+  {
+    "title": "When Time Series Foundation Models Fail Under Cross-Channel Dependence",
+    "url": "http://arxiv.org/abs/2611.39397v1",
+    "arxiv_id": "2611.39397v1",
+    "authors": [
+      "Jinmyeong Choi",
+      "Jinkwan Jang",
+      "Seul Lee",
+      "Taesup Kim"
+    ],
+    "published": "2026-11-29T06:36:55+00:00",
+    "summary": "Multivariate time series foundation models (TSFMs) can access related series and covariates, but whether their forecasts reliably reflect the predictive value of cross-channel information remains unclear. We examine how TSFMs use cross-channel information through controlled synthetic experiments and real-world forecasting tasks. Our analysis covers cross-channel temporal relationships, dependence structures among observed channels, and the effects of known-future conditioning and covariate reliability. Useful cross-channel relationships are not consistently reflected in forecasts, while redundant or conditionally irrelevant inputs can still influence predictions. Statistical baselines fitted to the same observed contexts recover the relationships that the models underuse, indicating that these shortfalls reflect limited use of available information rather than its absence. On real-world tasks, conditioning on each model's own median covariate forecasts increases quantile loss and reduces interval coverage. Propagating covariate uncertainty recovers much of this loss, but not all. Together, these findings reveal model-dependent limitations in exploiting temporal dependencies, combining information across channels, and producing reliable forecasts under covariate uncertainty."
+  },
+  {
+    "title": "Optimal transport and risk measurement for order statistics",
+    "url": "http://arxiv.org/abs/2611.39372v1",
+    "arxiv_id": "2611.39372v1",
+    "authors": [
+      "Liyuan Lin",
+      "Liulei Sun",
+      "Ruodu Wang"
+    ],
+    "published": "2026-11-29T06:04:16+00:00",
+    "summary": "We study the optimal transport (OT) problem for a function of an order statistic of a risk portfolio, as well as the corresponding risk assessment problem under dependence uncertainty. They are special cases of multi-marginal OT and distorted OT problems. For the maximum, a tail counter-monotonic coupling and the comonotonic coupling give the largest and smallest laws in stochastic order, respectively. These couplings attain the distribution bounds at all thresholds and thus provide sharp upper and lower bounds for monotone OT costs and law-invariant and monotone risk measures, such as Value-at-Risk, Expected Shortfall, and the mean. The corresponding problems for general order statistics are more complicated. For arbitrary marginals, we derive sharp distribution bounds at each threshold and characterize when a single coupling attains that sharp bounds at every threshold simultaneously. These pointwise distribution bounds yield sharp Value-at-Risk bounds. For marginals with finite first moments, we further derive bounds for Expected Shortfall and the mean and characterize when the bounds are sharp. Finally, we highlight our theoretical results with a reserve capacity problem using flight disruption records from eight US airports."
+  },
+  {
     "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
     "url": "http://arxiv.org/abs/2611.37955v1",
     "arxiv_id": "2611.37955v1",
