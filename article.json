@@ -1,5 +1,129 @@
 [
   {
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "url": "http://arxiv.org/abs/2612.07980v1",
+    "arxiv_id": "2612.07980v1",
+    "authors": [
+      "Jaden Park",
+      "Yiqun Mei",
+      "Yong Jae Lee",
+      "Shraman Pramanick"
+    ],
+    "published": "2026-12-04T18:59:39+00:00",
+    "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints."
+  },
+  {
+    "title": "Implications of Gaia DR4 proper motions for the Dynamics of the Local Group",
+    "url": "http://arxiv.org/abs/2612.07969v1",
+    "arxiv_id": "2612.07969v1",
+    "authors": [
+      "Till Sawala",
+      "Jenni Jenni H\u00e4kkinen",
+      "Kaneli Kivek\u00e4s"
+    ],
+    "published": "2026-12-04T18:56:13+00:00",
+    "summary": "For the past two decades, measurements of the proper motion of the Andromeda galaxy (M31) have constrained its velocity relative to the Milky Way (MW) and informed reconstructions of the formation and the future fate of the Local Group. At their central values, the fiducial proper motions from the fourth Gaia data release (DR4) imply a transverse speed of 188 km/s and a total speed of 219 km/s for M31 relative to the MW disc. Here, we consider their consequences for Local Group dynamics. Applying a correction for the reflex motion of the MW disc relative to the outer halo and propagating the observational uncertainties, we derive a Local Group mass of $1.3\\times10^{13}\\,M_\\odot$ from the classical Timing Argument and a median minimum mass of $5.9\\times10^{12}\\,M_\\odot$ for a bound MW--M31 orbit, both significantly higher than the total Local Group mass inferred from individual measurements. We also report a significantly increased scatter in the local Hubble flow, a preference for an inverted MW--M31 mass ratio, and an inconsistency between the mass inferred from the local Hubble flow and the dynamical mass. We conclude that, unless the fiducial DR4 proper motions for M31 contain substantial errors, we are required to revisit fundamental assumptions about the mass and the dynamics of the Local Group in the standard cosmological paradigm."
+  },
+  {
+    "title": "Mutual Orbital Inclinations between Cold Jupiters and Inner Super-Earths from Gaia DR4",
+    "url": "http://arxiv.org/abs/2612.07913v1",
+    "arxiv_id": "2612.07913v1",
+    "authors": [
+      "Kento Masuda"
+    ],
+    "published": "2026-12-04T18:18:12+00:00",
+    "summary": "We study 13 systems with short-period transiting super-Earths ($R_{\\rm p}<4\\,R_\\oplus$, $P_{\\rm in}<30\\,\\mathrm{days}$) and outer companions ($P_{\\rm out}=1.4$-$6.3\\,\\mathrm{yr}$) reported in Gaia Data Release 4, at least 10 of which are likely giant planets based on estimated masses $<13\\,M_\\mathrm{Jup}$. Gaia astrometry constrains each outer-orbit inclination, allowing us to infer the distribution of mutual inclinations between the outer and nearly edge-on inner orbits. We model this distribution with a von Mises-Fisher distribution with a characteristic width $\u03c3$, accounting for projection effects and measurement uncertainties. From the full sample of 13 systems, we infer a population width of $\u03c3=15^{+5}_{-3}$ deg (68% credible interval), indicating that such systems tend to be coplanar, though less so than the Solar System. Individual systems exhibiting substantial misalignments ($\\gtrsim20^\\circ$) all have eccentric outer orbits ($e\\gtrsim0.3$), suggesting that larger mutual inclinations are associated with dynamical excitation of outer giants. Splitting by inner transit multiplicity, we infer $\u03c3=2.9^{+2.7}_{-1.4}$ deg for the five systems with multiple inner planets detected in transit and $\u03c3=24^{+19}_{-7}$ deg for the eight systems with only one such planet. These widths agree with Masuda et al. (2020), who combined the Doppler occurrence rate of cold Jupiters outside super-Earths with the number of Kepler systems in which both are seen to transit. The eccentricity-misalignment association and transit multiplicity dependence together suggest a link between the dynamical excitation of outer giant planets and the architecture of their inner planetary systems. For example, this may reflect perturbations of the inner systems by dynamically excited outer giants or a common dynamical process that shaped both the inner and outer orbits."
+  },
+  {
+    "title": "Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models",
+    "url": "http://arxiv.org/abs/2612.07901v1",
+    "arxiv_id": "2612.07901v1",
+    "authors": [
+      "Davide Fiorentini",
+      "Saptarshi Neil Sinha",
+      "Subhankar Roy"
+    ],
+    "published": "2026-12-04T18:07:22+00:00",
+    "summary": "Vision-language models (VLMs) recognize objects well but remain unreliable at spatial reasoning, and whether synthetic exemplars improve reasoning on real images remains unclear. We introduce SCoRE (Spatial Consensus-based Rationale Extraction), a training-free framework that transforms synthetic tasks into worked examples by selecting the best-grounded rationale from $K$ VLM-generated trajectories following spatial grounding, spatial projection, and deduction, using ground-truth agreement or majority consensus. Across four 4-7B VLMs on EmbSpatial-Bench and SpatialMQA, the best configuration achieves the highest accuracy in seven of eight model-benchmark pairs, with a 13.1-point gain for the weakest zero-shot model, although improvements elsewhere remain within statistical uncertainty and require calibration. Beyond accuracy, SCoRE improves answer stability, recovers otherwise unusable responses, and reduces answer-letter bias. Ablations show that a single demonstration, a small sampling budget, label-free consensus, and even the simplest synthetic source can suffice, suggesting that demonstration structure matters more than content. We will open source the code and datasets at: https://github.com/lavi-unibg/synthetic-in-context-learning."
+  },
+  {
+    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+    "url": "http://arxiv.org/abs/2612.07891v1",
+    "arxiv_id": "2612.07891v1",
+    "authors": [
+      "Duong The Do",
+      "Duong Tung Nguyen"
+    ],
+    "published": "2026-12-04T17:58:54+00:00",
+    "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty. We introduce Distributionally Robust Quantum Kernel Learning (DRQKL), a framework integrating quantum fidelity kernels, positive-semidefinite (PSD)-stabilized Nystr\u00f6m approximation, and Pearson $\u03c7^2$-distributionally robust support vector machines (SVMs). The resulting classifier admits an exact convex conic formulation, while the low-rank construction reduces the number of distinct training fidelity queries from $\u0398(n^2)$ to $O(nm)$ for $m\\ll n$ landmarks. We establish an ambiguity-radius-dependent stability bound in the centered kernel spectral norm and characterize landmark approximation through the Hilbert--Schmidt geometry of quantum states. Building on these results, we derive high-probability finite-shot and end-to-end guarantees that explicitly separate landmark approximation, ridge regularization bias, quantum measurement uncertainty, and numerical optimization error. We investigate the robustness--measurement trade-off across four binary visual recognition benchmarks, including breast-ultrasound and chest-radiograph classification, under controlled subpopulation mixture shifts. Our analysis provides a principled connection between distributional robustness, quantum-kernel geometry, and measurement efficiency, with guarantees on the robust training objective rather than arbitrary out-of-distribution generalization."
+  },
+  {
+    "title": "Robust Bayesian Time-Delay Inference through Posterior Repartitioning",
+    "url": "http://arxiv.org/abs/2612.07861v1",
+    "arxiv_id": "2612.07861v1",
+    "authors": [
+      "Alex Drane",
+      "Namu Kroupa",
+      "Will Handley"
+    ],
+    "published": "2026-12-04T17:39:59+00:00",
+    "summary": "Measuring the time delays for multiply-imaged quasars with quantified uncertainty is a crucial part of time-delay cosmography. Bayesian frameworks for this problem offer principled interpretable uncertainty quantification, but suffer from a documented pathological structure that results in nested sampling frequently failing to find the true posterior mode. We find that runs that do converge also under-report the evidence uncertainty to an extent which may affect model comparison and marginalisation. We propose using posterior repartitioning to transfer a distribution fitted to the time delays in one run to other models and to full-resolution data, preserving the posterior and evidence while protecting against mode evaporation. On WFI J2033-4723, repartitioned runs recover the reference time delay reliably, where standard runs often fail, with more faithful evidence uncertainties at lower cost. Without using literature delays, we locate the delay mode with reduced-resolution likelihoods and then repartition the full-resolution likelihood, recovering the delays of HE0435-1223 in agreement with an independent narrow-prior run. We demonstrate the pipeline with a novel analysis of RXJ1131-1231, yielding model-averaged delays that agree with the literature, a preference for non-stationary mean functions at higher flexknot counts, and a preference for kernels with more memory than a damped random walk."
+  },
+  {
+    "title": "A persistent $\u03c4$ension? Constraints on the CMB optical depth with kSZ power spectrum and trispectrum limits and the Ly$\u03b1$ forest",
+    "url": "http://arxiv.org/abs/2612.07860v1",
+    "arxiv_id": "2612.07860v1",
+    "authors": [
+      "Joseph Thornton",
+      "Christopher Cain",
+      "Blake D. Sherwin",
+      "Niall MacCrann",
+      "Alexander Van Engelen",
+      "Srinivasan Raghunathan"
+    ],
+    "published": "2026-12-04T17:39:50+00:00",
+    "summary": "The latest results from DESI, when combined with CMB data, provide a preference for evolving dark energy or a neutrino mass posterior that lies low relative to the expected minimum. These tensions within $\u039b$CDM could be eased if the optical depth to the CMB, $\u03c4_{\\rm CMB}$, is $\\sim 0.09$, several sigma above the latest low-$\\ell$ EE measurement from Planck. We investigate this solution's consistency with constraints on the endpoint of reionization from the Ly$\u03b1$ forest, upper limits on the patchy kSZ power spectrum signal from ACT DR6, and limits on the trispectrum signal from SPT-3G. We aim to address three challenges to any kSZ power spectrum analysis by conservatively accounting for: (i) foreground modeling uncertainty, by including a systematic error on the kSZ amplitude that spans the full range of foreground models explored by ACT; (ii) the degeneracy of ``late-time'' kSZ ($z < 5$) with reionization signals, by including only the minimal realistic amount of late-time kSZ when quoting upper limits, allowing the most room for reionization; and (iii) uncertainty in the reionization model, by varying all relevant parameters in the AMBER reionization model with broad priors; some model dependence nonetheless remains. Our baseline analysis gives $\u03c4_{\\rm CMB} < 0.0686$ at 95% confidence, excluding $\u03c4_{\\rm CMB} = 0.09$ at 99.9% ($\\approx 3.1\u03c3$). Adding the SPT-3G trispectrum to our baseline gives $\u03c4_{\\rm CMB} < 0.0663$ at 95% ($\\approx 3.4\u03c3$ exclusion of 0.09). Our more realistic late-time kSZ model constrains $\u03c4_{\\rm CMB} = 0.0503^{+0.0033(+0.0153)}_{-0.0098(-0.0111)}$ (mean and 68% (95%) highest-density interval). Our results suggest either that a different explanation for the DESI-CMB tension is required, or that reionization is not fully described by the standard Pop II galaxy-driven reionization models as implemented in AMBER. (Abridged)"
+  },
+  {
+    "title": "Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite",
+    "url": "http://arxiv.org/abs/2612.07846v1",
+    "arxiv_id": "2612.07846v1",
+    "authors": [
+      "Hossein Vahid",
+      "Ismaeil Abdolhosseini Sarsari",
+      "Abhinav Sharma",
+      "Mikko Karttunen",
+      "Tapio Ala-Nissila",
+      "Arsalan Hashemi"
+    ],
+    "published": "2026-12-04T17:27:04+00:00",
+    "summary": "Graphite is the standard anode of Li-ion batteries, and its potential against Li metal helps determine the energy that a cell delivers per unit charge. Quantum-mechanical predictions of this potential mostly rest on static energies of pristine, rigidly stacked crystals. Here, we go beyond these three restrictions with molecular dynamics and free-energy calculations driven by a MACE potential trained on dispersion-corrected density functional theory data. To make these calculations affordable, we interface MACE with the GPUMD code and accelerate its calculator in the Atomic Simulation Environment. At 300~K, the quantum vibrational correction raises the average voltage between graphite and LiC$_6$ by 36~mV. Anharmonicity changes the harmonic estimate by only 3~mV. The resulting voltage of 116~mV is about 40~mV below measured averages, and the Li-metal reference energy is the largest source of uncertainty in this comparison. Independent of this reference, each additional carbon monovacancy per 1000 carbon sites raises the average voltage by about 16~mV, whereas the same fraction of carbon sites in divacancies or Stone--Wales defects shifts it by less than half. When Li is distributed uniformly among the interlayer galleries, the crossover from AB to AA stacking occurs between $x=6/36$ and $7/36$ in Li$_x$C$_6$ at 300~K and shifts to higher Li content as temperature increases. For a Li atom, the migration barrier is 0.49~eV between AA-stacked sheets and 0.14~eV between AB-stacked sheets, so Li stabilizes the stacking with the higher barrier."
+  },
+  {
+    "title": "Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks",
+    "url": "http://arxiv.org/abs/2612.07839v1",
+    "arxiv_id": "2612.07839v1",
+    "authors": [
+      "Cindy Xiangrui Kong",
+      "Yueqi Wang",
+      "Guang Lin"
+    ],
+    "published": "2026-12-04T17:21:23+00:00",
+    "summary": "We present Stochastic-LegONet, a rank-adaptive, structure-preserving method for time-dependent partial differential equations with random inputs. The equation is assembled from reusable blocks: scalar generators, learned once and then frozen, act through coefficient ports that carry the random input, so that the same generators serve different equations and probability laws without retraining. All blocks advance one low-rank factorization of the weighted ensemble, whose physical and stochastic bases adapt within every block action. Paired enrichment adds the directions that are new in both bases, which one-sided basis updates miss within a splitting substep. Dissipative and Hamiltonian blocks keep the decay or conservation of their generators after recompression, up to explicit tolerances. For Hamiltonian blocks, cotangent enrichment and a minimum-norm skew correction reduce the mismatch between the reduced and Galerkin fields. We prove a first-order finite-horizon error bound that separates the block approximation, closure, mismatch, integration, and recompression errors. On Allen-Cahn, Burgers, and advection-diffusion-reaction problems with up to $60$ random dimensions, two frozen generators give terminal state errors below $0.9\\%$ relative to the full ensemble in the three rollout comparisons, lower terminal errors than Fourier neural operator and DeepONet time-steppers trained for each problem, and speedups of $5.04$-$19.2\\times$. In the Allen-Cahn sample-size study, peak GPU memory is reduced by factors of $4.14$-$6.30$."
+  },
+  {
+    "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+    "url": "http://arxiv.org/abs/2612.07837v1",
+    "arxiv_id": "2612.07837v1",
+    "authors": [
+      "Alyx Liao",
+      "Vaclav Volhejn",
+      "Amelie Royer"
+    ],
+    "published": "2026-12-04T17:17:02+00:00",
+    "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-coded physics simulations are standard (e.g., autonomous driving or robotics), world models often rely on explicit 3D, sensor information or dedicated logic engines. In this work, we study how explicit state information can be used alongside video data to unlock new properties of video world models: We first show that a modular training recipe enables improved efficiency. We also exploit the structure of the state space to infuse LLM priors during training as a form of data augmentation to correct policy bias or introduce novel actions. Second, we propose a dual-stream model where states and frames are noised separately, such that the model can also train on unpaired data: With only 10% of the clips paired and the rest video-only, it comes within 0.4 gFID of the fully paired model with the same state error. We show that modeling both the states and video streams jointly also induces a natural measure of uncertainty of the full world state, which may only be partially observable in the video. Finally, we design state-based metrics for the Rocket Science dataset to evaluate the world model's in-game physics understanding, and confirm our main findings on a second game, ViZDoom."
+  },
+  {
     "title": "Neglecting mesoscale emission plumes underestimates aerosol-cloud-climate cooling",
     "url": "http://arxiv.org/abs/2612.06265v1",
     "arxiv_id": "2612.06265v1",
