@@ -1,5 +1,124 @@
 [
   {
+    "title": "Reform Timing under Political Stress: Feasibility, Stages and Speed",
+    "url": "http://arxiv.org/abs/2612.09216v1",
+    "arxiv_id": "2612.09216v1",
+    "authors": [
+      "Alexander Omelchenko"
+    ],
+    "published": "2026-12-05T22:18:31+00:00",
+    "summary": "We study minimum-time reform scheduling when implementation and unfinished work generate stress and political mobilisation must remain below a cap during execution and recovery. Without stabilising feedback, we obtain a global regime map for all positive backlog-pressure parameters, workloads, initial stresses and safety margins. In this linear model, at most two instantaneous actions suffice whenever safe completion is possible, although stages beyond two strictly improve optimal completion time when the unrestricted measure optimum spends a positive interval at the cap. Some feasibility-boundary data admit impulses but no finite execution rate; at sufficiently large combined load, completion is feasible exactly when immediate execution is safe. In the full model, every time-optimal finite-action programme with positive completion time reaches its final active mobilisation maximum after completion. Boundary-following schedules and a scalar convex endpoint construction are globally certified against arbitrary measures. In the positive-boundary regime, a safe construction gives an inverse-square upper bound on finite-stage losses, with a coefficient proportional to the cube of the boundary duration. We also obtain an exact feasibility criterion for any prescribed rate cap. Two linear comparisons bound nonlinear completion time and certify safe programmes without assuming weak feedback. Under physical-parameter uncertainty, a conservative construction protects one common schedule, with exact robust optimality when the joint extremal datum is admissible."
+  },
+  {
+    "title": "Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.09196v1",
+    "arxiv_id": "2612.09196v1",
+    "authors": [
+      "Richard Dewey",
+      "J\u00e1nos Boty\u00e1nszki",
+      "Ciamac C. Moallemi",
+      "Andrew T. Zheng"
+    ],
+    "published": "2026-12-05T21:46:27+00:00",
+    "summary": "AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty. While recent breakthroughs have matched elite human play at no-limit Texas hold'em (NLTH), the multi-player dynamics are subdued: most hands converge to only two players engaged through multiple rounds of bidding. In this paper, we present Solly, the first AI agent to achieve elite human play in Liar's Poker, a game characterized by continuous multi-player engagement, independent hand distributions, and a unique rebid feature that encourages bluffing. We trained Solly using self-play by extending Regularized Nash Dynamics (R-NaD), a model-free, actor-critic, deep reinforcement learning algorithm with zero test-time compute -- the first demonstration that regularized self-play policy-gradient methods can play competitively with elite humans in imperfect-information games with three or more players. Solly learned advanced bidding strategies, exhibited strong performance against learned best response agents, and played at an elite human-level in heads-up and multi-player Liar's Poker."
+  },
+  {
+    "title": "Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified",
+    "url": "http://arxiv.org/abs/2612.09119v1",
+    "arxiv_id": "2612.09119v1",
+    "authors": [
+      "Raghav Kachroo"
+    ],
+    "published": "2026-12-05T18:54:45+00:00",
+    "summary": "Few-step distillation makes large video models more practical to deploy, but its effect on physical prediction is unclear. Physics in 2-Steps reports a LightX2V Wan 2.1 student scoring 6.8 points above its teacher on the original Physics-IQ benchmark. We compare teacher and student inference configurations for two generations of Wan image-to-video models on Physics-IQ Verified, using analysis rules specified before each experimental phase, repeated generation runs, and a paired bootstrap over the benchmark's 66 physical setups. On Wan2.2-I2V-A14B, the four-step student scores 0.65 points above its 40-step teacher (95% CI -1.04 to +2.28; four runs each), an inconclusive result under our decision rule. On Wan2.1-I2V-14B, the full distilled model scores 3.29 points below its teacher (-6.30 to -0.20), and 3.81 points below it under the official teacher sampling shift. In an exploratory single-run evaluation, the rank-64 LoRA distributed in the same repository scores 4.63 points above the full distilled model (+3.42 to +5.98); this LoRA file is byte-identical to the low-noise-expert LoRA of the Wan 2.2 student, and its tensor layout matches Wan 2.1: 290 image-branch tensors go unused in Wan 2.2. Which student checkpoint is used is therefore a plausible explanation for part of the discrepancy with the previously reported gain. We also characterize benchmark uncertainty. The three camera views of each setup are strongly correlated (design effects 2.53-2.80; an effective sample size of about 73 of 198 clips), and across the six four-run entry pairs we evaluated, the median paired 95% confidence-interval half-width is 3.27 points (3.35 excluding the Wan 2.2 teacher-student pair), larger than many gaps on the public leaderboard. Finally, the benchmark's motion masks show far more persistent late-clip motion in all four primary generated configurations than in real videos."
+  },
+  {
+    "title": "An Uncertainty-Aware Decision Framework for Academic Risk Prediction Using Conformal Prediction",
+    "url": "http://arxiv.org/abs/2612.09113v1",
+    "arxiv_id": "2612.09113v1",
+    "authors": [
+      "Anca Muresan",
+      "Mihaela Cardei",
+      "Ionut Cardei"
+    ],
+    "published": "2026-12-05T18:40:50+00:00",
+    "summary": "Early identification of students at risk is an important yet inherently uncertain decision-making support task. Standard machine learning (ML) models often produce overconfident predictions, which can lead to misallocated resources or missed opportunities for timely intervention. This paper presents an uncertainty-aware decision framework for academic risk prediction that integrates ML models, probability calibration, and Conformal Prediction (CP) to provide statistically reliable predictions with formal coverage guarantees. The framework is evaluated on the Open University Learning Analytics (OULA) dataset, formulating student performance as a temporal four-class classification problem (Inadequate, Deficient, Satisfactory, and Excellent) beginning at only 8% of the semester duration. To improve the reliability of predictive probabilities, we investigate two post-hoc calibration techniques, Temperature Scaling and Dirichlet Calibration, prior to constructing conformal prediction sets. Experimental results demonstrate progressively improved predictive performance throughout the semester. At the earliest checkpoint of day 20 (8% completion), the proposed framework achieves an F1-score of 0.573 for the Inadequate class, increasing to 0.910 by day 140 (54% completion), while the Deficient class improves from 0.372 to 0.749. At a significance level of $\u03b1= 0.1$, the framework maintains class-conditional coverage of at least 88% across all performance categories from the very first checkpoint. As additional evidence becomes available, prediction sets transition from larger uncertainty sets to high-confidence singleton predictions, enabling calibrated, uncertainty-aware decision support and providing a principled foundation for human-in-the-loop academic interventions."
+  },
+  {
+    "title": "Gaussian Mixture Taylor Approximations for Risk-Averse PDE-Constrained Optimization Under Uncertainty",
+    "url": "http://arxiv.org/abs/2612.09102v1",
+    "arxiv_id": "2612.09102v1",
+    "authors": [
+      "Wenbo Hao",
+      "Dingcheng Luo",
+      "Peng Chen"
+    ],
+    "published": "2026-12-05T18:24:24+00:00",
+    "summary": "This work considers risk-averse optimization of systems governed by partial differential equations (PDEs) under uncertainty, where the uncertain parameter is a high-dimensional Gaussian random field. Because the objective involves statistics of a quantity of interest depending on a possibly nonlinear PDE solution, each objective and gradient evaluation is expensive, motivating Taylor surrogates. Single-point Taylor expansions are useful but inherently local: accuracy degrades for large uncertainty or nonlinear QoI maps. We propose an optimization framework based on Gaussian mixture Taylor approximations, which split the parameter distribution into Gaussian components with reduced variance along a dominant direction and expand the QoI map about each component mean, so each local expansion need only be accurate on its narrower component. We derive adjoint-based gradients for linear and quadratic mixture surrogates of the mean-variance and conditional value-at-risk (CVaR) objectives, and assemble a gradient-based algorithm whose cost per iteration is one nonlinear PDE solve per mixture component plus linearized PDE solves set by the number of retained Hessian eigenpairs rather than the parameter dimension. On semilinear elliptic and Navier-Stokes control problems, mixture quadratic CVaR surrogates lower the true optimal objective by 11-16% relative to single-point quadratic Taylor surrogates. With only 11 nonlinear PDE solves per iteration, the mixture models attain objectives comparable to sample average approximation with thousands of samples per iteration in the semilinear problem, at the additional cost of manageable linearized solves."
+  },
+  {
+    "title": "FlowSeek: Flowing with Meta-Context for Landmark-Guided Active Search in Distributionally Shifted Underwater Environments",
+    "url": "http://arxiv.org/abs/2612.09080v1",
+    "arxiv_id": "2612.09080v1",
+    "authors": [
+      "Xinyu Wang",
+      "Anindya Sarkar",
+      "Binglin Ji",
+      "Ilaria Patania",
+      "Federico Ugolini",
+      "Yevgeniy Vorobeychik"
+    ],
+    "published": "2026-12-05T17:52:55+00:00",
+    "summary": "Finding target objects in unknown underwater scenes within a fixed exploration budget requires a robot to reason about both where to look and how to reach the goal using short-range sensing-often in environments that differ significantly from expert-collected training data. We present FlowSeek, a framework comprising a landmark selection module (LSM) and a landmark-conditioned navigation module (LCNM). Given a target specification, the landmark selection module reasons about candidate landmarks by ranking them using a diffusion-derived relevance score that integrates target-relevance uncertainty locally around a landmark, the diffusion model's epistemic uncertainty about the landmark, spatial coverage, and path cost. Conditioned on the selected landmark, LCNM employs a conditional rectified flow model to generate multiple plausible navigation trajectories. We select the optimal path via a multi-criteria feasibility evaluation-incorporating collision risk, path length, smoothness, novelty, and task progress. To mitigate performance degradation under distribution shift, we introduce two online adaptation mechanisms: an explicit observation-guided correction strategy inspired from Doob's h-transform to adjust the velocity field, and an implicit meta-conditioning approach that dynamically adapts the velocity field to the evolving meta-context via an online-updated autoregressive model trained to predict environmental dynamics, ensuring robust navigation under distribution shift. We also incorporate a re-planning and landmark re-selection mechanism triggered by distinct feasibility criteria during each online navigation step. Extensive empirical evaluations and ablations in a standard 3D underwater environment confirm the efficacy of each component of FlowSeek. The code and model checkpoints are publicly available at https://github.com/Wwxinyu/SeekFlow."
+  },
+  {
+    "title": "Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics",
+    "url": "http://arxiv.org/abs/2612.09071v1",
+    "arxiv_id": "2612.09071v1",
+    "authors": [
+      "Mubai Ding",
+      "Yisen Li",
+      "Nuo Lei",
+      "Hao Zhang"
+    ],
+    "published": "2026-12-05T17:47:25+00:00",
+    "summary": "Cooperative humanoid transport requires robots to move a shared load while maintaining balance and support, yet each robot's motion is altered by its partners and the controller executing its commands, making coordinated policy improvement difficult. Differentiable world models can anticipate these coupled effects, but agreement between model and critic gradients for the team can conceal disagreement for an individual robot, leaving conflicting learning signals unresolved. To address this problem, we propose world-model residual guidance (WMRG), which learns corrections to existing control commands using short predictions of the team's response. The method augments an actor objective based on environment interactions with a model-minus-critic return correction, checks gradient agreement separately for each robot, and weights the correction by directional consistency and prediction uncertainty. Our analysis characterizes why team-level agreement is insufficient, derives the full gradient of the model correction, and separates state selection from uniform gradient scaling. In simulated cooperative transport under equal environment interaction budgets, the ungated variant improves mean return by approximately 11% over soft actor-critic with stochastic value gradients using the same model architecture, while using 75% fewer predicted transitions across ensemble members. At matched mean guidance weights, per-robot filtering changes the correction direction, showing that state selection shapes policy updates beyond uniform gradient scaling."
+  },
+  {
+    "title": "Bootstrapped Bayesian method for the Pearson correlation test: B-FBST approach and comparison by Monte Carlo simulation",
+    "url": "http://arxiv.org/abs/2612.09070v1",
+    "arxiv_id": "2612.09070v1",
+    "authors": [
+      "Ahmed Hamimes"
+    ],
+    "published": "2026-12-05T17:44:53+00:00",
+    "summary": "Summary This work presents a bootstrapped Bayesian method called B-FBST for testing the presence of a linear relationship between two quantitative variables. The main objective is to offer an alternative to the classical Pearson test, especially when the data do not perfectly meet the classical conditions, such as normality, the absence of extreme values, or a sufficient sample size. The B-FBST method first constructs a posterior density of the correlation coefficient from the marginal likelihood. Next, the bootstrap is used to generate multiple versions of this density and account for sampling variability. These densities are combined to obtain a final posterior density. The FBST test is then applied to this density to calculate the e-value, which measures the evidence against the null hypothesis. The results show that the B-FBST method generally yields good results. It is often better than, or comparable to, classical methods, particularly when the data are complex or the sample size is small. However, the results also indicate that the method should be used with caution in the case of nonlinear relationships or very weak correlations. Thus, the B-FBST method can be considered an interesting Bayesian approach for testing a linear relationship while taking into account the uncertainty of the data. Keywords: B - FBST, Full Bayesian Significance Test, Pearson correlation , e- value, Bayesian bootstrap , marginal likelihood , Monte Carlo simulation , Pearson bootstrap."
+  },
+  {
+    "title": "PAMR: Precedence-Aware Mode Repair for Multimodal Trajectory Forecasting",
+    "url": "http://arxiv.org/abs/2612.09020v1",
+    "arxiv_id": "2612.09020v1",
+    "authors": [
+      "Amirreza M. Shebly",
+      "Ehsan Garaaghaji",
+      "Doruk Oner"
+    ],
+    "published": "2026-12-05T16:44:45+00:00",
+    "summary": "Multimodal trajectory forecasting models generate multiple future hypotheses and are typically evaluated through geometric displacement or endpoint errors. In interactive driving, however, an important source of uncertainty is ordinal: which agent enters a shared conflict zone first. We formalize this uncertainty as a precedence relation over agent--zone entry events and introduce three diagnostics that make it measurable: precedence coverage, order-collapse rate, and bad-winner selection. Across four widely used datasets and multiple forecasting model families, we find that learned $K$-mode predictors fail in all three aspects. First, they often fail to include the ground-truth precedence relation among their predicted modes. Second, their modes frequently collapse to redundant interaction orders despite being geometrically diverse. Third, even when a correct-order mode is present, the selected mode can still realize the wrong precedence. We propose PAMR, a Precedence-Aware Mode Repair pipeline that operates post-hoc on frozen multimodal predictors. PAMR has two stages. PAMR-Warp re-times base modes via a monotonic time-warp to generate precedence-targeted candidates. PAMR-Select then estimates the precedence from agent context and selects an order-consistent mode from the augmented pool of base and refined candidates. Across all four datasets, PAMR improves precedence coverage, lowers order-collapse rate, and reduces bad-winner selection while preserving geometric accuracy. Code will be released upon acceptance."
+  },
+  {
+    "title": "A local probe for fractal boundaries",
+    "url": "http://arxiv.org/abs/2612.08982v1",
+    "arxiv_id": "2612.08982v1",
+    "authors": [
+      "Rafael D. Vilela",
+      "Vitor M. de Oliveira",
+      "Rafael M. Grisi"
+    ],
+    "published": "2026-12-05T15:41:54+00:00",
+    "summary": "Multistable systems can exhibit fractal basin boundaries with the following property: their dimension takes on different values in different regions, implying that the relationship between measurement error and predictability of the asymptotic state varies along the basin boundary. Here, to probe basin boundaries locally, we introduce the concept of homothetic flows acting on the space of fractal sets. We argue that, for fractals that constitute the typical basin boundaries arising in nonlinear systems, a natural measure is induced by such flows. Given any point of the fractal set, we derive a scaling law for the probability of occupation along its normalized neighborhood. For multi-dimensioned basin boundaries, this allows for a straightforward inference of (i) the local uncertainty exponent and (ii) a boundary point's largest neighborhood where the dimension is lower than its global value. For basin boundaries with uniform fractality, our findings are instrumental as well, as they provide a method for computing the uncertainty exponent which is alternative to the classical uncertainty method."
+  },
+  {
     "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
     "url": "http://arxiv.org/abs/2612.07980v1",
     "arxiv_id": "2612.07980v1",
