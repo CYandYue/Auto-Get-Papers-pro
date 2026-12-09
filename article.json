@@ -1,5 +1,141 @@
 [
   {
+    "title": "Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions",
+    "url": "http://arxiv.org/abs/2612.13680v1",
+    "arxiv_id": "2612.13680v1",
+    "authors": [
+      "Andr\u00e9s del Pino",
+      "Alberto M. Mart\u00ednez-Garc\u00eda",
+      "Laura L. Watkins",
+      "Roeland P. van der Marel",
+      "Jos\u00e9 Mar\u00eda Arroyo-Polonio",
+      "Kevin A. McKinnon",
+      "Jairo A. Alzate-Trujillo"
+    ],
+    "published": "2026-12-08T18:55:36+00:00",
+    "summary": "The systemic motions of the Local Group dwarf galaxies determine their orbits, and their velocity dispersions trace their dark matter content. For decades, only the dispersion along the line of sight has been measurable, which leaves the mass largely degenerate with the anisotropy of the stellar orbits. We aim to derive more precise 3D systemic velocities of these galaxies from the proper motions (PMs) of the fourth Gaia data release (DR4) and published spectroscopic catalogs, and to study the velocity dispersion of the classical dwarf spheroidal galaxies (dSphs) in 3D. We calibrated the DR4 astrometry with quasars, globular clusters, and the dSphs themselves. We ran GetGaia 2.0 on 107 dwarf galaxies, adding line-of-sight velocities ($v_{\\rm los}$) from the literature to its membership model. For the eight classical dSphs, we combined the PMs and the published $v_{\\rm los}$ of their member stars in a star-by-star likelihood. We provide the systemic PMs of 63 dwarf galaxies, with total uncertainties typically 3.3 times smaller than those from DR3, and the systemic $v_{\\rm los}$ of 54 of them. We detect the internal PM dispersion of Fornax, Sculptor, Ursa Minor, and Draco, with radial profiles, and 2D maps for the first three. To our knowledge, these are the first measurements of the PM dispersion of Ursa Minor, and the first that cover the full extent of these galaxies. We also detect its radial component in Ursa Major II. Only Fornax shows a significant anisotropy between the radial and the tangential directions. However, in Fornax, Sculptor, and Ursa Minor the PM dispersion is larger along the major axis than along the minor one, at the 2.7-3.7$\u03c3$ level, as expected if their flattening is supported by velocity anisotropy. Combined with published $v_{\\rm los}$, Gaia DR4 gives access to the velocity dispersions of the nearest dSphs in 3D, without assuming any dynamical model."
+  },
+  {
+    "title": "Understanding Uncertainties in Global PDF Fits: Beyond Conventional Error Treatments",
+    "url": "http://arxiv.org/abs/2612.13628v1",
+    "arxiv_id": "2612.13628v1",
+    "authors": [
+      "M. Reader",
+      "T. Cridge",
+      "L. A. Harland-Lang",
+      "R. S. Thorne"
+    ],
+    "published": "2026-12-08T18:14:42+00:00",
+    "summary": "Experimental data are becoming extremely precise, with the uncertainties in the data now dominated by systematic errors, which in turn play an increasing role in the uncertainties of extracted Parton Distribution Functions (PDFs). However, there is often uncertainty in the magnitude of these errors, the distribution ascribed to these uncertainties and the exact correlation structure. In this work we examine and develop a new framework for incorporating these uncertainties in the errors into our global PDF fits. We do this by introducing and extending a model that can incorporate these ``error on errors'', and also by proposing a new correlation model that enables a more controlled and intuitive approach to the decorrelation of some of these systematic errors. We examine, within the MSHT20 PDF regime, the impact of these new frameworks on data currently included in the global fit that have larger than expected $\u03c7^2$. We consider the ATLAS 7TeV $W$, $Z$ data, NuSea and Seaquest fixed target Drell-Yan data, and ATLAS 7TeV inclusive jet data as examples. We then study data not yet included into the PDFs, focusing on the 13TeV inclusive jet and dijet data from ATLAS and CMS. We incorporate both errors on errors and a new approach to decorrelating two-point systematic uncertainties and examine the impacts on the output PDFs. Overall we find that the presence of uncertainties in the magnitude of the systematic errors naturally result in fit qualities, $\u03c7^2/N_{\\rm dat} > 1$, even if the error on the error is accounted for. This also results in a standard deviation on the $\u03c7^2$ greater than the typically applied $\u0394\u03c7^2 = 1$, this therefore contributes to and motivates the need for a tolerance in determining PDF uncertainties. At the same time, these data can be particularly sensitive to the precise decorrelation approach utilised, which we examine in more detail."
+  },
+  {
+    "title": "Automated extraction of the Curie temperature and critical exponents within a standardised global scaling optimisation framework",
+    "url": "http://arxiv.org/abs/2612.13593v1",
+    "arxiv_id": "2612.13593v1",
+    "authors": [
+      "Zhaojie Cheng",
+      "Calisa Carolina da Silva Dias de Oliveira",
+      "Pradyumna Bawankule",
+      "Amilcar Bedoya-Pinto"
+    ],
+    "published": "2026-12-08T17:50:27+00:00",
+    "summary": "High throughput magnetometry produces large sets of magnetisation isotherms, yet the extraction of the Curie temperature Tc, critical exponents beta and gamma, and the low field cutoff often remains sensitive to subjective analysis choices. We introduce an open-source Python framework that standardises magnetic critical behaviour analysis through a physics-constrained self consistent workflow with explicit uncertainty quantification. The workflow determines the Tc using a Kouvel Fisher analysis and subsequently optimises a global scaling-collapse objective with Tc fixed, which mitigates tradeoffs between temperature and exponents. Uncertainty is quantified using bootstrap resampling and Metropolis Hastings Markov chain Monte Carlo sampling. Optional modules implement Gaussian-process scoring of scaling behaviours, universality diagnostics, and Maxwell relation magnetocaloric effect analysis. Benchmarks across eight bulk and layered magnetic systems recover literature transition temperatures and reveal non-ideal paramagnetic backgrounds in a dual phase alloy. The resulting pipeline reduces analyst dependent variability, improves reproducibility, and provides database ready critical parameters for high-throughput magnetic materials research."
+  },
+  {
+    "title": "A Covariance Matrix Approach to the CONUS+ Run 2 CE$\u03bd$NS Data: Standard Model Tests and New Physics Constraints",
+    "url": "http://arxiv.org/abs/2612.13585v1",
+    "arxiv_id": "2612.13585v1",
+    "authors": [
+      "M. Alp\u00edzar-Venegas",
+      "Alexis Aguilar-Arevalo"
+    ],
+    "published": "2026-12-08T17:45:08+00:00",
+    "summary": "Phenomenological analyses of the CONUS+ run~2 measurement of coherent elastic neutrino-nucleus scattering (CE$\u03bd$NS) are presented, using a Gaussian likelihood with a covariance matrix that includes statistical, normalization, quenching, energy calibration, and correlated background-shape uncertainties. With a reactor-on exposure four times larger than that of run~1 and reduced systematic uncertainties, the run~2 data yield more precise determinations and more stringent constraints for all the scenarios considered. The weak mixing angle is determined as $\\sin^{2}\u03b8_{W} = 0.224^{+0.023}_{-0.022}$, in agreement with the CONUS+ collaboration and with the low-energy SM prediction. For the electron neutrino magnetic moment, 90\\% C.L. limits of $\u03bc_\u03bd < 2.28\\times10^{-10}\\,\u03bc_{B}$ are obtained from CE$\u03bd$NS alone and $\u03bc_\u03bd < 7.8\\times10^{-11}\\,\u03bc_{B}$ when elastic neutrino-electron scattering (E$\u03bd$ES) is included. With CE$\u03bd$NS and E$\u03bd$ES, the millicharge is bounded to $-1.57\\times10^{-12} < Q_{ee}/e < 1.71\\times10^{-12}$, and the charge radius is constrained to $\\langle r^{2}_{\u03bd_{e}}\\rangle \\in [-54.06,\\ -47.88] \\cup [-4.99,\\ 1.08]\\times10^{-32}$~cm$^{2}$. The allowed regions for vector non-standard interactions (NSI) and neutrino generalized interactions (NGI) are also noticeably reduced. For light mediators, the CE$\u03bd$NS limits improve over the full mass range, and including E$\u03bd$ES strengthens the vector mediator limits by more than an order of magnitude at low masses. The constraints on active-to-sterile oscillations also improve with respect to run 1, but remain not competitive with those of dedicated oscillation experiments. The results obtained here are derived under the assumption of the Lindhard model as a working phenomenological description of the quenching effect in germanium."
+  },
+  {
+    "title": "Extended Coherent Integration for GNSS Signal Acquisition Under Unknown Sign Transitions via Recursive Gray-Code Multi-Hypothesis",
+    "url": "http://arxiv.org/abs/2612.13553v1",
+    "arxiv_id": "2612.13553v1",
+    "authors": [
+      "J\u00e9r\u00f4me Lecl\u00e8re",
+      "Rajnesh Joshi",
+      "Thyagaraja Marathe",
+      "Tyler G. R. Reid"
+    ],
+    "published": "2026-12-08T17:24:53+00:00",
+    "summary": "Long coherent integration is an efficient way to increase global navigation satellite system (GNSS) acquisition sensitivity, but secondary-code or data sign transitions complicate coherent integration beyond one primary-code period. Multi-hypothesis (MH) integration handles the uncertainty caused by secondary-code or data sign transitions by testing sign combinations over N_C consecutive primary-code periods. Its nominal search space contains 2^(N_C-1) hypotheses and is therefore usually considered practical only for short coherent spans. This paper revisits that interpretation for deterministic secondary codes. Only sign patterns that occur as secondary-code subsequences are physically realizable, and the realizable set becomes sparse and ultimately saturates at the number of secondary-code phases. The proposed method recursively evaluates these hypotheses, ordering them to reduce the sign changes between successive coherent correlation results. After an initial transition region, the operation count grows approximately linearly with coherent integration length, and remains substantially below typical secondary-code correlation implementation. The method is particularly attractive for signals with long primary-code periods such as GPS L1C, BeiDou B1C, and Galileo E1, where long coherent integration is possible with small N_C, and for higher-power signals, such as Xona Pulsar X1 and X5, which achieve comparable or improved acquisition sensitivity with substantially shorter integration times. The work also relates the proposed recursion to earlier Gray-code MH processing and recursive secondary-code correlation, and clarifies a separable non-coherent extension."
+  },
+  {
+    "title": "Approximate Bayesian inversion of geophysical data using flow maps",
+    "url": "http://arxiv.org/abs/2612.13490v1",
+    "arxiv_id": "2612.13490v1",
+    "authors": [
+      "Lin Zhou",
+      "Roberto Miele",
+      "Zhaoqi Gao",
+      "Jinghuai Gao",
+      "Niklas Linde"
+    ],
+    "published": "2026-12-08T16:50:28+00:00",
+    "summary": "Probabilistic geophysical inversion using deep generative models that sample from a learned prior probability density function (pdf) has been investigated extensively. Diffusion models are state-of-the-art generative models that progressively denoise a noise vector. Recently, Corrected Diffusion Posterior Sampling (CDPS) was introduced to achieve fast and approximate Bayesian posterior sampling. Here, we adapt and evaluate CDPS to the flow map setting. Flow maps learn the transport between arbitrary generative times, enabling both successive sampling updates for detailed generative modeling and one-step predictions from any time $t$ to the final sample at $t=1$. The former offers the potential to reduce the number of generative time steps, while the latter provides an alternative to the denoiser-based predictions used in the original CDPS method. For multi-Gaussian target distributions, analytical solutions are available for unconditional and conditional flow velocities with linear conditioning with Gaussian observation noise. These provide the benchmarks for evaluating the accuracy of the learned flow and the performance of the conditional sampling. We consider probabilistic inference of geostatistical acoustic impedance fields conditioned on sparse well-log or full-stack seismic observations. For linear conditioning on well data, the sampled posterior mean field agrees closely with the analytical mean, while the posterior standard deviations are slightly inflated. For nonlinear seismic inversion, the method produces realizations whose synthetic seismic responses match the observations to the noise level. Despite instabilities at early generative times, the approach provides meaningful predictions and uncertainty quantification. The comparison with analytical velocities and the posterior pdf allows evaluating accuracy and limitations of flow maps for approximate posterior inference."
+  },
+  {
+    "title": "Lower and Upper Stationary Distributions and the Limit Behaviour of Imprecise Markov Chains",
+    "url": "http://arxiv.org/abs/2612.13469v1",
+    "arxiv_id": "2612.13469v1",
+    "authors": [
+      "Marco Sangalli",
+      "Erik Quaeghebeur",
+      "Thomas Krak"
+    ],
+    "published": "2026-12-08T16:29:46+00:00",
+    "summary": "This paper studies lower and upper stationary distributions and the limit behaviour of imprecise Markov chains. We model uncertainty with a compact convex set of transition matrices with separately specified rows, and consider three different types of imprecise processes associated with it. For irreducible sets of transition matrices, we define the lower and upper stationary distributions as the stationary distributions of the transition matrices that minimise or maximise the expectation of a target function. We prove that for indicator functions these quantities are exactly the reciprocals of the upper and lower expected return times, which yields a practical computation route via hitting-time calculations. We link lower and upper stationary distributions with the limit behaviour of imprecise Markov chains: we show that for irreducible sets, the lower and upper Ces\u00e0ro averages converge to the lower and upper stationary distributions, and under regularity the same holds for the limit of lower and upper marginal distributions of homogeneous processes. These quantities can be bounded using the lower and upper stationary distributions of individual states, which define a probability interval that outer-approximates the set of all stationary distributions. To refine this probability interval, we introduce lumping of states for discrete-time imprecise Markov chains and show that the lower and upper stationary distributions of a lumped chain can improve the bounds on the original state space for a general function. Numerical experiments on randomly generated imprecise Markov chains show that lumping tightens the probability-interval bound, while the lumped bound remains considerably cheaper to compute than the exact value."
+  },
+  {
+    "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+    "url": "http://arxiv.org/abs/2612.13458v1",
+    "arxiv_id": "2612.13458v1",
+    "authors": [
+      "Yiyi Wang",
+      "Xinming Xu",
+      "Zhao-Rui Peng",
+      "Xin-Rong Zhang"
+    ],
+    "published": "2026-12-08T16:20:07+00:00",
+    "summary": "While global industry and academia are racing to harness artificial intelligence to accelerate scientific discovery and productivity, AI Agents are quietly acquiring unprecedented operational privileges. When such immense power is granted to Agents by users lacking relevant expertise, the consequences can be dire: data leakage and HPC infrastructure paralysis. This paper investigates, based on real-world AI4Science failure data, the unintended behaviors of LLM Agents, intelligent entities characterized by high autonomy and behavioral uncertainty in a real HPC environment. An unauthorized deployed LLM Agent bypassed the network perimeter and, in the absence of privilege constraints, obtained system privileges beyond those required for its functionality. While autonomously generating and executing background scripts, the Agent produced unconstrained high resource consumption, triggering a severe Out Of Memory failure that comprehensively paralyzed legitimate processes and exposed undisclosed data to risk of exposure. This paper proposes the Triangle of Catastrophe model, establishes a three-tier evidence system, and presents a fault provenance method. Addressing the obsolescence of traditional human-centered trust models for autonomous Agents, a new defense architecture is proposed. This work provides the latest critical empirical evidence and a methodological framework for ensuring the reliability, resilience, and security of next-generation autonomous scientific computing infrastructure."
+  },
+  {
+    "title": "ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes",
+    "url": "http://arxiv.org/abs/2612.13455v1",
+    "arxiv_id": "2612.13455v1",
+    "authors": [
+      "Kei Katsumata",
+      "Hina Kogure",
+      "Komei Sugiura",
+      "Taiki Miyanishi"
+    ],
+    "published": "2026-12-08T16:19:20+00:00",
+    "summary": "We introduce ALiBi-Bench to evaluate an underexplored capability in video understanding: composing spatial and temporal evidence to retrieve all qualifying activity occurrences in city-scale videos. We formalize this task as compositional geo-temporal grounding, which requires resolving spatial references, reasoning over related events and states to determine which occurrences qualify, and retrieving all activity occurrences that satisfy these conditions. Given a video, a map, and a query, a model returns every time interval in which the queried activity satisfies the specified conditions. ALiBi-Bench comprises 3,509 queries over 457 city-scale videos totaling 69.0 hours, and 79.7\\% of the queries require reasoning about the road network or across different locations. To better distinguish the capabilities of current multimodal large language models (MLLMs) and expose their limitations, we propose failure-driven iterative refinement for meta-harness-based query generation (FiRM). FiRM grounds queries in a 4D scene graph and a map and refines reusable generation procedures through evidence checks and solver failures, which yields harder queries with fewer invalid cases. Even the two strongest MLLMs, Claude Fable 5.2 and GPT-6 Astra, return all qualifying intervals with temporal IoU of at least 0.5 and no extra intervals for only 48.2\\% and 40.2\\% of queries, respectively, compared with 89.0\\% for human annotators. Our analysis shows that accuracy falls when a query relates different locations, and the drop is largest when a temporal selection depends on this geographic reference. Models also locate a referred activity far more often than they select the occurrences that satisfy an event-defined window, and accuracy further decreases with more reasoning steps. These findings indicate that current MLLMs struggle to compose geographic and temporal evidence."
+  },
+  {
+    "title": "A radio-quiet Seyfert 2 galaxy as a possible counterpart to IceCube-220303A",
+    "url": "http://arxiv.org/abs/2612.13414v1",
+    "arxiv_id": "2612.13414v1",
+    "authors": [
+      "Nur Schettino",
+      "Felicia McBride",
+      "Ava Biasotti",
+      "Alexis Coleiro",
+      "Alessandra Corsi",
+      "Derek B. Fox",
+      "Wilder Harwood",
+      "Kohta Murase",
+      "Thomas D. Russell"
+    ],
+    "published": "2026-12-08T15:56:24+00:00",
+    "summary": "High-energy neutrinos are a promising tool for identifying sources of high-energy cosmic rays. As their travel is unaffected by magnetic fields, they are direct tracers of hadronic interactions. High-energy astrophysical neutrinos have been associated with active galactic nuclei (AGN) and other sources. We examine IceCube-220303A, a high-energy neutrino event of likely astrophysical origin, as a promising counterpart for WISEA,J175051.31+105645.3, a radio-quiet active galactic nucleus and the only viable source within the neutrino's uncertainty region. We carried out a multiwavelength follow-up campaign. We provide the first spectroscopic redshift and classification as a Seyfert type 2; we model the galaxy morphology and find it to be a late-type galaxy. We estimate the black hole mass using the $M_\\mathrm{BH}$-$\u03c3_\\ast$ relation. Unusually, we also detect the presence of a relativistic outflow, possibly at a projected size scale of $\\sim$8 kpc. Follow-up NuSTAR, Swift, and archival data allow us to construct a multiwavelength spectral energy distribution (SED) and calculate expected neutrino numbers. We identify WISEA,J175051.31+105645.3 as the most likely counterpart source from a spectral analysis of its expected hadronic emission."
+  },
+  {
     "title": "Spatial-Block Bagged Predictive Posteriors for Non-Gaussian Environmental Fields",
     "url": "http://arxiv.org/abs/2612.11689v1",
     "arxiv_id": "2612.11689v1",
