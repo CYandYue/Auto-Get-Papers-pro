@@ -1,5 +1,142 @@
 [
   {
+    "title": "The environment and nature of MWC 656 in Gaia DR4",
+    "url": "http://arxiv.org/abs/2612.15447v1",
+    "arxiv_id": "2612.15447v1",
+    "authors": [
+      "P. Gandhi",
+      "C. S. Stalin",
+      "S. Muneer",
+      "D. Stern",
+      "C. Knigge",
+      "Y. Zhao",
+      "K. Burdge",
+      "P. Charles",
+      "J. Casares",
+      "I. Negueruela",
+      "T. J. Maccarone",
+      "J. M\u00fcller-Horn",
+      "C. Dashwood Brown",
+      "J. R. G. Thompson",
+      "P. Nuchvanichakul"
+    ],
+    "published": "2026-12-09T18:42:37+00:00",
+    "summary": "During an investigation of the nature of the X-ray-emitting post-interaction Be binary MWC 656, we serendipitously identified a candidate tertiary star at an angular separation of $\\approx$18 arcsec with very similar parallax as well as proper-motion magnitude and direction. Spectroscopic follow-up classifies this as a likely A0V star with a spectroscopic distance and mean radial velocity compatible with MWC 656. The catalogue parallaxes differ by $2.6\u03c3$, but calibration against a sample of known visual binaries shows this tolerance to be within astrometric systematic uncertainties. Field densities give a chance-alignment probability of up to $9\\times10^{-5}$ for a similarly bright astrometric match within 18 arcsec, and only two of 1002 displaced search positions yield an equally good match for fainter candidates. These facts together favour a physical association. At a common distance of 1.98 kpc, the projected separation is $3.5\\times10^4$ au and the relative transverse speed is $0.49\\pm0.05$ km s$^{-1}$ (formal error). For the adopted mass and measured transverse speed, binding requires an absolute radial-velocity difference below 0.57 km s$^{-1}$, beyond the precision of current spectra. We find some evidence for a wide and sparse co-moving population around MWC 656. For the inner binary, the 95 per cent upper limit on the photocentre orbit is 0.061 mas at the 59-d period, consistent with a stripped companion. In an alternative black-hole companion scenario, the predicted 0.120-mas orbit of the representative model exceeds the upper limit of the astrometric-orbit fits."
+  },
+  {
+    "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+    "url": "http://arxiv.org/abs/2612.15426v1",
+    "arxiv_id": "2612.15426v1",
+    "authors": [
+      "Melis Ocal",
+      "Alexander Timans",
+      "Putri A. van der Linden",
+      "Christian A. Naesseth",
+      "Eric Nalisnick",
+      "Sezer Karaoglu",
+      "Theo Gevers"
+    ],
+    "published": "2026-12-09T18:27:21+00:00",
+    "summary": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from multiple sources, including sparse views, occlusions, and optimization effects. Existing uncertainty methods provide a variety of scores, but are often designed around particular sources of error or downstream applications. We instead propose conformal prediction as a flexible and unifying approach for calibrating such scores in the predictive image space, where ground-truth views are available. Our approach accommodates a wide range of uncertainty scores and yields pixel-wise prediction sets for novel views with finite-sample, distribution-free coverage guarantees. Applied to 3D Gaussian Splatting, we demonstrate its use through calibrated uncertainty maps and downstream tasks such as active view selection, free-space assertion, and risk-controlled pruning. Overall, our results position conformal prediction as a convenient framework for uncertainty-aware decision-making in 3D reconstruction."
+  },
+  {
+    "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
+    "url": "http://arxiv.org/abs/2612.15420v1",
+    "arxiv_id": "2612.15420v1",
+    "authors": [
+      "Aurora Rossi",
+      "Rohit Menon",
+      "Petra Mutzel",
+      "Maren Bennewitz"
+    ],
+    "published": "2026-12-09T18:22:17+00:00",
+    "summary": "Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. We show that, with an appropriate geometric representation, a simple per-organ linear projection followed by leaf self-attention matches the leaf-ranking performance of state-of-the-art graph neural network (GNN) architectures. Combined with a Vector Neuron (VN) encoder, the model guarantees invariant occlusion predictions and equivariant viewpoint selection under rotations about gravity. It achieves 0.942 NDCG@3 at both 0\u00b0 and 90\u00b0, whereas the scene-graph model SG-DOR drops from 0.906 to 0.817. Trained only on synthetic peppers, it transfers without fine-tuning to real tomato and maize scans (0.939 and 0.833 versus 0.412 and 0.615), outperforming SG-DOR even after it is fine-tuned on these crops. In iterative viewpoint selection, starting from a single partial view, it finds a view with less than 20\\% occlusion for 96.9\\% of fruits within three choices."
+  },
+  {
+    "title": "A Latent Space for Amortised Bayesian Uncertainty Quantification and Evidence Evaluation in Interferometric Visibilities",
+    "url": "http://arxiv.org/abs/2612.15383v1",
+    "arxiv_id": "2612.15383v1",
+    "authors": [
+      "Jacob L. Tutt",
+      "Peter H. Sims",
+      "Jacob Burba",
+      "Eloy de Lera Acedo"
+    ],
+    "published": "2026-12-09T17:54:34+00:00",
+    "summary": "Recovering the 21-cm power spectrum from interferometric visibilities requires a faint cosmological signal to be distinguished from foreground emission many orders of magnitude brighter, after the chromatic instrumental response has mapped both into degenerate structures, particularly on the largest spectral scales. Physically motivated Bayesian forward models provide a principled framework for joint inference and rigorous uncertainty quantification, but can require $10^4$--$10^6$ parameters, rendering posterior exploration and Bayesian-evidence evaluation computationally prohibitive. We extend BayesEoR beyond its existing tangent-plane foreground treatment by parameterising wide-field emission directly in the spherical image domain. We then derive a Karhunen-Lo\u00e8ve basis that preserves the noise-relevant prior-predictive foreground uncertainty by construction, reducing the dense system required for each marginal-likelihood evaluation. The retained rank therefore quantifies the noise-relevant dimensionality of foreground uncertainty in visibility space. Extending the model across the final $10^\\circ$ in zenith angle to the horizon increases this dimensionality by a factor of 4.63, demonstrating the disproportionate contribution of near-horizon emission and the need to propagate its uncertainty in cosmological inference. For the full-field analysis, under the instrumental configuration considered here, the method reduces the joint coefficient space from $306,163$ to just $9,551$, enabling accurate power-spectrum recovery and Bayesian-evidence evaluation in just $0.32$ GPU-hours, giving an estimated computational saving of $\\sim830$ relative to the unreduced GPU-resident implementation. Throughout, we highlight the importance of Bayesian validation, allowing robust cosmological recovery to be distinguished from apparently plausible but spurious detections caused by model misspecification."
+  },
+  {
+    "title": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
+    "url": "http://arxiv.org/abs/2612.15331v1",
+    "arxiv_id": "2612.15331v1",
+    "authors": [
+      "Michael Beigl"
+    ],
+    "published": "2026-12-09T17:18:33+00:00",
+    "summary": "Wearable computers increasingly not only recognize what happens on and around the body, but act on it: they call for help, give health advice and intervene. In this paper I argue that sensing accuracy alone is not a sufficient criterion for such systems, because accuracy is a property of the sensor, while trust is a property of the decision. I propose an evidence ladder of five steps - signal fidelity, cross-X generaliza-tion, decision utility, intervention efficacy and outcome relevance - and show with examples from the literature and from our own work at TECO/KIT that passing one step does not imply readiness for the next. One example is our re-evaluation of five PPG-based glucose estimation methods on 4626 participants: tested on an independent dataset, all five methods reached R^2 < 0, while 100% of their estimates still fell into the clinically acceptable zones A and B of the Clarke error grid. I discuss typical evaluation pitfalls (data leakage, context-blind metrics, base rates and person-specific bias) and derive acceptance criteria from the intended use and the cost of errors instead of universal accuracy thresholds. In sum, a trustworthy closed loop needs uncertainty-aware decisions, light personalization, safety bounds and the explicit option not to act. The article is based on my keynote at the UbiSense Workshop at UbiComp/ISWC 2026 in Shanghai (October 12, 2026), both the slides and the transcript."
+  },
+  {
+    "title": "Leveraging Overlapping State Estimates to Isolate Sensor Faults Given Coalitions of Sensors From a Heterogeneous Group",
+    "url": "http://arxiv.org/abs/2612.15287v1",
+    "arxiv_id": "2612.15287v1",
+    "authors": [
+      "Jaden Mecham",
+      "Floris van Breugel"
+    ],
+    "published": "2026-12-09T16:50:41+00:00",
+    "summary": "Reliable Unmanned Aerial Vehicles (UAVs) are essential for applications like search and rescue, environmental surveillance, and military operations. However, UAVs are vulnerable to sensor failures or interference. Traditionally, sensor failures are detected and mitigated by carrying redundant (duplicate) sensors, incurring undesired weight, increasing cost, and reducing performance. Reliably detecting and isolating sensor faults from a heterogeneous collection of unique sensors remains an area of active investigation. We present a method for isolating faulty sensors in UAVs using limited heterogeneous sensor sets by comparing partially overlapping sensors to check for agreement. We achieve this by projecting multiple coalitions---combinations of measurements---through a dynamics model into state space, yielding an ensemble of state estimates. Each retained estimate is then projected back into measurement space individually, giving a per-sensor score normalized by the uncertainty the filter reports for its own prediction. Across $360$ simulated scenarios spanning six fault classes, including multiplicative, additive, drift, noise, and outage faults, the faulty sensor is correctly identified in $72\\%$ of cases with 5 sensors, rising to $81\\%$ with ten sensors. Applied to real systems, this framework could enable UAVs to remain robust to sensor faults with fewer sensors, lowering the cost and providing savings in Size, Weight, and Power (SWAP)."
+  },
+  {
+    "title": "Dark-Matter-Admixed Neutron Stars in Eccentric Binaries: Fisher Forecasts with 3G and IndIGO-D",
+    "url": "http://arxiv.org/abs/2612.15276v1",
+    "arxiv_id": "2612.15276v1",
+    "authors": [
+      "Syed U. Naqvi",
+      "Hrishika P.",
+      "David Alvarez-Castillo",
+      "Arvind Kumar",
+      "Oleksii Ivanytskyi"
+    ],
+    "published": "2026-12-09T16:40:27+00:00",
+    "summary": "Gravitational-wave (GW) observations of binary neutron stars (BNSs) probe neutron-star structure through the tidal deformability $\u039b$. A dark-matter (DM) component admixed in neutron stars changes their compactness and tidal response and shifts the $\u039b(M)$ relation. We forecast how well third-generation (3G) ground-based detectors and the proposed deci-Hz space mission IndIGO-D can detect this shift. We compute $\u039b(M)$ for baryonic and DM-admixed stars by solving the two-fluid Tolman-Oppenheimer-Volkoff equations for three baryonic equations of state (SLy4, BSk22 and DD2) and DM mass fractions of 5% and 20%. We then perform a Fisher analysis with a frequency-domain inspiral model that includes point-particle terms through 3.5PN, tidal terms through 6PN and 3PN eccentric phase corrections, for the Einstein Telescope (ET), Cosmic Explorer (CE) and IndIGO-D, alone and as multiband networks. Treating a small residual eccentricity as a free parameter inflates the tidal uncertainty by a fraction that grows when deci-Hz data are added, from 7.9% for ET alone to 22.9% for ET+IndIGO-D with seven years of deci-Hz data; this penalty does not depend on the injected eccentricity. Finally, we stack a catalogue of BNS detections to forecast how many are needed to distinguish a DM-admixed from a baryonic population. For a DM fraction of 5%, a $5\u03c3$ separation requires 5-16 detections with ET alone and 2-4 with ET+CE+IndIGO-D for the three equations of state, a small fraction of one year of 3G observations. These forecasts assume a known baryonic equation of state and are therefore optimistic about attributing a tidal shift to DM."
+  },
+  {
+    "title": "Exploiting partial separability for scalable multivariate optimization of proton therapy plans",
+    "url": "http://arxiv.org/abs/2612.15275v1",
+    "arxiv_id": "2612.15275v1",
+    "authors": [
+      "Maximilian J. Hofer",
+      "Antony J. Lomax",
+      "Ye Zhang"
+    ],
+    "published": "2026-12-09T16:40:10+00:00",
+    "summary": "Automatic differentiation enables gradient-based optimization in numerous disciplines. However, due to unfavourable memory scaling of reverse-mode differentiation, high-dimensional problems involving physical simulations remain challenging. A pertinent example is treatment planning for proton radiotherapy via pencil-beam scanning, where standard practice is limited to the linear subproblem of beam-intensity modulation. Here we present a systematic approach to multivariate optimization that also incorporates pencil-beam positions, energies, and beam angles. Leveraging the partially separable structure arising from the additivity of pencil-beam doses, we compute gradients in parallel using dual numbers and accumulate them directly, without storing a large Jacobian. Memory usage is therefore effectively independent of the number of pencil beams and uncertainty scenarios. Furthermore, we use dual numbers to construct gradient-enhanced polynomial chaos expansions aimed at more sample-efficient robust optimization. Applied to eight brain-tumour cases, multivariate optimization consistently achieves less overdosing and better robustness for plans with few pencil beams than intensity-only optimization."
+  },
+  {
+    "title": "Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts",
+    "url": "http://arxiv.org/abs/2612.15204v1",
+    "arxiv_id": "2612.15204v1",
+    "authors": [
+      "Jan Ditzen",
+      "Christina Maschmann",
+      "Ovidijus Stauskas"
+    ],
+    "published": "2026-12-09T15:57:55+00:00",
+    "summary": "We develop the Information Criteria, which consistently select estimated factors used in factor-augmented forecasts. Instead of extracting factors by principal components, we use cross-sectional averages to proxy them, which is a natural choice in large macroeconomic databases. Data driven selection is important because practitioners typically face too large a number of factor proxies, which does not guarantee improvements in forecast accuracy. Also, factor-augmented forecasts usually treat the baseline observed variables as known, which is unrealistic in practice. We introduce uncertainty around this set of variables so that our criteria conduct a consistent joint selection by properly taking factor approximation error into account and demonstrate gains in forecasting accuracy in practice."
+  },
+  {
+    "title": "Uncertainty and Explainability in Cross-Domain Few-Shot Breast Ultrasound Image Segmentation",
+    "url": "http://arxiv.org/abs/2612.15184v1",
+    "arxiv_id": "2612.15184v1",
+    "authors": [
+      "Amin Golnari",
+      "Sahar Askari",
+      "Saeid Sanei"
+    ],
+    "published": "2026-12-09T15:47:30+00:00",
+    "summary": "Breast ultrasound segmentation models based on artificial intelligence systems degrade under scanner shift and can fail silently, producing confident but wrong boundaries. We show that accuracy and reliability are separable: the backbone governs the mean accuracy, while pixel-wise uncertainty from the probabilistic model makes errors reviewable without a detectable change in mean Dice. We developed a probabilistic few-shot framework for lesion segmentation, not malignancy classification, compared it with a deterministic head, and evaluated it in a retrospective, leave-one-domain-out study covering seven datasets, seven backbones, and three heads. The mean Dice depended on the backbone ($p<10^{-9}$); no head effect was detected (Friedman $p=0.65$; average block-level differences below 0.025 Dice). Deferring 21\\% most uncertain pixels raised the retained-pixel Dice from 0.785 to 0.905 and lowered pixel error from 3.95\\% to 0.83\\%, while deferring about 60\\% of lesion pixels, with the largest gains on the weakest datasets. Uncertainty concentrated on lesions, which were deferred 2.9 times faster than under proportional removal, and the lesion calibration error of the predicted-class probability (0.12) far exceeded its overall error (0.02). Therefore, uncertainty is best used to route lesion regions to expert review, with calibration reported separately for lesion pixels."
+  },
+  {
     "title": "Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions",
     "url": "http://arxiv.org/abs/2612.13680v1",
     "arxiv_id": "2612.13680v1",
