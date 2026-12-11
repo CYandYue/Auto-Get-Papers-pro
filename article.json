@@ -1,5 +1,130 @@
 [
   {
+    "title": "Tachyonic Criticality and Exact Stability Thresholds of Einasto Dark Matter Black Holes",
+    "url": "http://arxiv.org/abs/2612.17308v1",
+    "arxiv_id": "2612.17308v1",
+    "authors": [
+      "Erdem Sucu",
+      "\u0130zzet Sakall\u0131"
+    ],
+    "published": "2026-12-10T18:55:17+00:00",
+    "summary": "Regular black holes supported by matter carry Ricci curvature outside the horizon, so a scalar field coupled to that curvature can become unstable where the minimally coupled field cannot. We aim to determine when this happens for the black hole supported by an exponential Einasto density profile, and to phrase the answer in observable terms. The new element is the sign change of the curvature at a fixed radius, which opens two instability channels, one for each sign of the coupling, mirroring the scalarization channels of neutron stars with the radial order reversed. We obtain the exact interval of stable couplings variationally from a self-adjoint radial problem and compute its endpoints from zero-frequency scalar clouds. The negative endpoint follows an inverse-square law where the positive-curvature shell emerges from the horizon and equals the Breitenlohner--Freedman value at extremality, which we prove by a global positivity argument. Growth rates are mapped over the plane of halo scale and coupling and converted to physical units: unstable modes of an object as massive as Sagittarius A* grow within minutes to an hour. The shadow stays inside the Event Horizon Telescope uncertainty for every halo scale, whereas the pulsar-timing limit on the coupling closes the negative channel except in a narrow band next to extremality."
+  },
+  {
+    "title": "Gaussian Process Regression with Ordinal Mixed Inputs",
+    "url": "http://arxiv.org/abs/2612.17297v1",
+    "arxiv_id": "2612.17297v1",
+    "authors": [
+      "Sheng Jiang",
+      "Penghui Fu",
+      "Xinye Chen",
+      "Jianhua Z. Huang"
+    ],
+    "published": "2026-12-10T18:51:58+00:00",
+    "summary": "Regression in science and engineering often involves both quantitative and categorical predictors. Even at fixed quantitative covariates, an ordinal level can conceal how the response depends on a continuous input that varies within that level. Our errors-in-variables Gaussian process (EIV--GP) links the ordinal measurements to individual continuous inputs and models the mean response as a function of those inputs and the quantitative covariates. Exact measurements from a subset of individuals calibrate the levels to the physical scale of the underlying inputs. EIV--GP estimates both the mixed-input response function and the response surface on the physical input scale while imputing missing continuous inputs from the ordinal measurements and training responses. In simulations with identical grade means, EIV--GP estimated those means most accurately when the response varied smoothly within and across grades. Applications in which we withheld continuous measurements for some individuals illustrate how EIV--GP can improve response prediction while quantifying uncertainty about the missing inputs."
+  },
+  {
+    "title": "Reconstructing Cosmological Gravitational Wave Backgrounds with DECIGO under Foreground Uncertainty",
+    "url": "http://arxiv.org/abs/2612.17280v1",
+    "arxiv_id": "2612.17280v1",
+    "authors": [
+      "Diego Rios",
+      "William H. Kinney"
+    ],
+    "published": "2026-12-10T18:45:40+00:00",
+    "summary": "We present Fisher matrix forecasts for DECIGO parameter reconstruction of stochastic gravitational wave backgrounds from first-order phase transitions, scalar-induced gravitational waves, and cosmic strings. For each source, we compare instrument-only forecasts with forecasts that include a binary-neutron-star foreground and its correlated contribution to the cross-correlation variance, and we separately assess the effects that arise from marginalizing over the foreground's local merger rate density $R_0$.   This decomposition allows us to isolate the loss of sensitivity caused by the foreground's presence from the additional degradation in parameter precision that arises when its normalization is unknown and must be jointly fitted. Across all benchmarks normalized to a signal-to-noise ratio of $\u03c1=10$ in the absence of any foreground, including the binary-neutron-star foreground reduces the signal-to-noise ratio substantially. The penalty from marginalizing over $R_0$ is however strongly source-dependent. These results show that comparable detection significance need not imply comparable parameter precision, as the impact of the foreground uncertainty on source reconstruction depends strongly on spectral morphology and characteristic frequency, and must therefore be assessed on a source-by-source basis."
+  },
+  {
+    "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+    "url": "http://arxiv.org/abs/2612.17256v1",
+    "arxiv_id": "2612.17256v1",
+    "authors": [
+      "Tatiana Bielakova"
+    ],
+    "published": "2026-12-10T18:32:30+00:00",
+    "summary": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations reduce uncertainty within tasks, while more tasks provide information across tasks. We study this breadth--depth trade-off in sequential paired model comparison using a bounded task-level aGRAPA e-process with generation depth selected predictably from completed tasks. We relate the classical cost-optimal allocation rule to local e-value growth and derive an effect-aware depth under the quadratic aGRAPA approximation. Across the cost scenarios, the data-driven policies averaged over the six discovery-selected HumanEval comparisons differed from the validation-best fixed depths by at most 1.1 percentage points in rejection probability and 1.5 percentage points of budget in restricted decision cost."
+  },
+  {
+    "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+    "url": "http://arxiv.org/abs/2612.17240v1",
+    "arxiv_id": "2612.17240v1",
+    "authors": [
+      "Yuxuan Xue",
+      "Pradyumna YM",
+      "Margaret Kostyrko",
+      "Shaofeng Yin",
+      "Kai Xu",
+      "Gerard Pons-Moll",
+      "Haiwen Feng"
+    ],
+    "published": "2026-12-10T18:20:54+00:00",
+    "summary": "Reconstructing human activity from a single photograph requires understanding of both scene geometry and the interactions between people and their surroundings. Due to monocular ambiguity, a reconstruction can agree with the source image while leaving a person floating above a seat or reaching past an object in depth. We introduce PRIMA, a system that reconstructs editable holistic 3D scenes with separate objects and articulated people, organized around an interaction scene graph. A multi-modal agent infers person--object relations, each identifying a target entity and regions of the human body surface. These relations provide a shared specification for geometric optimization, agentic editing, and candidate assessment. A contact solver proposes bounded body updates, while an editing agent addresses unresolved checks by revising people, objects, and scene appearance. Candidate scenes are assessed against fixed criteria using geometric contact measurements and system-rendered multi-view evidence. On PROX and HOI-M3, PRIMA achieves contact F1 scores of 0.44 and 0.66, representing relative improvement by 22% and 50% over strongest baselines. Comparisons from a shared initialization show complementary benefits from relation-driven contact optimization and agentic refinement. The resulting scenes support reposing, relighting, material editing, and composition across reconstructions, enabling diverse downstream applications."
+  },
+  {
+    "title": "A Bridging Identity Between the Group Fourier Transform and the Strichartz Fourier Transform on the Heisenberg Group",
+    "url": "http://arxiv.org/abs/2612.17219v1",
+    "arxiv_id": "2612.17219v1",
+    "authors": [
+      "R. Lakshmi Lavanya"
+    ],
+    "published": "2026-12-10T18:04:20+00:00",
+    "summary": "We record a pointwise identity relating the classical Weyl transform and the Strichartz Weyl transform, and show that it specialises to an analogous identity relating the classical, operator-valued group Fourier transform(GFT) on the Heisenberg group to the Strichartz Fourier transform(SFT). This sharpens the previously known relation between these two transforms, which held only at the level of squared norms. This bridging identity transports results in both directions. From the GFT-side, it yields simplified, unified proofs of existing SFT results, including Hardy's and Ingham's theorems. It also yields a kernel-free proof that Strichartz Fourier multiplier operators coincide with classical joint spectral multipliers, recovering the $L^p$-boundedness and translation-invariance results of Dasgupta and Gulia without the explicit convolution-kernel computation. The same mechanism yields a positivity transfer and a weighted Plancherel identity linking the SFT to Sobolev norms. Conversely, the same identity transports a family of weighted norm inequalities for the SFT, including Pitt's inequality, a Heisenberg-Pauli-Weyl uncertainty principle, and Paley's inequality, into corresponding statements for the GFT, previously unavailable outside the case $p=q=2$. We carry both the classical and the recent sharp Bochner-Riesz boundedness thresholds for the sublaplacian to the SFT-side, where this result was previously obtained via the Strichartz Weyl transform. We show that interpolation, the natural argument available on the SFT- side alone, cannot reproduce the sharp threshold. We do not reprove the existing theorems on either side. Our contribution is the bridging identity itself, and the two-directional transport of results between the group Fourier transform and the Strichartz Fourier transform."
+  },
+  {
+    "title": "Di-hadron pair invariant-mass distributions in $e^+e^-$ annihilation at NNLO in QCD",
+    "url": "http://arxiv.org/abs/2612.17186v1",
+    "arxiv_id": "2612.17186v1",
+    "authors": [
+      "Tobias Bruschke",
+      "Levente Fek\u00e9sh\u00e1zy",
+      "Saurav Goyal",
+      "Sven-Olaf Moch",
+      "Vaibhav Pathak",
+      "V. Ravindran",
+      "Francesco Ventola"
+    ],
+    "published": "2026-12-10T17:44:48+00:00",
+    "summary": "We present the complete next-to-next-to-leading order (NNLO) QCD corrections to di-hadron production in electron-positron annihilation, differential in the energy of one hadron, the pair invariant-mass, and the polar angle. For pair invariant-masses well above the hadronic scale, the cross section factorizes into partonic coefficient functions and two single-hadron fragmentation functions. We calculate the coefficient functions using two complementary approaches: a direct calculation and a novel method based on crossing symmetry with semi-inclusive deep-inelastic scattering. The latter provides a framework that can be extended to a broader class of differential observables. Our results yield, for the first time at NNLO, the separate transverse and longitudinal contributions to the cross section. We compare our predictions with Belle measurements of $\u03c0$ and $K$ production, finding good agreement and a substantial reduction in theoretical uncertainties."
+  },
+  {
+    "title": "Physical inference of superluminous supernovae with energy-conserving flexible spectral energy distributions",
+    "url": "http://arxiv.org/abs/2612.17176v1",
+    "arxiv_id": "2612.17176v1",
+    "authors": [
+      "Nikhil Sarin",
+      "Yuval Ribak",
+      "Matthew Grayling",
+      "Steve Schulze"
+    ],
+    "published": "2026-12-10T17:40:37+00:00",
+    "summary": "The power sources of superluminous supernovae remain uncertain. Photometric observations can help distinguish them, but their interpretation is sensitive to the underlying bolometric model and how that bolometric luminosity is mapped to observed colours. Here, we apply a data-driven energy-conserving spectral framework to jointly infer explosion physics and spectral evolution. We fit the photometry and spectra of SN~2015bn together, reconstructing emission and absorption structure and predicting spectra excluded from the fit. We then analyse 154 superluminous supernovae with magnetar-plus-nickel, one-zone radioactive and structured circumstellar-interaction models. At fixed magnetar physics and physical priors, a flexible spectral energy distribution (SED) is favoured over a cutoff blackbody in 144 objects. For a typical object, spectral freedom increases the inferred ejecta mass by 32$\\%$, doubles its fractional uncertainty and raises the initial explosion energy by $0.59$ dex. With the same flexible spectral prescription, interaction has the highest evidence in 88 objects and magnetar heating in 66; none of the objects favour radioactivity. Finally, a joint fit to SN~2017gci reproduces multiple photometric features and the optical spectra with a smoothly declining bolometric luminosity. Spectral evolution can therefore produce bumps without corresponding structure in the bolometric luminosity. These results show why spectral assumptions matter both for inferring the engines of superluminous supernovae and for interpreting their light-curve structure."
+  },
+  {
+    "title": "GlycINN: Stellar Population Inference from Optical Spectra with Conditional Invertible Neural Networks",
+    "url": "http://arxiv.org/abs/2612.17117v1",
+    "arxiv_id": "2612.17117v1",
+    "authors": [
+      "N. Candebat",
+      "S. Zibetti",
+      "G. G. Sacco",
+      "F. Belfiore",
+      "E. Rossi"
+    ],
+    "published": "2026-12-10T17:07:28+00:00",
+    "summary": "Understanding galaxy stellar populations is crucial for tracing their evolution. As upcoming spectroscopic surveys produce vast datasets, fast, accurate inference is essential.   We develop and validate glycinn, a conditional Invertible Neural Network (cINN) trained via Simulation-Based Inference to rapidly infer stellar population parameters and uncertainty estimates from SDSS-like spectra.   Glycinn was trained on perturbed synthetic SDSS-like spectra for robustness across signal-to-noise ratios (S/N). We inferred light-weighted age and metallicity, mass-weighted age, age-normalised SFH duration, optical dust attenuation, and mass-to-light ratio. We explored interpretability via saliency maps and benchmarked against Bayesian, spectral-index, and photometric methods.   Leveraging full spectra, glycinn matches Bayesian accuracy at much higher speed. At S/N\\,=\\,20, average age, metallicity, dust attenuation, and mass-to-light ratio have r.m.s. errors below 0.17 dex. Errors scale as $\\sim(\\mathrm{S/N})^{-0.21}$, indicating physical degeneracies, not noise, limit high-S/N recovery. Recovering age-normalised SFH duration is feasible only for long durations. Saliency maps show the network uses the full optical range, weighting key features like Lick indices most heavily. Uncertainty estimates from latent-space sampling and Monte Carlo resampling are broadly consistent with the a-posteriori error distribution. Full-spectrum inference outperforms spectral indices or photometry alone, provided models are reliable across the range.   cINNs are a powerful tool for processing massive datasets from future spectroscopic surveys, offering both speed and uncertainty estimation. However, even our low-complexity models reveal important degeneracies that optical spectra fail to resolve, calling for complementary multi-wavelength data within machine learning frameworks to lift them."
+  },
+  {
+    "title": "Non-unique interpretations of turbulence measurements using dynamics-guided diffusion",
+    "url": "http://arxiv.org/abs/2612.17101v1",
+    "arxiv_id": "2612.17101v1",
+    "authors": [
+      "Andrew Cleary",
+      "Tamer A. Zaki"
+    ],
+    "published": "2026-12-10T17:00:18+00:00",
+    "summary": "Data assimilation (DA) seeks to interpret sparse observations of a turbulent flow to estimate all the spatio-temporal scales of motion. However, not all flow structures are observable from limited measurements, so this inverse problem can be ill-posed and may admit non-unique solutions. To identify these unobservable flow structures, we formulate a novel Navier-Stokes-guided generative diffusion model. The diffusion model samples flow states from a learned prior of the turbulent attractor, conditioned on the available spatio-temporal observations. The conditioning strongly enforces the Navier-Stokes equations to guide the sampling process towards flow states consistent with the observations and the dynamics. We analyse an ensemble of these sampled flow states to identify the unobservable flow structures from coarse-grained measurements of two-dimensional Kolmogorov flow at a moderately high Reynolds number of $Re = 400$. The unobservability of these flow structures is explained by their correlation with regions of strong vorticity-gradient production or slow strain-dominated flow, their lack of influence on the sensors, and their orthogonality to the leading observability and the linear instability modes of the system. We also present the first set of non-unique solutions on the turbulent attractor that are consistent with a single set of available observations. The results demonstrate the potential of learned turbulent priors to design novel measurement strategies informed by flow structure observability, improve reconstruction accuracy and enable uncertainty quantification in high-consequence data assimilation problems."
+  },
+  {
     "title": "The environment and nature of MWC 656 in Gaia DR4",
     "url": "http://arxiv.org/abs/2612.15447v1",
     "arxiv_id": "2612.15447v1",
