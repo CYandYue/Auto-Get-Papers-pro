@@ -1,5 +1,141 @@
 [
   {
+    "title": "Physics-Factorized Design Representations for Robust Topology Optimization",
+    "url": "http://arxiv.org/abs/2612.22890v1",
+    "arxiv_id": "2612.22890v1",
+    "authors": [
+      "Maryam Maghazeh",
+      "Subhayan De"
+    ],
+    "published": "2026-12-14T18:44:21+00:00",
+    "summary": "Learning from previously optimized structures offers a means of constructing reusable design representations, but layouts generated under deterministic conditions need not perform well under uncertainty. This study develops a physics-factorized design representation that separates structural coordinates from explicit loading and material descriptors while retaining their interactions through a differentiable decoder. A conditional variational autoencoder is trained on deterministic optimal topologies, and robust designs are synthesized by optimizing the reduced coordinates using finite element sensitivities propagated through the decoder and a volume matched projection. In particular, a virtual load modifies the layout without altering the underlying physical uncertainty model, and starting the optimization from virtual loads spread over the uncertainty range reaches layouts that differ from the nominal design. Numerical studies involving 520 robust design problems across two- and three-dimensional examples demonstrate the effectiveness of the proposed framework with 10 to 18 times fewer online finite element solves. The results highlight the importance of explicit physical conditioning, training coverage, and multi-start initialization in the reduced space, while demonstrating the utility of element-space refinement when the training designs cover the condition space sparsely. The proposed framework thus enables the computationally efficient reuse of deterministic design knowledge for robust design synthesis, with the offline computational cost amortized over repeated design queries."
+  },
+  {
+    "title": "Policy optimization under quantile constraints with an application to medical supply procurement for camps for forcibly displaced people",
+    "url": "http://arxiv.org/abs/2612.22889v1",
+    "arxiv_id": "2612.22889v1",
+    "authors": [
+      "Dan Cunha",
+      "Muhammad H. Zaman"
+    ],
+    "published": "2026-12-14T18:44:09+00:00",
+    "summary": "Optimizing medical supplies for camps for forcibly displaced people is a difficult task. Orders typically need to be placed over a year in advance, accounting for 3-6 months before delivery. The number of people arriving to and departing from camp, as well as their morbidities, are functions of stochastic systems such as conflict, climate events, and economics. Furthermore, due to constrained resources, demographic and prescription data from camps are typically collected at the population level and at monthly time intervals, making it difficult to know which people have been treated and which people have departed from camp. We provide a causal framework for combining models of displacement and morbidity drivers, along with models of camp medical operations, to address the medical-demand forecasting and optimization problems. We provide identification of the forecasted quantiles of potential untreated cases within a Markov setting. The optimization problem is then formulated as minimizing the amount of ordered medical supplies, under the constraint that the quantile of potential untreated cases is 0, under an intervention that additional medical supplies are delivered months after ordering. The additional medical supplies are treated as a shift intervention from the remaining medical supplies in camp at the time of delivery. A gradient-based methodology is developed to scale medical supply optimization for large numbers of potential morbidities. A simulation framework is provided with an example of optimizing supplies for 100 morbidities under four different conflict-displacement scenarios. In the study, we compare the quantile based constraints against current UNHCR protocols and demonstrate the importance of uncertainty control using quantile constraints."
+  },
+  {
+    "title": "SI-traceable, packaged photonic thermometer",
+    "url": "http://arxiv.org/abs/2612.22784v1",
+    "arxiv_id": "2612.22784v1",
+    "authors": [
+      "Michal Chojnacky",
+      "CH. S. S Pavan Kumar",
+      "Kevin O. Douglass",
+      "Thinh Q. Bui",
+      "Klaus Natorf Quelhas",
+      "Franklyn J. Quinlan",
+      "Alessandro Restelli",
+      "Nikolai N. Klimov"
+    ],
+    "published": "2026-12-14T17:48:07+00:00",
+    "summary": "Photonic thermometry offers a promising alternative to resistance-based temperature sensing, yet practical implementations capable of SI-traceable measurements with millikelvin-level uncertainties remain limited. Here, we demonstrate a fully packaged silicon photonic thermometer, the Standard Photonic Thermometer (SPoT), designed for compatibility with established resistance thermometry infrastructure. Using four month of side-by-side measurements with a calibrated standard platinum resistance thermometer (SPRT) from 10 \u00b0C to 90 \u00b0C, we develop SI-traceable SPoT calibration functions relating resonance frequency to temperature. Two independent interrogation methods, resonance scanning and offset-sideband locking, produce consistent calibration functions, with local temperature responsivities differing by no more than 0.08% across the measured range. The SPoT resolves millikelvin-level temperature fluctuations over timescales from minutes to hours, and an uncertainty analysis of the SPoT device, interrogation systems, and temperature reference yields combined standard uncertainties (k = 1) of 1.67 mK and 2.61 mK, respectively. Resonance-scanning uncertainty is dominated by the reference temperature environment rather than the photonic sensor or readout system; offset-sideband locking introduces an additional frequency noise contribution. Compatibility with temperature scale-defining fixed-point cells provides a clear pathway to sub-millikelvin uncertainties, establishing SPoT as a competitive, SI-traceable approach for precision temperature metrology."
+  },
+  {
+    "title": "The Complete Computational Complexity of Discounted Robust Markov Decision Processes",
+    "url": "http://arxiv.org/abs/2612.22698v1",
+    "arxiv_id": "2612.22698v1",
+    "authors": [
+      "Marnix Suilen",
+      "Guillermo A. Perez"
+    ],
+    "published": "2026-12-14T17:04:34+00:00",
+    "summary": "We study the computational complexity of robust Markov decision processes (RMDPs). In an RMDP, the agent selects actions while an adversarial nature chooses a transition function from an uncertainty set, represented as a rational convex polytope given by halfspaces. The \\emph{robust policy existence} problem asks whether one randomized history-dependent policy can guarantee expected discounted reward of at least a given threshold, for every such choice in the uncertainty set. If nature chooses independently for each state-action pair, the RMDP is $(s,a)$-rectangular and the problem is $\\mathsf{P}$-complete. We compute the exact value and an optimal policy in polynomial time even for a binary-encoded discount factor. If nature's choices are independent across states but may be coupled across actions, the RMDP is $s$-rectangular and the problem is $\\mathsf{PosSLP}$-complete. The same holds for the discounted value-threshold problem for concurrent stochastic games. Both $\\mathsf{PosSLP}$-completeness results hold for every fixed rational discount factor in $(0,1)$. With dependencies across states, the RMDP is non-rectangular and policy existence is undecidable, specifically co-r.e.-complete even for two actions and a fixed discount. We show that it is nonetheless possible to approximate the value to arbitrary precision, although attaining it may require infinite memory. Finally, we also consider finite-memory policies represented by finite-state controllers (FSCs) for non-rectangular RMDPs. Deciding whether a given rational FSC meets the threshold is $\\forall\\mathbb{R}$-complete. For $k$ given in unary, deciding whether some randomized FSC with at most $k$ memory states meets the threshold is $\\exists\\forall\\mathbb{R}$-complete. The latter problem allows arbitrary real probabilities."
+  },
+  {
+    "title": "SliderField: Fast Dense Sliders via Gaussian Random Fields",
+    "url": "http://arxiv.org/abs/2612.22682v1",
+    "arxiv_id": "2612.22682v1",
+    "authors": [
+      "Yu Duan",
+      "Silong Yong",
+      "Soo Ye Kim",
+      "Yilin Wang",
+      "Zhixin Shu",
+      "Tianyu Wang",
+      "Mang Tik Chiu",
+      "Xu Ma",
+      "Ayush Shrivastava",
+      "Ding Liu",
+      "Lingzhi Zhang",
+      "Yuqian Zhou",
+      "Eli Shechtman",
+      "Sohrab Amirghodsi",
+      "Xiaohang Zhan"
+    ],
+    "published": "2026-12-14T16:54:53+00:00",
+    "summary": "Dense sliders give a user fine-grained continuous control of the strength of an edit, such as the age of a face or the speed of a motion in a video. Existing slider methods, however, render every strength as a separate generation, which makes a slider many times more expensive than a single edit. We observe that this computation is highly redundant: the frames of a slider differ only in the strength, and the velocity predicted by the network varies smoothly along the strength as well as along the denoising steps. Slider acceleration thus becomes a problem on a strength-by-step grid, in which one has to decide which cells to compute with the network and how to predict the rest. We present SliderField, a training-free method that answers both questions with a Gaussian random field fitted during sampling: the field predicts the velocities of the skipped cells from the computed ones, and its uncertainty determines where the network is run next. We evaluate SliderField on image and video models, on sliders with one and two attributes, and on samplers with 4 to 50 steps. At about four to five times fewer model calls, its result stays 3.5 to 27 times closer to the fully computed slider than that of the best step-caching method at the same cost, and, compared with simple frame interpolation between keyframes, it reduces the double exposures that appear when a slider changes geometry or content. In a human study, participants preferred SliderField over the accelerated baselines overall."
+  },
+  {
+    "title": "Quantile regression for panel data with higher-order autoregressive errors: Estimation and panel-robust inference",
+    "url": "http://arxiv.org/abs/2612.22660v1",
+    "arxiv_id": "2612.22660v1",
+    "authors": [
+      "Ariel Linden"
+    ],
+    "published": "2026-12-14T16:45:54+00:00",
+    "summary": "Quantile regression examines changes across the outcome distribution, but panel applications must account for dependence within and between units. This study extends Cochrane-Orcutt (CO) and Prais-Winsten (PW) quantile regression with higher-order autoregressive errors to panel data. Monte Carlo simulations compare these estimators with quantile regression using heteroskedasticity- and autocorrelation-consistent (HAC) inference across panel dimensions, dependence structures, innovation distributions, and quantiles. PW estimation with score-based panel-corrected standard errors (PCSE) provided the most favorable combination of precision and inferential calibration in the designs examined. PW was more efficient than CO, particularly in short, persistent series. Standard errors that accounted for autoregressive errors but ignored cross-panel correlation underestimated uncertainty. HAC inference generally over-rejected under positive persistence, and its apparent power advantage largely disappeared after size adjustment. Additional analyses demonstrated that covariance adjustment did not compensate for omitted autoregressive dynamics. An application to monthly PM2.5 concentrations across nine San Francisco Bay Area counties illustrates the methods. Implemented in the community-contributed Stata package xtqregark, PW estimation with PCSE offers a practical starting point, alongside careful specification of trends, seasonality, and autoregressive dynamics."
+  },
+  {
+    "title": "Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures",
+    "url": "http://arxiv.org/abs/2612.22643v1",
+    "arxiv_id": "2612.22643v1",
+    "authors": [
+      "Heisam Moustafa",
+      "Sebastian Schaffer",
+      "Claus O. W. Trost",
+      "Alexander Kovacs",
+      "Lukas Exl",
+      "Harald Oezelt"
+    ],
+    "published": "2026-12-14T16:37:21+00:00",
+    "summary": "Relating the performance of permanent magnets to their microstructure typically relies on expensive micromagnetic simulations. We develop a graph neural network surrogate for an embedded Stoner-Wohlfarth reduced-order model (ESW). We train it on 1612 synthetic microstructures, represented as grain adjacency graphs. All have the material properties of Nd2Fe14B and a non-magnetic intergranular phase. Three independently trained models predict coercivity, maximum energy product, and the applied field at which each grain switches. For coercivity, an R^2 = 0.97 is achieved on the test set. Gradient-based saliency analysis identifies the magnetocrystalline easy-axis orientation as the dominant feature for all prediction targets. Consistent with this finding, the maximum energy product without the non-magnetic phase can be described by a function of the volume-weighted easy-axis orientation alone. The maximum energy product of the magnet follows by multiplying with the squared volume fraction of the magnetic grains. Coercivity, by contrast, depends strongly on the microstructure. On larger microstructures outside the training range, the coercivity model still reaches R^2 = 0.82. Predictive uncertainty is quantified using heteroscedastic variance estimation, Monte Carlo dropout, and deep ensembles. While both approaches give accurate predictions and reasonable uncertainty estimates within the training distribution, in our setup only deep ensembles reliably predict higher epistemic uncertainty for out-of-distribution microstructures. Finally, the surrogate is applied to grain structures whose grain-size distribution and easy-axis misalignment are not well covered by the training data. It qualitatively reproduces the grain-size dependence of coercivity predicted by the ESW and observed experimentally in sintered NdFeB magnets, but systematically overestimates the coercivity."
+  },
+  {
+    "title": "Supervised inversion of Stokes profiles in Hanle-Zeeman regime",
+    "url": "http://arxiv.org/abs/2612.22531v1",
+    "arxiv_id": "2612.22531v1",
+    "authors": [
+      "Pietro Benedusi",
+      "Melanie Tonarelli",
+      "Simone Riva",
+      "Gioele Janett",
+      "Fabio Riva",
+      "Luca Belluzzi"
+    ],
+    "published": "2026-12-14T15:43:31+00:00",
+    "summary": "Inferring the magnetic fields of the outer solar atmosphere is a major challenge. A promising diagnostic tool is the magnetic sensitivity of scattering polarization signals in strong resonance lines. We aim to develop an efficient method to infer the stratified solar magnetic field vector, from Hanle and Zeeman polarization signatures. We present the first supervised neural network pipeline for inverting scattering polarization signals, predicting the stratified magnetic field via Gaussian distributions, whose variances quantify uncertainties. We trained the network on a synthetic dataset of 10000 random magnetic field configurations and corresponding emergent Stokes profiles computed with the TRIP code. As a first application, we considered the Ca I line at 4227 A, modelled in a 1D plane-parallel atmosphere, accounting for the Zeeman effect, scattering polarization, and partial frequency redistribution (PRD). To improve inference accuracy and explainability, we extracted physically motivated features from the input Stokes profiles and injected them into the network fully connected trunk, bypassing the convolutional encoder. Assuming a known thermal stratification, the network recovers the height-dependent magnetic field, exhibiting good robustness to noise. Additional tests assessed the contribution of the injected features, underscored the importance of accurately modeling PRD effects, and revealed ambiguities in the inferred transverse magnetic field. The predicted variance is effective in quantifying uncertainties and identifying the height ranges to which the emergent Stokes profiles are sensitive. The proposed method is computationally efficient in training and inference, enabling real-time applications. Even at moderate photon noise levels, the network accurately retrieves the longitudinal and transverse magnetic field components, together with reliable uncertainty estimates."
+  },
+  {
+    "title": "QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance",
+    "url": "http://arxiv.org/abs/2612.22469v1",
+    "arxiv_id": "2612.22469v1",
+    "authors": [
+      "Haji Gul",
+      "Piotr Koniusz"
+    ],
+    "published": "2026-12-14T15:20:49+00:00",
+    "summary": "Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation. However, they often contain semantic noise, which refers to incorrect but seemingly reasonable facts (triples). Detecting these errors at scale is difficult because manual verification requires significant time. Although tri-embedding ensembles such as TREND (Tri-embedding Noise Detection) improve automated detection, they have various limitations: (i) they rely only on structural embedding signals and overlook the world knowledge captured by large language models (LLMs); (ii) they produce uncalibrated scores and cannot express uncertainty; and (iii) they require manual review of all flagged triples, keeping review costs proportional to the number of flagged triples. This study introduces QuERA, a neuro-symbolic detector that combines LLMs with KG reasoning. QuERA (a) combines KG embeddings with a retrieval-augmented LLM-based evidence verifier, (b) estimates the probability of noise and the level of uncertainty using a deep ensemble, and (c) uses a selective-routing strategy to forward only uncertain triples for further review. QuERA is evaluated on FB13 and WN11 using 10%, 20%, and 40% injected semantic noise. It achieves an average detection accuracy of 90.7%, outperforming TREND (87.1%) and KG-BERT (86.4%), with greater improvements at higher noise levels. It also reduces the Expected Reliability Error from 8.7% to 2.3%, nearly halves the Area Under the Risk-Coverage Curve (AURC) from 0.062 to 0.030 compared with a confidence-based approach, and reduces the number of triples requiring review by 60-68% while maintaining high KG accuracy after review. QuERA thus advances cost-aware, trustworthy KG quality assurance and operationalizes the LLM-based validation direction that prior work identified as future research."
+  },
+  {
+    "title": "CASCADE: Calibration-Aligned, Structure-Aware, Self-Consistent Refinement of Noisy Knowledge Graphs",
+    "url": "http://arxiv.org/abs/2612.22468v1",
+    "arxiv_id": "2612.22468v1",
+    "authors": [
+      "Haji Gul",
+      "Piotr Koniusz"
+    ],
+    "published": "2026-12-14T15:20:35+00:00",
+    "summary": "Knowledge graphs (KGs) are contaminated by erroneous triples that degrade downstream tasks such as Knowledge Graph Completion (KGC). Existing LLM-based cleaners rely on a single greedy judgment, accept uncalibrated answers, and refine triples using semantic similarity alone, neglecting uncertainty and graph structure. We propose CASCADE (Calibration-Aligned, Structure-Aware, Self-Consistent Adaptive Detection and rEfinement), a neuro-symbolic framework that (1) aggregates K stochastic self-consistency reasoning chains into a soft vote, using disagreement entropy as an uncertainty signal; (2) fuses the LLM vote with GNN-style structural plausibility and calibrates the result to minimise Expected Calibration Error (ECE); (3) uses an adaptive abstention gate to defer low-confidence decisions for review; and (4) refines flagged triples using semantic similarity, structural plausibility, and LLM agreement, committing a correction only when it clears an acceptance threshold. On WN18RR and FB15k-237 under 10%, 20%, and 30% injected noise, CASCADE improves noise-detection F1 over the strongest prior LLM-based detector (LLM_sim) by up to 2.7 points, reduces ECE by 70%, and lifts refinement accuracy by 4 to 6 points. It yields the best downstream KGC performance among all evaluated noise-handling baselines, most notably under high-noise conditions, where reliable uncertainty estimates matter most."
+  },
+  {
     "title": "Individualized predictive uncertainty via distributional random forests",
     "url": "http://arxiv.org/abs/2612.19021v1",
     "arxiv_id": "2612.19021v1",
