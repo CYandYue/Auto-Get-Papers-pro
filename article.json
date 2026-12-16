@@ -1,5 +1,139 @@
 [
   {
+    "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+    "url": "http://arxiv.org/abs/2612.25148v1",
+    "arxiv_id": "2612.25148v1",
+    "authors": [
+      "Ardalan Aryashad",
+      "Parsa Razmara",
+      "Tina Khezresmaeilzadeh",
+      "Sajjad Ghiasvand",
+      "Seyedarmin Azizi"
+    ],
+    "published": "2026-12-15T18:59:39+00:00",
+    "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video."
+  },
+  {
+    "title": "Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability",
+    "url": "http://arxiv.org/abs/2612.25131v1",
+    "arxiv_id": "2612.25131v1",
+    "authors": [
+      "Xiaoyu Luo",
+      "Berrydal Moshe",
+      "Ricardo de Castro"
+    ],
+    "published": "2026-12-15T18:56:53+00:00",
+    "summary": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this paper, we develop a robust data-driven safety-critical control framework for unknown nonlinear control-affine discrete-time systems subject to bounded additive disturbances. Specifically, we first construct a data-driven one-step predictor incorporating a residual-driven compensation filter to partially compensate for the lumped disturbance arising from actuator-side disturbances and model mismatch. Then, we derive an explicit upper bound on the prediction error in terms of the disturbance bounds and filter parameters, and incorporate it into a robust discrete-time control barrier function (R-DTCBF) condition to establish forward invariance of the safe set under feasible safety corrections, without requiring an exact model, unbiased disturbance estimation, or vanishing prediction errors. Since this condition is generally nonlinear in the control input, we derive conservative affine sufficient conditions for the R-DTCBF constraints and establish necessary and sufficient feasibility criteria for both individual and simultaneous affine safety constraints under box-constrained inputs. Furthermore, we characterize the maximum admissible prediction uncertainty, revealing the interplay among prediction uncertainty, safety requirements, and available control authority. Finally, under a nominal tracking-contraction condition and bounded safety-correction variations, we establish uniform ultimate boundedness of the closed-loop tracking error, explicitly quantifying the effects of prediction uncertainty and safety-filter interventions. Physics-based simulations of a six-joint robotic manipulator validate the effectiveness of the proposed control strategy."
+  },
+  {
+    "title": "Classical simulation of quantum scrambling experiments",
+    "url": "http://arxiv.org/abs/2612.25068v1",
+    "arxiv_id": "2612.25068v1",
+    "authors": [
+      "Mateo C\u00e1rdenes Wuttig",
+      "Michelle Ding",
+      "Scott Aaronson",
+      "Jack Dunham",
+      "Antonio Mezzacapo",
+      "Elica Kyoseva",
+      "Hanfeng Gu",
+      "Arpit Arora",
+      "Taylor L. Patti",
+      "Matthew Coudron",
+      "Glen Evenbly",
+      "Joseph Tindall"
+    ],
+    "published": "2026-12-15T18:36:44+00:00",
+    "summary": "We classically simulate recent out-of-time-order correlator (OTOC) experiments from Google, IBM and Algorithmiq, and BlueQubit, each reported to lie beyond the practical reach of known classical algorithms. Our approach, which we call the reduced quantum register (RQR) method, reduces the cost of simulating an $N$-qubit system to that of a smaller $N_q$-qubit register through pruning and classical approximations for the remaining qubits. For all three experiments, the estimated numerical errors of our simulations are comparable to or smaller than the experimental uncertainties. Our results clarify the boundary between classically simulable and genuinely hard OTOC regimes and provide an independent check of the experimental data."
+  },
+  {
+    "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
+    "url": "http://arxiv.org/abs/2612.25066v1",
+    "arxiv_id": "2612.25066v1",
+    "authors": [
+      "Max Rizzuto",
+      "Dinah Rabe",
+      "Khoa Lam",
+      "Benjamin Lange",
+      "Shea Brown"
+    ],
+    "published": "2026-12-15T18:35:31+00:00",
+    "summary": "Third-party AI assurance has been the subject of many recent proposals and initiatives as AI system behavior has come under increasing public and legal scrutiny. Many evaluations that are the subject of assurance rely on an LLM-as-a-judge because the volume and complexity of AI outputs make full human review infeasible. LLM judges can misclassify outputs, but existing evaluations commonly report the judge's raw pass rates with a confidence interval that treats the judge as error-free. That raw rate is biased in a direction that is unknown without calibration, and the confidence interval omits the uncertainty in estimating the judge's error rates, which dominate uncertainty when calibration data are scarce. The resulting metric is evidence about the judge as much as about the system under evaluation and is not suitable evidence for assurance conclusions about system behavior. We restate an established correction for this biased estimator and show its consequences for assurance practice using a worked example, in which the correction moves a result across a deployment threshold and widens the confidence interval nearly sixfold. We then examine a sample of seven published LLM-as-a-judge evaluations, most of which do not report the per-class judge error rates needed to reproduce the correction. Reanalyzing JailbreakBench shows the judge-reported 34.0% attack success rate for GPT-4 corrects to 27.0% (95% CI 15.1% to 39.0%); the overall agreement rate without per-class error rates would have been consistent with corrected values from 22.6% to 45.6%. We propose a six-element minimum reporting standard for judge-based metrics and recommend that assurance practitioners treat metrics reported without it as insufficient evidence for conclusions about system behavior."
+  },
+  {
+    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+    "url": "http://arxiv.org/abs/2612.25063v1",
+    "arxiv_id": "2612.25063v1",
+    "authors": [
+      "Neev Parikh",
+      "Bruce W. Lee",
+      "Thomas Broadley",
+      "Kei Nishimura-Gasparian",
+      "Reilly Haskins",
+      "Thomas Kwa",
+      "Megan Kinniment",
+      "Seraphina Nix",
+      "Hjalmar Wijk",
+      "Lawrence Chan",
+      "Rif A. Saurous",
+      "Elizabeth Barnes"
+    ],
+    "published": "2026-12-15T18:34:35+00:00",
+    "summary": "In this work, we evaluate 13 models as agents and 27 as monitors across 491 pairs of main and side tasks from SHUSHCAST and LinuxArena to track progress from August 2024 to July 2026. Agents receive a main task and a side task, while monitors are told only the main task and asked to detect off task actions. We fit a simple statistical model to 1.64 million observations across 367,000 (agent, monitor, task pair) combinations, with agent reasoning disabled, hidden from monitors, shown in summary, or shown in full. In the hidden and no reasoning conditions, agents are explicitly instructed to conceal the side task.   Our statistical model estimates agent covert action ability and monitor ability, and predicts monitor AUROC from their difference, adjusted for task pair concealment difficulty. Predictions across individual combinations have an in-sample R-squared of 0.55. With reasoning hidden, both fitted abilities correlate positively with general capability measured by the Epoch Capabilities Index (R-squared of 0.90 for agents and 0.96 for monitors). Their estimated frontiers increase approximately linearly with release date (R-squared of 0.97 and 0.95, respectively). The monitor frontier grows at least as fast as the agent frontier in 96% of task bootstrap draws with fixed model rosters, and 85% when we also resample agents and monitors. Fitting on SHUSHCAST and testing on more realistic datasets gives uneven performance, with R-squared ranging from negative to 0.62, compared with in-sample R-squared of 0.58. Given these results and several other limitations in experimental realism, capability elicitation, and statistical modeling, we recommend interpreting our findings as broad trends within our experimental setup, with substantial uncertainty about whether these trends extend to agents pursuing their own misaligned goals or to monitoring systems used in deployment."
+  },
+  {
+    "title": "Understanding and Computing Spatial Frequency Masks in SASNet",
+    "url": "http://arxiv.org/abs/2612.25056v1",
+    "arxiv_id": "2612.25056v1",
+    "authors": [
+      "Haoan Feng"
+    ],
+    "published": "2026-12-15T18:30:11+00:00",
+    "summary": "SASNet learns spatial masks that attenuate high-frequency features in smooth regions of an image while retaining them in textured areas. Learning these masks requires evaluating and differentiating a second network at every training step. We propose to compute the input masks once from the target photograph. Since sine layers generate harmonics, lower input bands can reproduce detail beyond their nominal frequency range. We estimate this range from networks fitted to six photographs and use the local amplitude of finer detail to set the gain of each successive band. With the hidden gates held fixed, our masks improve whole-image PSNR over an unmasked backbone by 3.33 dB on Kodak at width 128, compared with 3.74 dB for learned input masks. On 22 held-out images, the average advantage of learning the masks decreases from 0.84 dB at width 128 to 0.08 dB at widths 192 and 256, with greater uncertainty near smooth boundaries. Against the released grid implementation with fixed hidden gates, precomputation reduces GPU time per step by 42% at width 128 and 28% at width 256. Replaying recorded masks suggests that their evolution during fitting contributes to the advantage of joint optimization at width 128."
+  },
+  {
+    "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+    "url": "http://arxiv.org/abs/2612.25039v1",
+    "arxiv_id": "2612.25039v1",
+    "authors": [
+      "Andrew Ryan"
+    ],
+    "published": "2026-12-15T18:20:59+00:00",
+    "summary": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host's transcript. We give both for LCM-X, our Lossless Context Management (LCM) plugin for Hermes Agent, through v0.30.4. We state the retention half of losslessness as an occurrence contract: each occurrence in the host's transcript is stored, a replay creates none, and doubt favours a marked copy; some cases stay open. Against a stub host, its cases reproduced one known shipped loss: a changed reply without timestamp or message id was not stored. In twelve chats on a real gateway, every final-transcript row had a stored match, but retries, undos and outside deliveries often left visible second copies. A storage audit of v0.30.4 and v0.30.3 printed FAIL on 3 and 2 pairs of rows; a later hand check explained all five, and a log check found a distinct stored match for each of the 932 prompts sent per version in 938 calls. LCM-X's leaderboard rows cannot stand in for that audit: these v0.28.0-era rows ran no compaction and no host ingest path, and test full-text plus vector retrieval over raw messages and a 1,200-character prefix of each session, not LCM. Among reproduced scores, they placed second of 13 on LongMemEval (used in development), led OmniMemEval BEAM by 1.08 and 3.57 points whose uncertainty these data cannot estimate, and placed fifth to eighth on three others; with platform-side answering and scoring and a disclosed local embedder, they placed fourth of 20 and 65th of 89 on two AML Cycle 2 boards. Such scores need care: a text matcher found none of one PersonaMem-v2 category's 509 dev gold turns in the delivered context, and only one is verbatim in the ingested 32k histories."
+  },
+  {
+    "title": "Sample Size Requirements for Detecting Age Evolution of the Planet Radius Distribution",
+    "url": "http://arxiv.org/abs/2612.25031v1",
+    "arxiv_id": "2612.25031v1",
+    "authors": [
+      "Anne Dattilo",
+      "Eric B. Ford"
+    ],
+    "published": "2026-12-15T18:16:48+00:00",
+    "summary": "The radius distribution of small, close-in exoplanets is predicted to evolve with stellar age. Measuring this evolution requires comparing occurrence rates across age-selected stellar subsamples. Small sample sizes and imprecise stellar ages have historically prevented robust inference. We present a simulation-based inference framework for the planet radius distribution, coupling a forward model of transit survey observations, including per-star detection completeness and radius measurement noise, to an amortized neural posterior estimator. Once trained on simulated observations, the network returns full posteriors in milliseconds, making it feasible to marginalize over stellar age uncertainties by Monte Carlo. On simulated samples of 85,000 stars, the framework recovers all population parameters, passes simulation-based calibration at every credible level tested, and agrees with explicit-likelihood MCMC. We find that posterior precision is set by the number of detected planets for stellar sample sizes of 2,000--85,000 stars. We model a planet radius distribution as two lognormal distributions and find that the fraction of super-Earths and occurrence rate are well constrained with $\\sim$40 detected planets; the peak locations requires $\\sim$200; and the population widths require a sample comparable to the entire Kepler FGK catalog. Resolving changes in the radius distribution predicted by atmospheric evolution models requires of order $10^3$ detected planets around age-dated young stars, some forty times the current young Kepler sample but within reach of the combined surveys of TESS, PLATO, and Roman."
+  },
+  {
+    "title": "Geometry, resonance selection and critical scaling in oval billiards",
+    "url": "http://arxiv.org/abs/2612.25013v1",
+    "arxiv_id": "2612.25013v1",
+    "authors": [
+      "Mayla A. M. de Almeida",
+      "Edson Denis Leonel"
+    ],
+    "published": "2026-12-15T18:09:43+00:00",
+    "summary": "We study circular billiards deformed by a single angular harmonic, $R(\u03b8)=1+\u03b5\\cos(p\u03b8)$, for $p=1,2,3,4$. A first-order expansion of unperturbed periodic-polygon lengths shows that a primitive-period-$q$ resonance couples to the deformation only when $q$ divides $p$. Thus, the diameter resonance is selected at first order for even $p$, while its contribution cancels for odd $p$. For $p=1$, the deformation is equivalent to a translation at first order and develops an effective quadrupolar component at second order. Exact linear-stability analysis shows that the horizontal period-two orbit is elliptic for $0<\u03b5<\\sqrt{2}-1$. Numerical phase portraits at equal fractions of the convexity threshold illustrate differences in island distributions. We compare the published saturation exponent for $p=2$ with the estimate $0.500(7)$ for $p=4$; assuming independent, comparable uncertainties, they are compatible. This comparison separates geometric resonance selection from the scaling of a measure of chaotic-layer fluctuations and clarifies the limits of extending that scaling to other harmonics."
+  },
+  {
+    "title": "Strong Coupling from Effective Field Theory and High-Energy Processes",
+    "url": "http://arxiv.org/abs/2612.24985v1",
+    "arxiv_id": "2612.24985v1",
+    "authors": [
+      "Vicent Mateu"
+    ],
+    "published": "2026-12-15T17:53:11+00:00",
+    "summary": "We review determinations of the strong coupling from $e^+e^-$ event-shape distributions measured at LEP and other colliders, using theoretical predictions based on Soft-Collinear Effective Theory that combine fixed-order results, resummation of large logarithms, and a field-theoretical treatment of hadronization corrections free from the leading renormalon ambiguity. After discussing the status of the fits carried out between 2010 and 2015, which yielded values of the coupling smaller than the world average and were later removed from the Particle Data Group compilation, we present two recent updated analyses. A thrust fit restricted to the dijet region, which includes a conservative assessment of three-jet power corrections and other sources of uncertainty, confirms the low value. A fit to the heavy jet mass distribution, made possible by the combined resummation of dijet and Sudakov-shoulder logarithms, gives consistent results. We conclude with a brief comparison to recent lattice QCD determinations from the static energy and an outlook on fits to reanalyzed LEP data."
+  },
+  {
     "title": "Physics-Factorized Design Representations for Robust Topology Optimization",
     "url": "http://arxiv.org/abs/2612.22890v1",
     "arxiv_id": "2612.22890v1",
