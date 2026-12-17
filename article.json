@@ -1,5 +1,146 @@
 [
   {
+    "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+    "url": "http://arxiv.org/abs/2612.27189v1",
+    "arxiv_id": "2612.27189v1",
+    "authors": [
+      "Renjitha Kulavil",
+      "Hari Prasad"
+    ],
+    "published": "2026-12-16T18:51:33+00:00",
+    "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings. By varying the calibration pool while holding the trained model and test questions fixed, we isolate the effect of calibration exposure on empirical coverage. Across three MMLU splits with Qwen2.5-1.5B, two epochs of answer-letter supervision reduce coverage from 90.0% with reserved calibration examples to 59.1% with exposed examples at a nominal 90% target. Mean prediction set size decreases from 2.28 to 0.98 options, with 8.2% of prediction sets empty under exposed calibration. Even when only half of the calibration examples are exposed, coverage averages 81.1%. The magnitude of coverage degradation varies across models, supervision strategies, nonconformity scores, and random seeds. In a retrospective comparison, a cumulative score improves exposed coverage to 85.3% on the reference task while increasing mean prediction set size to 2.54. We further examine which examples lose coverage, why text-based membership scores can fail to detect these effects, and whether pre-exposure checkpoints can help estimate replacement calibration thresholds. An observational analysis of DBpedia-14 illustrates the difficulty of attributing undercoverage to historical training exposure. Our findings highlight the importance of calibration data provenance for reliable uncertainty quantification in language models, while leaving the prevalence and magnitude of incidental exposure unresolved."
+  },
+  {
+    "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
+    "url": "http://arxiv.org/abs/2612.27166v1",
+    "arxiv_id": "2612.27166v1",
+    "authors": [
+      "Alexander Agroskin",
+      "Hilde K\u00fchne"
+    ],
+    "published": "2026-12-16T18:42:21+00:00",
+    "summary": "Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading to a drop in efficiency compared to autoregressive training. This loss sparsity is exacerbated by the general sparsity inherent to multimodal data, where many tokens do not require multimodal information and so contribute little to cross-modal alignment. To strengthen the training signal, we propose Focused Diffusion (FoDi), an approach that shifts the masking during training towards multimodally important tokens. Using the priors of autoregressive multimodal models, we score every token in the training corpus and increase the masking probability for those with higher scores. We use the proposed method to convert various autoregressive VLMs into discrete diffusion VLMs and evaluate the resulting models on a variety of vision-language benchmarks. The results show that models converted with FoDi consistently outperform discrete diffusion VLMs trained with uniform masking across different inference budgets, resulting in new state-of-the-art diffusion VLMs at the 4B and 8B scales. In addition, we score the tokens of scene graph datasets with a specialized autoregressive model and fine-tune with FoDi, which yields more performant specialized models than conventionally trained baselines. We publish the training code and model checkpoints at https://avagr.github.io/publications."
+  },
+  {
+    "title": "Complete four-loop pressure of cold and dense quark matter",
+    "url": "http://arxiv.org/abs/2612.27161v1",
+    "arxiv_id": "2612.27161v1",
+    "authors": [
+      "Tyler Gorda",
+      "Aapeli K\u00e4rkk\u00e4inen",
+      "Aleksi Kurkela",
+      "Pablo Navarrete",
+      "Mika Nurmela",
+      "Risto Paatelainen",
+      "Kaapo Sepp\u00e4nen",
+      "Saga S\u00e4ppi",
+      "Aleksi Vuorinen"
+    ],
+    "published": "2026-12-16T18:40:43+00:00",
+    "summary": "Extending the weak-coupling expansion of the pressure of cold and dense quark matter to Next-to-Next-to-Next-to-Leading order (N3LO) has remained an open problem since the classic N2LO result of Freedman and McLerran in 1977. Here we present the complete N3LO pressure, including the previously unknown contribution from four-loop vacuum diagrams containing massless quark loops. We assess the perturbative uncertainty through renormalization-scale variation and by estimating the effect of missing higher-order contributions and compare the result to lower-order predictions."
+  },
+  {
+    "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+    "url": "http://arxiv.org/abs/2612.27143v1",
+    "arxiv_id": "2612.27143v1",
+    "authors": [
+      "Mauricio Gonzalez-Soto"
+    ],
+    "published": "2026-12-16T18:31:25+00:00",
+    "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables. The agent represents her uncertainty about the causal structure of her environment by means of an exchangeable probability distribution over directed acyclic graphs (DAGs). We show that the exchangeability assumption imposes restrictions on the causal structures to which the agent can assign positive probability, even when her prior has full support under restriction. In particular, with probability one, enlarging any finite set of measured variables by a finite number of additional variables leaves unchanged the directed and bidirected edges of the latent projection among the originally measured variables. For instance, upon learning that the restriction to three variables consists precisely of the chain $X\\dedge T\\dedge Y$, the agent assigns probability one to the existence of another directed path from $X$ to $Y$ which avoids $T$. We also show that if all finite latent projections are almost surely free of bidirected edges, the original DAG is almost surely empty. For finite systems under a random order prior, we obtain bounds on the probability that measuring additional variables removes edges from the projection. Finally, we give conditions under which, for any strictly positive joint distribution of the measured variables, the same finite DAG and the same observational distribution are compatible with positive, negative and zero causal risk differences for a binary treatment and outcome."
+  },
+  {
+    "title": "Analytical Modeling of Cross-Covariances for Joint Full-Shape and BAO Analyses",
+    "url": "http://arxiv.org/abs/2612.27132v1",
+    "arxiv_id": "2612.27132v1",
+    "authors": [
+      "Giosu\u00e8 Gambardella",
+      "Elena Sarpa",
+      "Martin Crocce",
+      "Sla\u0111ana Radinovi\u0107",
+      "Benjam\u00edn Camacho Quevedo",
+      "Ariel G. S\u00e1nchez",
+      "Martin K\u00e4rcher",
+      "Emiliano Sefusatti"
+    ],
+    "published": "2026-12-16T18:27:11+00:00",
+    "summary": "Joint analyses combining pre-reconstruction full-shape (FS) two-point statistics with post-reconstruction baryon acoustic oscillation (BAO) measurements, compressed into the Alcock-Paczynski (AP) parameters, are a powerful avenue for cosmological inference from galaxy clustering. Since the two observables are extracted from the same density field, their combination requires an accurate model of their cross-covariance. In this work we derive a complete analytical model of the FS-BAO cross-covariance, extending previous approximate treatments to the full anisotropic case, treating $\u03b1_\\parallel$ and $\u03b1_\\perp$ separately and propagating the complete set of nuisance parameters of the BAO template, both in Fourier and configuration space. We validate it against 300 comoving outputs of $N$-body simulations from the Minerva suite at $z=1$ and 1000 light-cone mocks from the Euclid Large Mocks, covering four redshift bins between $z=0.9$ and $z=1.8$ with a survey footprint. The analytical predictions reproduce the numerical uncertainties on the AP parameters to better than 6%, and the FS-BAO cross-covariance with reduced $\u03c7^2$ values between 0.96 and 1.04. In joint FS+BAO cosmological analyses, analytical and numerical covariances yield marginalised means and posteriors that typically agree within 2%, with systematic residual differences only in the uncertainty of the Hubble parameter $h$ that are consistent with the noise of the mock-based estimate. Most notably, neglecting the cross-covariance systematically underestimates parameter errors, by up to $\\sim 10\\%$ in $h$ in $\u039b$CDM and 8% in both $h$ and $w_0$ in $w$CDM. This impact likely increases at lower redshifts. The FS-BAO cross-covariance therefore cannot be neglected in the analysis of Stage IV surveys such as Euclid and DESI, and our analytical model provides an accurate alternative to large simulation ensembles."
+  },
+  {
+    "title": "Uncovering the intergalactic medium temperature in quasar proximity zones during reionisation with machine learning",
+    "url": "http://arxiv.org/abs/2612.27122v1",
+    "arxiv_id": "2612.27122v1",
+    "authors": [
+      "Fiona Sawyer",
+      "James S. Bolton",
+      "Luke Conaboy",
+      "George D. Becker",
+      "Frederick B. Davies",
+      "Martin G. Haehnelt",
+      "Laura C. Keating",
+      "Girish Kulkarni",
+      "Ewald Puchwein"
+    ],
+    "published": "2026-12-16T18:23:49+00:00",
+    "summary": "The thermal state of the intergalactic medium (IGM) offers a complementary, indirect probe of the timing of reionisation and the spectral shape of the ionising sources. However, measurements of the IGM temperature during hydrogen reionisation are complicated by a lack of Ly$\u03b1$ transmission in the general IGM. In this work we therefore develop and test a deep-learning framework to make field-level inferences of the IGM temperature and density within the proximity zones of quasars towards the end of reionisation. Our network can successfully recover these parameters at high resolution and with a precision comparable to earlier work using traditional summary statistics. We also assess the performance of the network when dealing with the range of systematic uncertainties expected in observed spectra and test our modelling assumptions used in the construction of the training dataset. We find that accurate noise modelling is important, whereas continuum errors have only a small effect on our overall predictions. Our tests also highlight the critical need for a wide range of IGM thermal histories within a training dataset before accurate predictions can be made using observational data."
+  },
+  {
+    "title": "Discovery Reach and Spin Identification of Magnetic Monopoles at a Muon Collider",
+    "url": "http://arxiv.org/abs/2612.27080v1",
+    "arxiv_id": "2612.27080v1",
+    "authors": [
+      "M. Tayyab Javaid",
+      "Haroon Sagheer",
+      "Ijaz Ahmed",
+      "Danial Farooq",
+      "Jamil Muhammad"
+    ],
+    "published": "2026-12-16T18:01:33+00:00",
+    "summary": "We study the discovery and the spin determination of Dirac magnetic monopoles of spin 0, $\\frac12$ and 1 at a muon collider with $\\sqrt{s} = 3$, 7.6 and 10~TeV. The monopole pairs are produced in Drell--Yan annihilation and in photon fusion, with velocity-dependent and velocity-independent couplings. We generate the events with validated effective models and simulate a Geant4 model of the MAIA detector with Ahlen's energy loss. Near threshold the monopoles are slow and reach the tracker nanoseconds late: with the standard timing window the selection efficiency vanishes 10--20\\% below the kinematic limit, while a 25~ns readout window keeps it above 90\\%. With this delayed readout a $5\u03c3$ observation reaches 1.49, 3.78 and 4.95~TeV at the three energies. Our simulation of the beam-induced background shows that it swamps this selection. In our estimate, which still has to be confirmed with the full background simulation, deposits of at least 3000 times the minimum ionization on at least ten tracker layers remove it, and the reach stays at or above 1.47, 3.70 and 4.80~TeV. To determine the spin we use the Neyman--Pearson likelihood ratio built from the exact matrix elements. A neural network trained on tracker observables needs a median of 6\\% more events than this optimal test. A Drell--Yan scalar and fermion, the case that respects tree-level unitarity, are separated at $5\u03c3$ with 40--100 events; the detector, the network and the shape uncertainties together change the required luminosity by at most 12\\%, and the spin is determined close to the kinematic limit within the baseline luminosity. Photon fusion and spin-1 Drell--Yan production violate tree-level unitarity, and we treat them as benchmark models."
+  },
+  {
+    "title": "Evidence for the Redshift Evolution of Fast Radio Burst Host Dispersion Measures from Hydrodynamical Simulations and Observations",
+    "url": "http://arxiv.org/abs/2612.27077v1",
+    "arxiv_id": "2612.27077v1",
+    "authors": [
+      "Ralf M. Konietzka",
+      "Daniel J. Eisenstein",
+      "Vadim A. Semenov",
+      "Oliver Zier",
+      "Liam Connor",
+      "Volker Springel",
+      "Romeel Dav\u00e9",
+      "Lars Hernquist"
+    ],
+    "published": "2026-12-16T18:00:41+00:00",
+    "summary": "The host contribution to fast radio burst (FRB) dispersion measures (DMs) is usually treated as a nuisance term that stays constant in the rest frame of each source. Here, we examine the FRB host DM evolution across the hydrodynamical simulations TNG, Illustris, and Simba. Contrary to the common assumption, we find that the host DM evolves strongly with redshift and depends on the baryonic feedback model. Both the median and width of the signal follow a broken power law in redshift, exhibiting a single slope below $z \\simeq 1$ in all three suites. This is in tension with a non-evolving rest-frame host DM, which implies an observed signal that decreases with redshift following a power-law slope of $-1$. We show that stronger feedback produces systematically steeper evolutions and lower amplitudes. The host DM is dominated by halos with masses of $10^{11}$-$10^{12.5}\\,\\mathrm{M}_{\\odot}$ for FRBs tracing young stellar populations, and $10^{11}$-$10^{14}\\,\\mathrm{M}_{\\odot}$ for FRBs tracing older ones. The choice of the progenitor population matters little in Illustris and moderately in TNG, while in Simba, tracing older stellar populations produces a much more extended high-DM tail. We further demonstrate that the star formation rate of the host galaxy provides a good approximation for the host DM. Using localized FRBs, we constrain the mean host DM evolution, finding a slope $\u03b2= 0.08 \\pm 0.68$ in the observer frame at redshift $0.3$, which corresponds to $1.08$ in the FRB rest frame. This assumes a fixed cosmic fraction of dispersive electrons, the dominant systematic uncertainty in our study."
+  },
+  {
+    "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+    "url": "http://arxiv.org/abs/2612.27035v1",
+    "arxiv_id": "2612.27035v1",
+    "authors": [
+      "Walther Litteri",
+      "Massimiliano Vasile"
+    ],
+    "published": "2026-12-16T17:40:35+00:00",
+    "summary": "This work advances the field of Generative Astrodynamics by extending generative modeling to the problem of angles-only orbit determination in the cislunar environment. The estimation problem is expressed as conditional density estimation, whereby the probability distribution of the target state is inferred from short observation tracklets. A geometry-informed representation of the target state is introduced to account for the intrinsic constraints of the observation geometry, combining range and range rate with tangent-space corrections to the line-of-sight direction and its time derivative. A conditional normalizing flow is trained on observations associated with different families of periodic orbits in the Earth-Moon system. The probabilistic calibration of the learned distribution is assessed on previously unseen orbital solutions, demonstrating the capability of the model to generate statistically representative state hypotheses. Numerical experiments demonstrate that the proposed methodology provides substantially more accurate initial state estimates than a conventional admissible region approach, with this advantage being preserved following nonlinear least-squares refinement. Beyond the initialization of conventional estimation algorithms, the availability of a generative representation of the conditional state distribution enables nonlinear uncertainty propagation and offers promising perspectives for sequential orbit determination."
+  },
+  {
+    "title": "A three-dimensional atlas of the binary black hole population after GWTC-5",
+    "url": "http://arxiv.org/abs/2612.27030v1",
+    "arxiv_id": "2612.27030v1",
+    "authors": [
+      "Thomas Dent",
+      "Jam Sadiq",
+      "Ana Lorenzo-Medina",
+      "Juan Calderon Bustillo",
+      "Andrew Lundgren"
+    ],
+    "published": "2026-12-16T17:37:40+00:00",
+    "summary": "It is very likely that two or more distinct formation channels contribute to the merging binary black hole (BBH) population observed in gravitational waves (GWs). Estimating the relative contributions and properties of each channel is challenging, due to high uncertainties and possible overlaps between channels in the observable parameter space. We show a multi-dimensional BBH merger distribution deduced from GWTC-5 observations without restrictive model assumptions, to aid in disentangling such \"subpopulations\" and quantifying overall trends and correlations. Population inference is fundamentally limited by the detection count and uncertainties in binary properties: our adaptive KDE-based analysis provides intuitive control of the associated bias-variance tradeoff. We provide a 3D \"treasure map\" over binary masses and effective inspiral spin $\u03c7_{\\rm eff}$ for locating population elements with specific mass ratio or spin properties. We find mass features broadly in agreement with many parameterized and weakly-modeled analyses, but also an emerging unequal-mass overdensity towards $(m_1, m_2) \\simeq (30, 10)\\,M_\\odot$. BBH within the $\\sim 10\\,M_\\odot$ global maximum feature show apparent correlations between primary mass, mass ratio $q$ and $\u03c7_{\\rm eff}$. The overall $\u03c7_{\\rm eff}$ distribution has a sub-dominant positive component in addition to a near-Gaussian bulk centered close to 0. The spin distribution is consistent with isotropic tilts, except in the $\\sim 10\\,M_\\odot$ peak which prefers orbital alignment. We find significant variations in the width of the $\u03c7_{\\rm eff}$ distribution over component masses, consistent with a nontrivial contribution from hierarchical mergers. We also provide sets of reweighted parameter samples derived from the inferred population distribution."
+  },
+  {
     "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
     "url": "http://arxiv.org/abs/2612.25148v1",
     "arxiv_id": "2612.25148v1",
