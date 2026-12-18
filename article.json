@@ -1,5 +1,139 @@
 [
   {
+    "title": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
+    "url": "http://arxiv.org/abs/2612.29401v1",
+    "arxiv_id": "2612.29401v1",
+    "authors": [
+      "Tariq Yasin",
+      "Matt J. Jarvis",
+      "Natalia Stylianou"
+    ],
+    "published": "2026-12-17T18:53:19+00:00",
+    "summary": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering. Modern analyses must increasingly incorporate beyond-two-point statistics, photometric-redshift uncertainties, complex survey masks and cosmic variance to achieve the required precision and accuracy, but these often render the likelihood intractable. We therefore develop a catalogue-level simulation-based inference framework. We populate N-body lightcones with a halo occupation distribution (HOD), assign the mock galaxies redshift bins from the population scatter between true and photometric redshift, and pass them through the survey mask. A neural posterior estimator then learns the posterior of the HOD parameters from the angular two-point function, projected k-nearest-neighbour (kNN) distributions and number density, measured exactly as on the catalogue data. We apply the framework to the deep COSMOS and XMM-LSS fields in four redshift bins over 0.25 < z < 1.5, fitting each field separately and then one HOD to both. Adding the kNN statistics shrinks the posterior volume in all fits, by a median factor of 3.6 in the joint survey fits, consistent with the gain in mocks. The kNN statistics add information mainly on the satellite parameters: in the samples with the lowest stellar-mass thresholds they measure the halo mass below which no satellite galaxies are hosted, which the angular clustering and number density alone barely constrain. Because the galaxy-halo connection model and the summary statistics enter only through the simulator, either can be replaced without changing the inference method. The framework can be applied directly to the deep fields of Euclid and LSST."
+  },
+  {
+    "title": "LatentSurflo: Generative Model of Consistent 3D Surface Flows",
+    "url": "http://arxiv.org/abs/2612.29386v1",
+    "arxiv_id": "2612.29386v1",
+    "authors": [
+      "Antoine Gu\u00e9don",
+      "Nicolas Dufour",
+      "Thibaut Loiseau",
+      "Angjoo Kanazawa"
+    ],
+    "published": "2026-12-17T18:50:09+00:00",
+    "summary": "We introduce LatentSurflo, a feed-forward model that reconstructs complete and sharp 3D scenes, unseen parts included, from one or more unposed images. LatentSurflo models a distribution over surface distributions via two coupled flow-matching models. First, conditioned on the input images, a latent flow generates a scene latent describing one coherent, plausible 3D scene, resolving geometric uncertainty once at the scene level. Second, conditioned on this latent, a point flow samples any number of 3D points on the encoded surface, avoiding the blur of deterministic decoders and the closing artifacts of implicit level sets. Finally, an image-conditioned generative mesher turns the sampled points into a detailed mesh. Across eight indoor and outdoor benchmarks from 1 to 16 views, LatentSurflo surpasses all global and scene-completion methods in accuracy and surface sharpness while substantially outperforming per-view pointmap models in completeness."
+  },
+  {
+    "title": "From renormalization group flows to inflation in quadratic gravity",
+    "url": "http://arxiv.org/abs/2612.29383v1",
+    "arxiv_id": "2612.29383v1",
+    "authors": [
+      "Carlos Pastor-Marcos",
+      "Niayesh Afshordi"
+    ],
+    "published": "2026-12-17T18:49:43+00:00",
+    "summary": "In quadratic gravity, the couplings run with the renormalization group (RG) scale, and, once this scale is identified with the curvature, each RG trajectory becomes a model of inflation. In this work, we derive, for any trajectory on the tachyon-free branch, an exact map that expresses the first-order slow-roll observables through a single function, the logarithmic slope of the running $R^2$ coupling, which encodes the other couplings, and that gives the universality classes of inflation and the $\u03b1$-attractors a physical meaning in terms of the RG flow. This map offers a powerful framework to unify the Starobinsky model with the trajectories near an interacting fixed point and those with an asymptotically free Weyl coupling, recovering their published predictions. In addition, it yields one universal condition for inflation to end, which, on this branch at one loop, the standard running meets, whereas the momentum-induced one, in the minimal gauge and for a running driven by the Weyl coupling, does not. We then confront the fixed-point and one-loop trajectories with current data and find that the scalar spectral index does not yet decide between them, whereas the tensor-to-scalar ratio can. In particular, we show that measuring the latter with an uncertainty of order $10^{-3}$, as forecasted, e.g., for LiteBIRD, could distinguish broad categories of RG flows. Our map thus makes the cosmic microwave background a probe of the ultraviolet behavior of quadratic gravity, and translates any new result on the running of the $R^2$ coupling into inflationary predictions."
+  },
+  {
+    "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+    "url": "http://arxiv.org/abs/2612.29372v1",
+    "arxiv_id": "2612.29372v1",
+    "authors": [
+      "Jun Yang"
+    ],
+    "published": "2026-12-17T18:47:03+00:00",
+    "summary": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $\u03b1$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target with next-token uncertainty (entropy) while preserving the key-averaged distribution. Black-box robustness auditing asks whether replacing a bounded budget of words, without the generator, its tokenizer, the key, or detector queries, leaves a passage undetected ($p \\ge \u03b1$) while seeking to preserve meaning. Existing selectors include methods ranking words by token surprisal (the negative log-probability of the sampled token, which can be large even when entropy is small) and methods counting affected windows equally.   We introduce Cascaded Window-Entropy Cover (CWEC). Because replacing one token can alter keyed lookups across up to $L+1$ positions, CWEC uses a small cross-family proxy model to estimate entropy and surprisal, greedily selects words maximizing newly covered proxy entropy minus a first-token surprisal penalty (discouraging edits to rare content words), and replaces them via an infilling model.   Across 450 textGrain passages from three model families, a 20% word-selection budget leaves 75.1% undetected at $\u03b1=0.01$ with CWEC, versus 39.3% for random selection, 52.4% for surprisal-based selection, and 63.3% for unweighted window coverage at similar context-pair survival. Greedy CWEC closely matches the exact proxy optimum, retains higher embedding similarity than per-word entropy and surprisal baselines and unweighted coverage (while raising perplexity), and beats per-word baselines on green-list KGW and Gumbel-max watermarks on Mistral-7B."
+  },
+  {
+    "title": "Toward scalable quantum-classical auxiliary-field quantum Monte Carlo: The role of trial state quality",
+    "url": "http://arxiv.org/abs/2612.29365v1",
+    "arxiv_id": "2612.29365v1",
+    "authors": [
+      "Yu-Ping Lin",
+      "Joshua J. Goings",
+      "Evgeny Epifanovsky",
+      "Martin Roetteler",
+      "Luning Zhao",
+      "Arseny Kovyrshin",
+      "Lars Tornberg",
+      "Anders Broo"
+    ],
+    "published": "2026-12-17T18:43:04+00:00",
+    "summary": "The quantum-classical auxiliary-field quantum Monte Carlo method (QC-AFQMC) combines the advantages of quantum-computer-generated trial states with the capacity of classical phaseless AFQMC for treating strongly correlated electronic problems. With high-quality trial states prepared on a quantum computer within a selected active space, classical postprocessing efficiently approaches the full-space ground state through stochastic imaginary-time evolution. Recent developments have significantly reduced per-step costs in classical postprocessing. However, repeating these evaluations throughout a long imaginary-time propagation can still be expensive. In this work, we investigate how improving the quality of trial states reduces the number of steps in classical propagation in AFQMC. Using hydrogen chains with various sizes and correlation strengths, we find that increasing the trial state quality generally improves the AFQMC energy accuracy and lowers the estimated length of imaginary-time propagation for a target statistical uncertainty. In particular, rapid cost reduction occurs in the high-quality regime, where the trial state has close-to-unity overlap with the ground state within the selected active space. Our benchmark suggests that QC-AFQMC with high-quality trial states, potentially prepared on quantum computers, is a promising approach to scalable, high-accuracy computations of large, strongly correlated systems."
+  },
+  {
+    "title": "Certified mirror randomized benchmarking without assuming exponential decay",
+    "url": "http://arxiv.org/abs/2612.29350v1",
+    "arxiv_id": "2612.29350v1",
+    "authors": [
+      "Nicolo Colombo"
+    ],
+    "published": "2026-12-17T18:38:12+00:00",
+    "summary": "Mirror randomized benchmarking (MRB) underlies several error metrics hardware developers report, such as layer error rates, layer fidelities, and errors per layered gate. Computing their uncertainty requires assuming the process polarization decays exponentially with the circuit depth. The assumption rarely holds in real-world hardware. We compute error bars that are valid without it and for a finite number of circuits. The distribution of the random circuits is also arbitrary and can be fixed in advance. We only require that the circuits are sampled independently: the device may drift during a run, and the guarantees then hold for its performance averaged over the run.   Focusing on MRB, we obtain our certified confidence intervals for the process polarization using a recent testing-by-betting statistical approach. The intervals hold simultaneously for every depth range. To compare with standard RB all-depth average error rates, we use the certified intervals to design a test of the exponential decay assumption. When the test rejects the assumption, we quantify the departure from an exponential decay within the certified intervals for all depths. We prove our claims theoretically and test them against traditional approaches, such as $\u03c7^2$ and bootstrap, on simulations matched to, and runs on, Rigetti and IBM superconducting processors. Remarkably, we rejected the exponential-decay hypothesis in all our hardware runs, showing the practical need for assumption-free certification."
+  },
+  {
+    "title": "Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold",
+    "url": "http://arxiv.org/abs/2612.29319v1",
+    "arxiv_id": "2612.29319v1",
+    "authors": [
+      "Syamantak Kumar",
+      "Purnamrita Sarkar",
+      "Kevin Tian",
+      "Yusong Zhu"
+    ],
+    "published": "2026-12-17T18:21:47+00:00",
+    "summary": "Posterior sampling is a natural framework for quantifying uncertainty in Bayesian hierarchical models when latent variables cannot be reliably estimated. We study posterior sampling in Gaussian mixture models (GMMs). GMMs exhibit a particularly strong contrast between estimation and posterior sampling. Even weak clustering (recovering latent labels) is provably impossible at low signal-to-noise ratios $\u03c3^{-1} \\ll 1$, whereas posterior sampling is always information-theoretically well-defined (albeit with a na\u00efve runtime of $\\exp(\u03a9(n))$, where $n$ is the sample size).   We design a polynomial-time algorithm for sampling from the posterior distribution of a GMM over $\\mathbb{R}^d$ with $k = o(d)$ components, each with an i.i.d.\\ mean $\\sim \\mathcal{N}(\\mathbf{0}_d, \\frac 1 d \\mathbf{I}_d)$ and covariance $\u03c3^2 \\mathbf{I}_d$, under a Dirichlet prior on mixing weights. Our algorithm draws $n = d^3\\cdot {\\rm poly}(k, (1 + \u03c3))$ samples and runs in $nd^2\\cdot{\\rm poly}(k, (1 + \u03c3))$ time, at any $\u03c3> 0$ (including those precluding clustering), and also extends to nonuniform Dirichlet priors. To our knowledge, this is the first provable polynomial-time GMM posterior sampler even for $k = 3$ and a uniform prior.   En route to our main result, we develop a general toolkit for posterior sampling in hierarchical Bayesian models, consisting of two ingredients: estimation as preconditioning, and functional inequalities for mixtures. These tools are synthesized from the existing literature, and have a particularly rich interplay in the context of Gibbs sampling with latent variables. We demonstrate the flexibility of our toolkit by applying it to design an analogous posterior sampler for \\emph{mixtures of linear regressions}, as well as showing that it recovers known results on mixing in Bayesian probit regression [LeeZ26, AZ26] and Ising models [EKZ22, AJKPV21]."
+  },
+  {
+    "title": "Unveiling Depression on Social Media: Active Learning with Human-in-the-Loop Labeling for Mental Health Data Annotation and Analysis",
+    "url": "http://arxiv.org/abs/2612.29307v1",
+    "arxiv_id": "2612.29307v1",
+    "authors": [
+      "Mohsinul Kabir",
+      "Faria Binte Kader",
+      "Nafisa Hossain Nujat",
+      "Tasmia Binte Sogir",
+      "Fatin Abrar Shams",
+      "Hasan Mahmud",
+      "Kamrul Hasan"
+    ],
+    "published": "2026-12-17T18:15:48+00:00",
+    "summary": "Progress in mental health research remains constrained by the accessibility of adequate, high-quality data. Annotating mental health data requires a lot of resources and expert monitoring. In this study, we explore the utility of active learning with Human-in-the-Loop labeling approach to reduce the annotation task for identifying signs of depression in people's social media posts. The data for this study was collected from the #WorldMentalHealthDay trend on Twitter, which is a popular mental health campaign to raise awareness of mental illness across the global population. From the pool of unlabeled data, we initially labeled a small portion of data to train an LSTM model with GloVe embedding; thereafter, the entire pool was labeled using uncertainty sampling, labeling the least confident data in each cycle. Along with the methodology, we present a high-quality dataset of 3659 samples, with a notable proportion of 22% of tweets indicating symptoms of depression. We also analyze the language usage of depressed and non-depressed individuals on social media by dissecting the semantic structure of tweets. The quality of the dataset was validated by establishing strong baseline results with state-of-the-art models and word-embedding techniques. The dataset and models for this study have been made publicly available."
+  },
+  {
+    "title": "Combining vine copulas and machine learning for postprocessing of temperature forecasts",
+    "url": "http://arxiv.org/abs/2612.29175v1",
+    "arxiv_id": "2612.29175v1",
+    "authors": [
+      "Ioannis Konstantinos Seisopoulos",
+      "Ferdinand Buchner",
+      "David Jobst",
+      "Annette M\u00f6ller",
+      "Claudia Czado"
+    ],
+    "published": "2026-12-17T17:15:38+00:00",
+    "summary": "To quantify the uncertainty in numerical weather prediction (NWP) forecasts, ensemble prediction systems are utilized in operational weather forecasting. Although ensembles of NWP forecasts continuously improve, they suffer from systematic bias and dispersion errors. To obtain well calibrated and sharp predictive probability distributions, statistical postprocessing methods are applied to NWP output. While earlier postprocessing methods relied on classical statistical regression models, more flexible machine learning based approaches such as distributional neural networks (DRNs) have emerged over the past years. This work introduces a novel postprocessing approach that combines neural networks with the distributional flexibility of D-vine copulas. The new method is therefore called D-vine regression network (DVRN). We illustrate its performance for postprocessing of temperature by revisiting the EUPPBench comparison on a common data set. The DVRN approach is compared to three of the benchmark methods from the original benchmark and shows superior performance, especially for stations with higher altitude situated in more complex terrain."
+  },
+  {
+    "title": "MIGHTEE polarization Data Release 1: A deep 1-GHz survey of extragalactic and Galactic polarization",
+    "url": "http://arxiv.org/abs/2612.29169v1",
+    "arxiv_id": "2612.29169v1",
+    "authors": [
+      "A. R. Taylor",
+      "S. Sekhar",
+      "L. Heino",
+      "J. M. Stil",
+      "L. Rudnick",
+      "S. Ranchod",
+      "M. Jarvis",
+      "F. Cavallero",
+      "W. Silima"
+    ],
+    "published": "2026-12-17T17:13:24+00:00",
+    "summary": "We present the polarization Data Release 1 of the MeerKAT International GHz Tiered Extragalactic Exploration (MIGHTEE) survey in the XMM-LSS and COSMOS fields. We performed Rotation Measure synthesis over 886--1510 MHz for 117\\,669 continuum components across 18.77 deg$^2$, reaching a noise level of approximately 2 $\u03bc$Jy beam$^{-1}$. Polarized emission is detected from 1805 components (96 deg$^{-2}$), with a median Faraday-depth uncertainty of 1.3 rad m$^{-2}$; approximately 27% show evidence of Faraday complexity, preferentially at low fractional polarization. The total-intensity spectra of polarization detections flatten toward fainter flux densities, whereas non-detections steepen again below approximately 2 mJy. Positive spectral curvature becomes more prevalent among polarized sources below this threshold. The median polarization spectral index increases toward fainter flux densities, indicating preferential detection of weakly depolarized sources. Above 10 mJy, the fractional-polarization distribution has a median of $2.02 \\pm 0.12$%. Modelling the detection fraction and detected polarization suggests a transition near 2 mJy to a distribution with a lower median and broader high-polarization tail. Source Faraday depths correlate strongly with those of diffuse foreground Galactic polarized emission. After foreground subtraction, residual Faraday depths have an RMS of 13.5 rad m$^{-2}$ and broad non-Gaussian wings. Their dispersion increases at lower fractional polarization, consistent with depolarization by an external screen containing spatially correlated Faraday structure. The Faraday grid also reveals sub-degree Galactic magnetic-field reversals associated with interstellar-medium transitions, implying coherent line-of-sight fields of several $\u03bc$G."
+  },
+  {
     "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
     "url": "http://arxiv.org/abs/2612.27189v1",
     "arxiv_id": "2612.27189v1",
