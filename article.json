@@ -1,5 +1,172 @@
 [
   {
+    "title": "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling",
+    "url": "http://arxiv.org/abs/2612.31306v1",
+    "arxiv_id": "2612.31306v1",
+    "authors": [
+      "Xiaoyi Wen",
+      "Fei Jiang"
+    ],
+    "published": "2026-12-18T18:37:07+00:00",
+    "summary": "Generative models characterize full data distributions and support a broad range of downstream tasks, but their performance may deteriorate when the training and testing distributions differ. Existing domain adaptation methods are often developed under covariate shift or label shift assumptions, which may be restrictive under substantial domain shift. We instead consider a more flexible setting in which there exists a representation under which the conditional response distribution is invariant across domains. We propose an importance-weighted conditional variational autoencoder, termed IWCAE, for transferable conditional distribution learning. IWCAE learns the full conditional response distribution through an importance-weighted conditional likelihood objective while using a maximum mean discrepancy penalty to align the marginal representation distributions across the training and testing domains. This design seeks to preserve predictive information while suppressing domain-specific variation. We further develop a sampling-importance-resampling procedure for approximate predictive sampling when direct sampling from the conditional latent prior is difficult. Theoretically, we establish the asymptotic validity of the proposed sampling procedure. Experiments on three medical datasets demonstrate the effectiveness of IWCAE in improving cross-domain predictive performance and quantifying predictive uncertainty under distribution shift."
+  },
+  {
+    "title": "SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators",
+    "url": "http://arxiv.org/abs/2612.31236v1",
+    "arxiv_id": "2612.31236v1",
+    "authors": [
+      "Shanmukha Mangadahalli Siddaramu",
+      "Johannes Reibold",
+      "Kamel-Eddine Sadadou",
+      "Jonathan Miquel",
+      "Guillaume Prenat",
+      "Lorena Anghel",
+      "Michael Hefenbrock",
+      "Mehdi B. Tahoori"
+    ],
+    "published": "2026-12-18T17:59:05+00:00",
+    "summary": "Edge artificial intelligence systems require both efficient inference and reliable prediction. Existing Bayesian uncertainty methods provide reliable predictions, but they often rely on repeated inference passes or model ensembles, making them inapplicable for real-time safety-critical edge inference. This work proposes SURE-AI, a hardware-aware quantized framework for single-pass uncertainty estimation on multi-pillar spin-orbit torque magnetic random-access memory-based compute-in-memory (CiM) accelerators. The framework estimates last-layer weight uncertainty using a Kronecker-factored (KFAC) Laplace approximation and obtains predictive uncertainty through linearized predictive inference. Network weights and KFAC factors are quantized to the conductance states and incorporate process- and voltage-induced conductance variation during estimation. The proposed framework is evaluated on a CiM-based edge system with an ARM host processor, where it maintains stable uncertainty calibration under device variation and achieves uncertainty quality comparable to Deep Ensembles, while reducing area-delay-energy product by 14.6$\\times$ over Monte Carlo Dropout and 9.1$\\times$ over Deep Ensemble on ResNet-56."
+  },
+  {
+    "title": "Modelling collisional energy loss of light and heavy quarks in the QGP",
+    "url": "http://arxiv.org/abs/2612.31218v1",
+    "arxiv_id": "2612.31218v1",
+    "authors": [
+      "Josef Bobek",
+      "Iurii Karpenko"
+    ],
+    "published": "2026-12-18T17:46:52+00:00",
+    "summary": "We develop and benchmark a Monte Carlo procedure for the collisional energy loss of gluons, light quarks, and heavy quarks in the quark-gluon plasma. All leading-order $2\\to2$ QCD processes, including flavour conversion and heavy-quark pair production, are sampled on the fly from regularised matrix elements, incorporating the exact kinematics of the thermal masses of the plasma partons, along with Bose enhancement and Pauli blocking factors. The scatterings are interleaved, time step by time step, with a transverse-momentum-ordered final-state shower evolved in space-time, and the struck medium partons can be followed as recoils. For a parton in a static medium, we quantify how the transverse-momentum broadening, the energy loss, and the transport coefficient $\\hat q$ depend on the infrared regulator, the masses of medium partons, and the energy and mass of the parton.   In Pb+Pb collisions at $\\sqrt{s_{\\rm NN}}=5.02$~TeV, collisional energy loss alone, with a regulator matched to the hard-thermal-loop (HTL) energy loss and without recoils, reproduces the nuclear modification factor of inclusive jets measured by ATLAS in a broad transverse momentum range $p_{\\rm T}^{\\rm jet}=100$--800~GeV. The same scenario agrees, within the experimental uncertainties, with the measured nuclear modification factor of D$^0$-tagged jets and with the ratio of the $b$-jet to the inclusive-jet nuclear modification factor. The fragmentation function at high $z$ follows the energy loss through the migration of jets between fixed $p_{\\rm T}^{\\rm jet}$ intervals, and the recoil partons fill the deficit of soft particles inside the jets."
+  },
+  {
+    "title": "A unified reanalysis of cosmic shear from Stage III surveys: understanding intrinsic alignment model preferences",
+    "url": "http://arxiv.org/abs/2612.31178v1",
+    "arxiv_id": "2612.31178v1",
+    "authors": [
+      "S. Samuroff",
+      "J. Blazek",
+      "C. Georgiou",
+      "D. Sanchez-Cid",
+      "A. Bera",
+      "N. \u0160ar\u010devi\u0107",
+      "The LSST Dark Energy Science Collaboration"
+    ],
+    "published": "2026-12-18T17:17:55+00:00",
+    "summary": "We present a unified analysis of real-space cosmic shear measurements from three contemporary galaxy imaging surveys: DES Y3, KiDS-Legacy and HSC Y3. We develop and validate an analysis framework for comparing these data, including consistent modelling, priors and derivation of scale cuts. Using this framework, we compare a range of intrinsic alignment models across and within surveys. We see up to $1.5\u03c3$ variation in the mean value of the matter clustering amplitude $S_8$ and up to $35\\%$ change in the marginalised uncertainty, depending on the choice of IA model. Notably, however, HSC Y3 is more stable to these choices, suggesting some level of self-calibration afforded by narrower redshift distributions and deeper data. We find the model preferences to be significantly affected by the choice of scale cuts, with the exclusion of small scales effectively reducing the variance between models of differing complexity. The choice of two-point statistic is also seen to have a significant impact, primarily driven by their different ability to separate out B-modes. We see some evidence for a linear alignment amplitude that evolves with redshift, with HSC Y3 favouring a power law with a negative slope. The overall picture is consistent with a non-monotonic $A_1(z)$ function, which peaks and then falls away at high $z$. We also find all surveys, to differing degrees, prefer a small or negative tidal alignment coefficient $b_{\\rm TA}$, which diverges from the interpretation of this parameter as a galaxy bias for source galaxies. Projected forward into a simulated Rubin Observatory Legacy Survey of Space and Time (LSST) Y1 like analysis, we show that likely scenarios drawn from the TATT parameter posteriors from Stage III data can translate into $>5\u03c3$ bias in $S_8$ if a simple 2-parameter NLA model is assumed."
+  },
+  {
+    "title": "Hadronisation tuning beyond LEP: complementary constraints from HERA data",
+    "url": "http://arxiv.org/abs/2612.31156v1",
+    "arxiv_id": "2612.31156v1",
+    "authors": [
+      "Christian G\u00fctschow",
+      "Peter Meinzinger",
+      "Vithyaban Anjelo Narendran",
+      "Moritz Pabst",
+      "Steffen Schumann"
+    ],
+    "published": "2026-12-18T17:02:50+00:00",
+    "summary": "Monte Carlo event generators rely on phenomenological models of hadronisation, such as the Lund-string and cluster-fragmentation models, whose parameters are traditionally calibrated to $e^+e^-$ collider data. We investigate whether deep-inelastic scattering measurements at HERA admit a common parameterisation with LEP data and provide additional constraints on hadronisation. To facilitate their use, we have migrated additional HERA analyses to the Rivet framework. Employing History Matching, an emulator-based approach that identifies regions of parameter space compatible with the data, we independently calibrate the cluster-fragmentation model of the Sherpa event generator to LEP and HERA measurements. Sampling the overlap of the resulting parameter regions allows us to quantify the remaining parameter freedom and the corresponding spread of observable predictions. We find that both datasets admit common parameter values and that the HERA measurements constrain beam-remnant fragmentation as well as several parameters already accessible at LEP, reducing their ranges in some cases by more than a factor of two. Conversely, correlations among model parameters allow LEP data to indirectly constrain beam-remnant fragmentation, highlighting the importance of a joint calibration. Finally, we present predictions for the future Electron-Ion Collider (EIC), demonstrating how the inclusion of HERA data affects both central predictions and estimates of hadronisation-parameter uncertainties."
+  },
+  {
+    "title": "Big Bang Nucleosynthesis Constraints on Pseudo-Dirac Neutrinos",
+    "url": "http://arxiv.org/abs/2612.31132v1",
+    "arxiv_id": "2612.31132v1",
+    "authors": [
+      "Chee Sheng Fong",
+      "Stefano Gariazzo",
+      "Jaume Moncho",
+      "Yago Porto"
+    ],
+    "published": "2026-12-18T16:46:10+00:00",
+    "summary": "The nature of neutrino mass is a major open problem and its discovery is crucial in guiding us towards the next Standard Model (SM) of particle physics. In this work, we focus on the possibility that neutrinos are pseudo-Dirac, i.e. the SM neutrinos mix almost maximally with right-handed neutrinos to form pseudo-Dirac pairs, with new mass squared splitting not yet measured in experiments. In the early Universe, this can lead to population of the right-handed neutrinos and depletion of the SM neutrinos. Big Bang Nucleosynthesis (BBN) can be affected mainly through the depletion of the electron neutrino number density and a change of cosmic expansion rate. We show that the former effect dominates in the low-splitting regime and, under the assumption of maximal mixing and one nonzero pseudo-Dirac (PD) mass splitting at a time, our direct numerical calculations indicate that mass splittings of the third pair of mass eigenstates $|\u03b4m^2_3| \\gtrsim 10^{-8}$ eV$^2$ are strongly disfavoured by primordial helium-4 ($^4$He) abundance measurements. In particular, for $|\u03b4m^2_3| = 10^{-8}$ eV$^2$, the predicted $^4$He abundance differs from the PDG and LBT determinations by 2.8$\u03c3$ and 5.9$\u03c3$, respectively, while deuterium shows a discrepancy of only 0.76$\u03c3$, mainly due to its larger theoretical uncertainty. Due to numerical challenges in carrying out the full calculation for smaller mass splitting, we extrapolate the electron neutrino phase space distribution under the assumption of flavor equilibration, obtaining an optimistic sensitivity of $|\u03b4m^2_3| \\sim 3\\times 10^{-11}$ eV$^2$ from primordial $^4$He abundance measurements."
+  },
+  {
+    "title": "One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes",
+    "url": "http://arxiv.org/abs/2612.31084v1",
+    "arxiv_id": "2612.31084v1",
+    "authors": [
+      "Wenliang Zhong",
+      "Qi Li",
+      "Kushal Kumar",
+      "Prashant Mathur",
+      "Abhishek Dan",
+      "Rob Barton"
+    ],
+    "published": "2026-12-18T16:21:46+00:00",
+    "summary": "Modern Language Models (LMs) have shown remarkable capabilities in industrial applications. LMs with reasoning are proven to be even more powerful but the expensive and time-consuming reasoning process and uncalibrated decisions undermine their practicality in large-scale production data. Recent calibrated decision models, are trained to make fast calibrated decisions which are promising in large-scale use cases. However, their capability is hindered by the lack of deep thinking. In this paper, we show that a single LM can be both reasoning model and decision model. The core to bridge this gap is our multi-view theory of self consistency. It emits reasoning marginals directly by self-distillation from LMs' own rollouts while preserving the structure of their residual uncertainty. We theoretically study what to distill from reasoning modes to decision modes and conducted experiments to systematically study how reasoning marginals can benefit calibrated decisions. Our two-speed design demonstrates improvement on both accuracy and calibration without reasoning overhead."
+  },
+  {
+    "title": "Diagnosing Medical Domain Adaptation in Vision-Language Models via Partial Information Decomposition",
+    "url": "http://arxiv.org/abs/2612.31046v1",
+    "arxiv_id": "2612.31046v1",
+    "authors": [
+      "Zeruo Yang",
+      "Chao Gao",
+      "Ting-Chih Chen",
+      "Shujian Yu"
+    ],
+    "published": "2026-12-18T16:02:21+00:00",
+    "summary": "Medical domain adaptation improves the performance of large vision--language models (LVLMs) on medical visual question answering (VQA), yet how adaptation changes multimodal information use remains poorly understood. We introduce MedAdapt-PID, an information-theoretic framework that decomposes decision-related information into redundant, visual-unique, textual-unique, and synergistic components. We evaluate neural BATCH and discrete BROJA, identify reliability limitations in BATCH, and adopt a discrete BROJA pipeline with parameter-sensitivity and bootstrap uncertainty analyses.We apply the framework to architecture-matched base and medically adapted LVLMs across multiple medical VQA benchmarks, comparing information composition at the final output, across transformer layers, and within prediction-correctness groups. Our results show that medical adaptation changes information composition without consistently increasing total decision-related information. On average, textual-unique information decreases while visual--textual synergy increases, with more consistent synergy increases in deeper layers and among predictions corrected by adaptation. These findings demonstrate the value of PID in complementing accuracy-based evaluation and providing insights into how medical adaptation reshapes multimodal information use in LVLM decisions."
+  },
+  {
+    "title": "ASPIRE z>6.5 Quasar Host Galaxy Sample: Diverse Host Galaxies, the Black Hole-Host Relation, and Multiwavelength Multiscale Analysis",
+    "url": "http://arxiv.org/abs/2612.31041v1",
+    "arxiv_id": "2612.31041v1",
+    "authors": [
+      "Jinyi Yang",
+      "Feige Wang",
+      "Jaclyn B. Champagne",
+      "Xiaohui Fan",
+      "Joseph F. Hennawi",
+      "Haowen Zhang",
+      "Minghao Yue",
+      "Roberto Decarli",
+      "Emanuele Paolo Farina",
+      "Fengwu Sun",
+      "Anna-Christina Eilers",
+      "Masafusa Onoue",
+      "Jianwei Lyu",
+      "Weizhe Liu",
+      "Yichen Liu",
+      "Eduardo Ba\u00f1ados",
+      "Aaron J. Barth",
+      "Sarah E. I. Bosman",
+      "Zheng Cai",
+      "Hyunseop Choi",
+      "Thomas Connor",
+      "Tiago Costa",
+      "Olivier Gilbert",
+      "Anniek J. Gloudemans",
+      "Xiangyu Jin",
+      "Hyunsung D. Jun",
+      "Alessandro Lupi",
+      "Madeline Marshall",
+      "Chiara Mazzucchelli",
+      "Maria Pudoka",
+      "Wei Leong Tee",
+      "Benny Trakhtenbrot",
+      "Fabian Walter",
+      "Da-Ming Yang",
+      "Yongda Zhu",
+      "Ming-Yang Zhuang"
+    ],
+    "published": "2026-12-18T16:00:08+00:00",
+    "summary": "Whether the mass relation between black holes (BHs) and host galaxies holds in the early Universe and evolves over time is a long-debated question. We present JWST NIRCam imaging observations of a flux-limited sample including 25 luminous quasars and their hosts at z>6.5, constructed based on the ASPIRE program. In the ASPIRE sample, fifteen (60%) host galaxies are detected, with seven having spectroscopically confirmed close companions. We investigate the host galaxy properties together with the host galaxies of other high-redshift quasars. The majority of these quasar hosts have similar sizes, and UV-luminous quasars have low host-to-total ratios. The stellar emission of ASPIRE hosts is on average more compact than their [CII] emission. The stellar masses estimated based on JWST imaging, ranging from $\\log(M_{*}/M_{\\odot})=9.96$ to 11.26, are consistent with ALMA constraints based on [CII] emission, while systems with identified close companions show larger discrepancies. With H$\u03b2$-based BH masses, ASPIRE quasars form the largest high-redshift sample for studying the BH--host relation. The results, for both host-detected and undetected quasars, suggest a correlation between BH masses and host galaxy stellar masses in this sample, although we still cannot determine the intrinsic relation and scatter. After accounting for selection effects and measurement uncertainties, ASPIRE quasars lie $\\sim$ 0.4 dex above the prediction of a model assuming mild evolution from the local relation. In addition, the stellar masses of ASPIRE hosts are generally consistent with the constraints based on their average dark matter halo mass."
+  },
+  {
+    "title": "Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview",
+    "url": "http://arxiv.org/abs/2612.31025v1",
+    "arxiv_id": "2612.31025v1",
+    "authors": [
+      "Malte Krack",
+      "Tobias Weidemann",
+      "Johann Gross"
+    ],
+    "published": "2026-12-18T15:55:26+00:00",
+    "summary": "On its 10th anniversary, we review the Extended Periodic Motion Concept (EPMC), which defines amplitude-dependent modal frequency, damping ratio, and periodic modal oscillation while accounting for secondary harmonic and modal contributions. To maintain periodicity under dissipation, the EPMC introduces a negative damping term; this work analyzes the extent to which this artificial term distorts the invariant manifold. We rectify previous ambiguities in the EPMC's governing equations by generalizing the definition, specifically for non-smooth behavior and rate-independent hysteresis, enabling a formal discussion of uniqueness and continuity. Furthermore, we derive the governing equations for Single Nonlinear Mode Theory (SNMT) by truncating the system to a single EPMC-defined mode. Through various numerical examples, we demonstrate the opportunities and limitations of EPMC and SNMT in engineering. We show that EPMC handles non-smooth behavior and hysteresis more effectively than spectral submanifolds. SNMT allows for closed-form expressions of near-resonant forced responses (including isolated branches) and simplifies the determination of asymptotic stability and basins of attraction. These efficiencies make uncertainty propagation and design optimization computationally feasible. Additionally, EPMC aids in uncovering limit cycles in self-excited systems and supports the design of vibration mitigation devices, such as Nonlinear Energy Sinks and friction dampers. SNMT further facilitates the extraction of modal parameters from vibration tests-essential for system identification, model updating, and validation-and opens new avenues for analytical, experimental, and hybrid sub-structuring. Finally, we address the primary restriction-resonant modal interactions-by proposing a method to detect and characterize them, distinguishing them from mild mode warping."
+  },
+  {
     "title": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
     "url": "http://arxiv.org/abs/2612.29401v1",
     "arxiv_id": "2612.29401v1",
