@@ -1,5 +1,130 @@
 [
   {
+    "title": "Birth radius trends of giant planets reflect the Galactic metallicity gradient",
+    "url": "http://arxiv.org/abs/2612.35518v1",
+    "arxiv_id": "2612.35518v1",
+    "authors": [
+      "Mika V. Kontiainen"
+    ],
+    "published": "2026-12-21T18:59:22+00:00",
+    "summary": "Recent studies suggest giant planet hosts formed in the inner Galactic disc before migrating outwards. Given the radial metallicity gradient, however, this could reflect either an intrinsic preference for metal-rich hosts or enhanced formation at higher inner disc surface densities, mimicking a planet-metallicity correlation. We test these hypotheses using homogeneous Gaia DR4 data for 530 hot Jupiter (HJ), 103 TESS warm Jupiter (WJ), and 482 astrometric cold Jupiter (CJ) hosts alongside 88,720 field controls. Unmatched birth radii place HJ and CJ hosts 1.5 and 2.8 kpc inwards of the field. However, matching controls in metallicity and effective temperature eliminates the HJ offset and nearly all the CJ offset, while guiding radii agree with the field at fixed metallicity and age. Since older stars at fixed metallicity formed further inwards, we also model occurrence against age, accounting for age uncertainties and selection. For WJs and CJs unaffected by tides, we find a flat inward gradient of $-2\\pm9$ per cent per kpc, and injection tests exclude a proposed fivefold inner disc enhancement at $3.0\u03c3$, primarily for super-Jupiters. On the other hand, hosts of short-period HJs appear younger and less evolved, broadly consistent with tidal decay, although age and radius remain degenerate and no kinematic trend is seen. Finally, anticorrelated GSP-Spec abundance errors induce an artificial $\u03b1$-enhancement in metal-rich hosts, biasing $[\u03b1/\\mathrm{Fe}]$-dependent birth radii inwards by 0.1-0.4 kpc. Our results suggest that giant planet birth radius trends reflect host metallicity and demographics rather than an intrinsic inner disc effect."
+  },
+  {
+    "title": "Agentic Nanoindentation",
+    "url": "http://arxiv.org/abs/2612.35516v1",
+    "arxiv_id": "2612.35516v1",
+    "authors": [
+      "Vivek Chawla",
+      "Prasad Iyer",
+      "Yang Ho",
+      "Ryan R. Wixom",
+      "Brad L. Boyce"
+    ],
+    "published": "2026-12-21T18:59:20+00:00",
+    "summary": "Large language model (LLM) agents now operate laboratory instruments, extending self-driving laboratories from closed-loop Bayesian optimization toward hypothesis-driven autonomous experimentation. We apply this capability to nanoindentation, where material hardness and modulus can be extracted by Oliver-Pharr analysis from every load-displacement curve, even when pile-up, thermal drift, indentation size effects, or spatial heterogeneity confound interpretation. We develop an agentic nanoindenter in which an LLM agent plans, executes, and analyzes campaigns on a Bruker TI 990 through the open-source Atlas harness. We evaluate four open-weight and proprietary LLMs on seven emulator-based benchmarks, including negative controls. Enabling reasoning increases correct answers for every model, primarily by changing the measurement strategy (35 of 44 gains). With reasoning, the open-weight GLM-5.2 answers 43 of 51 criteria correctly, against 38 for the proprietary GPT-5.2. Among the errors, GPT-5.2 most often accepts the user's suggested premise, Gemma-4-31B-it commits to the simplest interpretation, and Inkling-Small rarely commits to any. Most agents size their experimental plan based on default heuristics, leaving some trends undetected. A scripted uncertainty estimate reduces wrong claims in a thermal-drift benchmark at no added cost, whereas an LLM critic improves outcomes less and takes up to 2.7 times longer. In a real-world deployment on aluminum, the agent confirms the existence of a pile-up artifact by in situ imaging, applies a literature-based correction with its own code, and flags the inconsistencies that remain. With an expert in the loop, LLM-driven nanoindentation is practical today, and progress toward full autonomy can be measured with these benchmarks."
+  },
+  {
+    "title": "Adaptability-Aware Task and Motion Planning for Reliable Execution under Uncertainty",
+    "url": "http://arxiv.org/abs/2612.35510v1",
+    "arxiv_id": "2612.35510v1",
+    "authors": [
+      "Anxing Xiao",
+      "David Hsu"
+    ],
+    "published": "2026-12-21T18:58:46+00:00",
+    "summary": "We consider task and motion planning (TAMP) under uncertain state estimates and action outcomes. Nominal feasibility alone does not predict closed-loop performance when execution involves sensing and repair. We propose adaptability-aware TAMP as a new formulation to find nominally feasible plans with low expected execution costs under a fixed sensing-and-repair strategy. We hypothesize that adaptability depends jointly on tolerating unresolved uncertainty and correcting observed deviations, and can be efficiently estimated without explicitly solving execution-time replanning. To achieve this, we perform parallel Monte Carlo rollouts with local approximations of observation-conditioned parameter repairs. This estimate guides plan ranking and refinement toward more adaptable plans, achieving reliable execution under uncertainty. Preliminary simulation experiments on packing and mobile manipulation provide initial evidence of the effectiveness of adaptability estimation and suggest that incorporating it into TAMP improves closed-loop execution performance over several baselines."
+  },
+  {
+    "title": "Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity",
+    "url": "http://arxiv.org/abs/2612.35453v1",
+    "arxiv_id": "2612.35453v1",
+    "authors": [
+      "Avik Banerjee",
+      "Debsubhra Chakraborty",
+      "Rick S. Gupta",
+      "Tejaswini Majumdar"
+    ],
+    "published": "2026-12-21T18:45:03+00:00",
+    "summary": "We use the principle of duality to constrain the spectrum of higher-spin theories with meromorphic, crossing-symmetric amplitudes. In such theories, this principle states that an infinite sum over resonances exchanged in one channel must reproduce the poles of the crossed channel. We give duality a precise mathematical formulation by observing that taking multiple derivatives of the amplitude with respect to a Mandelstam variable yields a general Dirichlet series. We show that the boundary of convergence of this series traces the leading Regge trajectory. Together with unitarity, duality puts strong constraints on the shape of the leading Regge trajectory requiring it to be monotonic and convex; these properties imply the following bound for the masses of three successive spins: $M_J<M_{J+h}\\leq 2 M_{J}- M_{J-h}$, where $h=1$ for planar amplitudes and $h=2$ for fully crossing-symmetric amplitudes. The fact that the general Dirichlet series yields an analytic function inside the region where it converges, naturally suggests analytic particle trajectories. Assuming further that these trajectories are not multi-sheeted, we derive a family of shifted Nevanlinna--Pick inequalities that jointly constrain the leading and daughter trajectories. We apply these bounds to the light-meson spectrum in QCD, and show that observed meson masses can be inferred to within a few percent of their true values. All the postdictions are consistent with the quoted experimental uncertainties. We further predict narrow mass ranges for higher-spin mesons that are yet to be observed."
+  },
+  {
+    "title": "Probing Axions, Dark Photons and Gravitational Waves with the Tenerife Microwave Spectrometer",
+    "url": "http://arxiv.org/abs/2612.35438v1",
+    "arxiv_id": "2612.35438v1",
+    "authors": [
+      "Jorge Terol Calvo",
+      "Mateo Fern\u00e1ndez Torreiro",
+      "Jorge Mart\u00edn Camalich",
+      "Jos\u00e9 Alberto Rubi\u00f1o-Mart\u00edn",
+      "Ruben Zatini"
+    ],
+    "published": "2026-12-21T18:35:47+00:00",
+    "summary": "The Tenerife Microwave Spectrometer (TMS) will measure the cosmic microwave background spectrum at $10$--$20$\\,GHz. We forecast its sensitivity to photon conversion using both the mean temperature across the band and the spectral shape. The latter benefits from an expected relative stability of $3\\,\u03bc$K per sub-band, compared with an absolute accuracy of $91.3\\,\u03bc$K on the band mean. For axion-like particles converting in a primordial magnetic field, the spectral shape improves on the COBE/FIRAS coupling bound by a factor of $5$--$15$ over $2\\times10^{-9}$--$10^{-4}$\\,eV. For comoving fields above $0.05$\\,nG, photon--axion conversion could therefore leave a measurable spectral signature at couplings still allowed by astrophysical searches that do not assume axion dark matter. In the Milky Way, the observed hot gaseous halo confines the projected reach to a narrow mass window near $10^{-12}$\\,eV. The most favourable halo models give a reach comparable to CAST, well above the existing X-ray limits on the coupling. For dark photons, the spectral shape improves on the COBE/FIRAS kinetic-mixing bound by about an order of magnitude over $2\\times10^{-15}$--$10^{-4}$\\,eV. Forhigh-frequency gravitational waves converting into photons in a primordial magnetic field, the projected strain reach improves on ARCADE\\,2 by a factor of about $44$ at $10.5$\\,GHz. Conversion in the Galactic magnetic field provides a measurement independent of cosmological magnetic field uncertainties, although both channels require energy densities far above closure for a broad background."
+  },
+  {
+    "title": "A simple proof of the fractal uncertainty principle over $\\mathbb{R}^d$",
+    "url": "http://arxiv.org/abs/2612.35433v1",
+    "arxiv_id": "2612.35433v1",
+    "authors": [
+      "Valentino Badalucco",
+      "Leonardo Franchi"
+    ],
+    "published": "2026-12-21T18:34:16+00:00",
+    "summary": "We give an elementary proof of Cohen's fractal uncertainty principle in higher dimensions."
+  },
+  {
+    "title": "Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference",
+    "url": "http://arxiv.org/abs/2612.35431v1",
+    "arxiv_id": "2612.35431v1",
+    "authors": [
+      "Angan Mukherjee",
+      "Victor M. Zavala"
+    ],
+    "published": "2026-12-21T18:33:52+00:00",
+    "summary": "Physics-constrained machine learning (PCML) models embed physical knowledge into machine learning models to improve data efficiency, generalizability, and consistency. Quantifying the uncertainty of these models is critical for control, experimental design, and process design, but is challenging because such models embed neural networks (NNs) within complex physical structures. We propose a variational inference (VI) framework for PCML models (VI-PCML) that simultaneously estimates parameters and quantifies their uncertainty through a single optimization problem (a stochastic programming problem) that enforces the physics exactly for different parameter realizations. We also present a second-order method that solves a sequence of sample average approximations of the VI problem using a trust-region algorithm. We demonstrate the framework on a microkinetic model for CO oxidation, a continuous stirred-tank reactor, a membrane filtration process, and a vapor-liquid equilibrium model; here, the NNs learn unknown kinetic, fouling, and thermodynamic relations. We show that the second-order method converges in all case studies and requires about 27 times less computing time than the first-order Adam method on the same sample sets. We also find that VI-PCML recovers the physical parameters in the presence of NN closures, whereas incorrect physics lead to biased and overconfident posteriors, and that quantifying the uncertainty of the NN components remains challenging."
+  },
+  {
+    "title": "Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems",
+    "url": "http://arxiv.org/abs/2612.35339v1",
+    "arxiv_id": "2612.35339v1",
+    "authors": [
+      "Wen-jun Shi",
+      "Carlo Cafaro"
+    ],
+    "published": "2026-12-21T17:51:41+00:00",
+    "summary": "Quantum acceleration limits, which characterize how rapidly the speed of a quantum system can change in Hilbert space, have recently attracted considerable attention because of their potential applications in quantum thermodynamics, quantum control, and other areas of quantum science. Although inequalities governing quantum acceleration and the corresponding upper bounds have been primarily derived from time-energy uncertainty relations, their investigation has so far focused mainly on single-particle systems.   In this paper, we take a step toward extending the study of quantum acceleration limits to twoqubit systems. In particular, we investigate the relationship between quantum acceleration and its corresponding upper bound. Starting from rigorous analytical expressions for both quantities, we examine the underlying Hamiltonian structure and derive exact conditions that provide further insight into the nature of the acceleration bounds. Using Mathematica, we perform extensive numerical investigations of two representative interaction models and identify several distinctive features of quantum acceleration limits. These include scenarios in which quantum acceleration progressively approaches and eventually overlaps with its upper bound as time evolves, as well as regimes in which the degree of proximity between the acceleration and its bound becomes increasingly stable as the interaction parameters vary. Furthermore, by examining the geometrical relationship between quantum entanglement and the quantum acceleration bound, we find that entanglement does not generally have a unique or universal effect on the extent to which quantum acceleration approaches its upper bound. This observation provides additional insight into the interplay between quantum correlations and the dynamical constraints governing quantum evolution."
+  },
+  {
+    "title": "Reinforcement Learning for Multitype Epidemic Control",
+    "url": "http://arxiv.org/abs/2612.35298v1",
+    "arxiv_id": "2612.35298v1",
+    "authors": [
+      "Giacomo Iannucci",
+      "Petros Barmpounakis",
+      "Alexandros Beskos",
+      "Nikolaos Demiris"
+    ],
+    "published": "2026-12-21T17:32:55+00:00",
+    "summary": "Pandemic preparedness requires tools for optimally deploying mitigation measures. We investigate whether adaptive non-pharmaceutical interventions could have reduced the health burden of COVID-19 in England, Belgium and California without exceeding the social contact cost of historical government responses. We combine stochastic age-structured epidemic models and country-specific contact reconstructions with sequential particle filtering and receding-horizon reinforcement learning. Intervention decisions are informed by uncertainty about the latent epidemic state, while social expenditure is balanced against the cost of reconstructed government policies. In counterfactual simulations, the selected policies reduce mortality by 25.9% in England, 11.8% in Belgium and 10.1% in California relative to deaths under the respective historical government interventions. The corresponding reductions in intensive-care burden are 30.8%, 35.3% and 8.9%, respectively. These improvements are achieved with social costs of 24.71 versus 25.06 contact-loss days in England, 61.52 versus 61.71 in Belgium and 44.28 versus 44.35 in California. The findings suggest that adapting the timing and age-specific intensity of interventions could substantially improve epidemic outcomes at comparable aggregate social contact cost. Such conclusions remain conditional on the calibrated epidemic models, the reconstruction of historical interventions and the ability to implement amended policies in practice."
+  },
+  {
+    "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+    "url": "http://arxiv.org/abs/2612.35248v1",
+    "arxiv_id": "2612.35248v1",
+    "authors": [
+      "Junming Liu",
+      "Wentao Wang",
+      "Tianyi Tan",
+      "Binghang Lu",
+      "Yirong Chen",
+      "Changhong Mou",
+      "Ding Wang",
+      "Guang Lin"
+    ],
+    "published": "2026-12-21T17:15:22+00:00",
+    "summary": "Unified multimodal models can learn from tasks, images, and solutions they generate themselves. Many self-evolution methods select these examples using uncertainty or response agreement. A central question is whether training on the selected examples improves performance on independent problems. We introduce EVERA, a data-free self-evolution framework driven by externally verified experience. Starting from a single frozen backbone, EVERA coordinates four roles across three adapters -- a Proposer, a visual Generator, a generative Solver, and a JEV Decision Solver that ranks a finite set of candidate actions in a single forward pass. These roles are optimized jointly and co-evolve through external verification: the Proposer and Generator receive a reward that includes one-step reference risk reduction weighted by proposal novelty, the generative Solver learns from verified outcomes, and a validation gate checks each proposed joint update. After initial alignment, this process builds a self-improving multimodal curriculum from generated tasks and verified outcomes. Across three backbones, EVERA improves multimodal reasoning, code generation, and GUI grounding. On MathVista-mini, LLaDA2.0-Uni gains 8.60 points over Base and leads the strongest matched baseline by 7.60 points. HumanEval gains reach 4.88 points, and GenEval scores rise on all three backbones."
+  },
+  {
     "title": "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling",
     "url": "http://arxiv.org/abs/2612.31306v1",
     "arxiv_id": "2612.31306v1",
