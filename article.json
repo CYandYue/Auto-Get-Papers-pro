@@ -1,5 +1,132 @@
 [
   {
+    "title": "$\\textit{Roman Space Telescope}$ Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au",
+    "url": "http://arxiv.org/abs/2612.37733v1",
+    "arxiv_id": "2612.37733v1",
+    "authors": [
+      "Bryce T. Bolin",
+      "Argyro Sasli",
+      "Emma T. Chickles",
+      "Ashish A. Mahabal",
+      "Antoine Le Calloch",
+      "Michael W. Coughlin",
+      "David DePalma",
+      "Andr\u00e9s Alejandro Plazas Malag\u00f3n"
+    ],
+    "published": "2026-12-22T18:57:07+00:00",
+    "summary": "We present $\\textit{Roman Space Telescope}$ observations of comet C/2024 R4 (PANSTARRS) with F146 ($\u03bb_{\\mathrm{eff}}=1361$ nm) on 2026 November 3 at 5.27 au from the Sun. At R4's distance of 5.15 au from Roman, the $0.204^{\\prime\\prime}$ resolution corresponds to 760 km. At $3\u03c3$, the mean coma width perpendicular to the tail is $17.3^{\\prime\\prime}$ (64,500 km). Using a Monte Carlo dust model, we infer a mean dust mass-loss rate of $237 \\pm 23$ kg s$^{-1}$ over the 150 days before the observations, assuming a dust grain density of 1 g cm$^{-3}$ and an effective dust albedo of 0.04 at a phase angle of $11^\\circ$. The area-weighted median grain radius and ejection speed were $107 \\pm 7$ $\u03bc$m and $2.65 \\pm 0.04$ m s$^{-1}$. These three uncertainties are formal. Across the 11 dust models that fit within 5% of the adopted model, the mass-loss rate ranged from 217 to 286 kg s$^{-1}$, the median grain radius from 95 to 138 $\u03bc$m, and the median ejection speed from 2.32 to 2.79 m s$^{-1}$. Most of the modeled outer tail flux comes from grains released at 7-9 au, where the inferred dust loss favors CO$_2$ or CO sublimation over water sublimation. Subtracting the modeled coma gives a nucleus radius upper limit of $6.8^{+0.6}_{-0.4}$ km for a geometric albedo of 0.04 at zero phase angle. We estimate that Roman could detect $\\sim 100$ comets beyond 5 au over five years, including future discoveries, and observe $\\sim 30$ of them on dates at least 30 days apart. Regular Roman monitoring of distant comets can test how volatile content shapes their activity as they approach the Sun."
+  },
+  {
+    "title": "Neural-Network Parametrisations of the $e^+e^- \\to$ Hadrons Cross-Sections for Data-Driven Evaluations of the Hadronic Vacuum Polarization",
+    "url": "http://arxiv.org/abs/2612.37673v1",
+    "arxiv_id": "2612.37673v1",
+    "authors": [
+      "Andr\u00e9s Pinto",
+      "Bogdan Malaescu"
+    ],
+    "published": "2026-12-22T18:35:56+00:00",
+    "summary": "Precise knowledge of the $e^+e^- \\to$ Hadrons cross-sections, and especially the $\u03c0^+\u03c0^-$ channel that dominates in the low-energy region, is required for data-driven evaluations of the Hadronic-Vacuum-Polarization (HVP) contribution to the muon anomalous magnetic moment. We present a Neural Network parametrisation for hadronic cross-sections (NNxsec), a flexible data-driven description of scan and binned measurements that retains their published covariance information, and apply it to the $\u03c0^+\u03c0^-$ channel. A three-level closure programme validates the method: repeated pseudo-experiments give a $(-0.03\\pm0.02)$% mean integral bias with a 0.21% standard deviation, and the NN-replica uncertainties are statistically calibrated. The NN is trained on each data set independently, as well as in a global fit to all measurements. As an example, in the energy range between 0.3 and 1.8 GeV, rescaling the uncertainties to account for local tensions among data sets, the leading-order contribution $a_\u03bc^{\u03c0\u03c0,\\mathrm{LO}}$ is determined with an uncertainty of $1.53\\times10^{-10}$ by the global fit and of $2.67\\times10^{-10}$ by a combination of the single-experiment fits, performed locally in energy. The two results differ by $(1.40\\pm2.51)\\times10^{-10}$, where the uncertainty of the difference accounts for their correlations. Removing the CMD-3 or the KLOE data shifts the result by $-11.5$ and $+4.6\\times10^{-10}$ for the global fit, and by $-5.6$ and $+3.2\\times10^{-10}$ for the combination of the single-experiment fits, respectively."
+  },
+  {
+    "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+    "url": "http://arxiv.org/abs/2612.37656v1",
+    "arxiv_id": "2612.37656v1",
+    "authors": [
+      "Dylan Bouchard",
+      "Huiwen Hu"
+    ],
+    "published": "2026-12-22T18:24:47+00:00",
+    "summary": "Large language models (LLMs) increasingly make strategic decisions in settings where optimal actions depend on the behavior of other decision-makers. While prior work has examined the strategic rationality of LLMs, considerably less is known about what their uncertainty reveals about individual decisions and collective outcomes in strategic games. We evaluate uncertainty quantification methods based on self-consistency, reflexive assessment, and token-probabilities across nine classical game families and five open-weight LLMs. Self-consistency in strategy space predicts best responses to specified opponent strategies with a mean AUROC of 0.89. When averaged across the two players, it predicts whether they reach a Nash equilibrium with a mean AUROC of 0.81 in single-turn games. In repeated games, this mean AUROC increases from 0.82 in the first round to 0.89 in the fifth. In common-value auctions, however, self-consistency can decrease as bidders receive more information. Uninformed bidders exhibit higher self-consistency than informed bidders, and providing an additional public signal further reduces self-consistency. Among LLM bidders with the same information, self-consistency nonetheless predicts whether a bidder correctly estimates the expected value of the auctioned item given its information, with a mean AUROC of 0.88. These findings suggest that LLM uncertainty can reveal both individual rationality and collective strategic outcomes, while greater self-consistency need not imply an informational advantage."
+  },
+  {
+    "title": "Hadronic ZZ production: a next-to-next-to-leading-order story",
+    "url": "http://arxiv.org/abs/2612.37615v1",
+    "arxiv_id": "2612.37615v1",
+    "authors": [
+      "Luca Buonocore",
+      "Paolo Garbarino",
+      "Stefan Kallweit",
+      "Jonas M. Lindert",
+      "Lorenzo Mai"
+    ],
+    "published": "2026-12-22T18:08:07+00:00",
+    "summary": "We present precise predictions for on-shell $pp \\to ZZ$ production at high energies that include the full tower of next-to-next-to-leading-order (NNLO) corrections of QCD, electroweak (EW), and mixed QCD-EW origin. In the TeV regime, both QCD and EW corrections may become very large: EW corrections are strongly enhanced by Sudakov logarithms, while QCD corrections feature so-called giant K-factors. The mixed QCD-EW corrections, which are indispensable to reduce uncertainties as large as O(100%), which cannot be avoided in general by factorised approximations, are explicitly calculated here for the first time. This calculation is exact, except for the double-virtual contributions which are evaluated in the logarithmic Sudakov approximation. The NNLO EW corrections are constructed in a virtual Sudakov approximation, which effectively integrates out QED radiation, while the NNLO QCD corrections are exact. This prescription is able to capture the dominant EW effects at high energies, and we apply it to provide the full tower of NNLO predictions for key $ZZ$ observables relevant for probing the Standard Model at the energy frontier. Our calculation is carried out in the Matrix+OpenLoops framework and can be extended to other on- and off-shell diboson processes."
+  },
+  {
+    "title": "Structuring contact matrices only by age biases epidemic model outcomes",
+    "url": "http://arxiv.org/abs/2612.37596v1",
+    "arxiv_id": "2612.37596v1",
+    "authors": [
+      "Tom Britton",
+      "Leon Danon",
+      "Nick Golding",
+      "Michael J. Plank"
+    ],
+    "published": "2026-12-22T17:54:55+00:00",
+    "summary": "Social contact surveys have established that mixing patterns differ substantially between age groups, but systematic differences in contact rates also exist between individuals within the same age group. Both forms of heterogeneity influence the potential for infectious disease spread, yet standard age-structured contact matrices capture only the former. We analyse social contact survey data from France and Hong Kong with repeat measurements on the same participants. This enables us to partition the total variance in individual contact rates into three components: differences between age groups (5-10% of total variance), stable differences between individuals within the same age group (30-40%), and day-to-day variation within individuals (50-65%). We use this decomposition to parameterise an augmented contact matrix model in which individuals are assigned an activity level drawn from a lognormal distribution, in addition to their age class. We calculate the basic reproduction number $R_0$ and the final epidemic size under this model and show that these depend on both between-individual heterogeneity (after accounting for age) and an assortativity parameter governing the extent to which individuals preferentially contact others with a similar activity level. While between-individual heterogeneity can be estimated from repeat-measurement surveys, activity assortativity cannot be directly inferred from contact data, as the activity levels of contacts are not recorded. We quantify how uncertainty of the estimated between-individual heterogeneity scales with survey sample size, providing design guidance for future social contact studies. Our work offers: (1) a way to quantify the degree of heterogeneity between individuals in the same age group from contact survey data; and (2) a method for incorporating the effects of this heterogeneity into infectious disease transmission models."
+  },
+  {
+    "title": "Combining Roman and Gaia DR4: A Statistical Investigation of the Stellar-Substellar Boundary in the Orion Nebula Cluster",
+    "url": "http://arxiv.org/abs/2612.37584v1",
+    "arxiv_id": "2612.37584v1",
+    "authors": [
+      "Massimo Robberto"
+    ],
+    "published": "2026-12-22T17:48:27+00:00",
+    "summary": "The wide-field near-infrared imaging capabilities of the Nancy Grace Roman Space Telescope combined with Gaia Data Release 4 astrometry and optical photometry open new opportunities to study young populations over large spatial scales. We develop statistical methods for combining these data and investigate whether mass segregation in the Orion Nebula Cluster (ONC) extends across the hydrogen-burning limit. Using Roman commissioning observations, we infer Bayesian distributions of mass, age, and extinction for 811 optically accessible sources beyond 1.5 pc from the ONC core, accounting for overlapping populations and observational selection. The abundance of brown dwarfs relative to very-low-mass stars increases between 1.5-3 pc and beyond 5 pc by factors of 1.65 [1.20, 2.27] and 1.55 [1.12, 2.15] (95% bootstrap intervals) for two atmosphere models, reaching 2.55 and 2.04 toward the south. The enhancement grows when more massive stars are used for comparison, suggesting that it partly reflects stellar mass segregation. It persists under alternative membership prescriptions and, in the south, within a physical domain of near-complete optical magnitude accessibility, although radial age assumptions, Gaia recovery restrictions, and possible radial accretion variations can reduce its significance. In forward simulations, spatially invariant mass functions rarely reproduce the southern enhancement. Our observations are consistent with continuous mass segregation across the hydrogen-burning limit, although mass uncertainties do not allow us to exclude segregation confined to stars. We find no compelling corresponding differences in tangential kinematics. These results demonstrate the potential of combining Roman and Gaia observations to investigate the spatial structure and evolution of young populations."
+  },
+  {
+    "title": "Robust estimation of energy eigenvalues from the Hamiltonian",
+    "url": "http://arxiv.org/abs/2612.37505v1",
+    "arxiv_id": "2612.37505v1",
+    "authors": [
+      "Mart\u00ed Rovira",
+      "Assumpta Parre\u00f1o",
+      "Robert J. Perry"
+    ],
+    "published": "2026-12-22T17:15:07+00:00",
+    "summary": "The computation of energy eigenvalues remains a non-trivial task for numerical methods like lattice field theory. One conventional approach to this task requires the estimation of two-point correlation functions using Monte Carlo techniques. These stochastic estimators commonly exhibit excited state contamination at early Euclidean times, and an exponentially bad signal-to-noise ratio at large Euclidean times. These features therefore pose challenges for robust extraction of information about low-lying energy eigenstates. In this work, we employ the variational Monte Carlo approach to determine the low-lying energy eigenvalues of the Hamiltonian. The low-energy eigenstates are represented using neural quantum states, which provide a flexible variational parameterization of the field-theory wave functional, and are optimized directly through the Hamiltonian expectation value. In this approach, the statistical uncertainty and excited state contamination can both be reduced simultaneously. Moreover, rigorous two-sided bounds on the locations of energy eigenvalues can be computed directly from the numerical data. This ensures that estimated energies are agnostic to the chosen ansatz. We verify this approach in a solvable field theory where certain two-point correlators exhibit excited state contamination and a signal-to-noise problem qualitatively similar to that encountered in quantum chromodynamics (QCD)."
+  },
+  {
+    "title": "Scaling Graph Neural Bandits to Million-Molecule Virtual Screening",
+    "url": "http://arxiv.org/abs/2612.37496v1",
+    "arxiv_id": "2612.37496v1",
+    "authors": [
+      "Zakaria Shams Siam",
+      "Yongchan Hong",
+      "Vsevolod Katritch",
+      "Yan Liu",
+      "Jian Kang",
+      "Chong Liu"
+    ],
+    "published": "2026-12-22T17:10:42+00:00",
+    "summary": "Molecules are naturally represented as graphs, making graph neural networks well suited for virtual screening. However, scaling graph-bandit methods to millions of molecules remains computationally challenging. Graph neural network phased elimination (GNN-PE) is theoretically grounded but repeatedly retrains its model and rescans the entire candidate pool for uncertainty-based exploration and confidence-based elimination. We introduce ScaleGNN-PE, which makes phased-elimination graph bandits practical at scale through two complementary compressions. Parameter-space compression reuses model parameters across episodes through warm-start fine-tuning, with optional parameter-efficient adaptation to reduce uncertainty-feature storage. Graph-domain compression replaces exhaustive pool scans with representatives selected via matrix-free pivoted Cholesky factorization. Together, they preserve GNN-PE's phased exploration--elimination structure while reducing redundant computation. We evaluate ScaleGNN-PE on QM9, ZINC, and million-scale screening tasks for a SARS-CoV-2 target (3CLPro) and two cancer targets (RTCB and 6T2W). On million-molecule libraries, ScaleGNN-PE reduces peak screening GPU memory by approximately $2\\times$ with full fine-tuning and $330\\times$ with last-layer tuning relative to Gaussian process (GP) baselines. Including preprocessing, 300 screening rounds take 6.9--9.2\\,min, achieving $1.4$--$1.8\\times$ speedups over GNN-SS and $2.6$--$3.5\\times$ over GP baselines. Within 300\\,s of screening on 3CLPro, full fine-tuning recovers 72.1 distinct top-5\\% molecules on average, compared with 48.9 for GNN-SS and 4.5 for the best GP baseline using frozen GNN embeddings. ScaleGNN-PE remains feasible at scales where GNN-PE and GNN-UCB exhaust GPU memory, enabling phased-elimination graph bandits for million-molecule virtual screening."
+  },
+  {
+    "title": "Statistical Inference for Conditional Group Fairness via Adaptive-Bandwidth MMD",
+    "url": "http://arxiv.org/abs/2612.37483v1",
+    "arxiv_id": "2612.37483v1",
+    "authors": [
+      "Youwu Lin",
+      "Cenfa Lu"
+    ],
+    "published": "2026-12-22T17:01:20+00:00",
+    "summary": "Assessing conditional group fairness is essential for the responsible use of algorithmic decision systems. However, audits based on conditional means can overlook substantial distributional disparities, while statistical significance alone cannot establish whether such disparities exceed practically acceptable thresholds. Reliable auditing therefore requires both distributional discrepancy measures and valid statistical inference. Maximum mean discrepancy (MMD) provides a natural measure of distributional disparity, but inference is complicated by the estimation of kernel bandwidths and, where applicable, stratum weights from the same evaluation sample. We develop a unified inferential framework for conditional group fairness via adaptive-bandwidth MMD. We establish a regime-dependent dichotomy in the effects of bandwidth and weight estimation. Under fixed alternatives, these estimation effects can alter the first-order asymptotic variance, whereas under exact conditional fairness, the adaptive estimator remains asymptotically equivalent to its oracle counterpart. We construct consistent plug-in variance estimators and establish nonparametric bootstrap consistency under fixed alternatives. We further develop a finite-sample exact permutation test for conditional fairness and one-sided confidence bounds for detecting violations and certifying approximate fairness. Simulations demonstrate substantial inferential distortions when estimation uncertainty is ignored. Audits across four benchmark datasets reveal persistent distributional disparities despite substantial reductions in conditional mean differences, highlighting the importance of distributional fairness auditing in algorithmic decision-making."
+  },
+  {
+    "title": "Data-Driven Model-Free Robust Performance Refinement of Dual-Stage Hard Disk Drive Controllers",
+    "url": "http://arxiv.org/abs/2612.37382v1",
+    "arxiv_id": "2612.37382v1",
+    "authors": [
+      "Erik A. Lehner",
+      "Ryan J. Caverly",
+      "Bin Huang",
+      "Raye Sosseh"
+    ],
+    "published": "2026-12-22T16:15:31+00:00",
+    "summary": "This letter presents an algorithm for dual-stage hard disk drive (HDD) controller refinement using a data-driven, model-free zeroth-order framework. Specifically, the closed-loop sensitivity is iterated upon to approach and meet prescribed performance requirements through modification of the controller modes. Robust stability to actuator uncertainty is primarily enforced by a novel phase constraint on the factorized controller-plant system, while staying within feasible HDD actuator limits. This refinement framework is tested using a benchmark dual-stage HDD data set in four distinct control refinement scenarios, where each test is performed 100 times in parallel to address the framework's stochasticity. Over all scenarios, an average of 13.75% of these parallel trials achieved target convergence prior to reaching the prescribed terminal computation limits, which is indicative of the algorithm's ability to locate feasible refined controller design candidates. The results demonstrate that all successfully refined controllers meet their prescribed modified sensitivities, respectfully, and that the algorithm can adequately reallocate control effort with tuning as needed."
+  },
+  {
     "title": "Birth radius trends of giant planets reflect the Galactic metallicity gradient",
     "url": "http://arxiv.org/abs/2612.35518v1",
     "arxiv_id": "2612.35518v1",
