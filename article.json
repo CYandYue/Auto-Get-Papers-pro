@@ -1,5 +1,131 @@
 [
   {
+    "title": "A harness for evaluating coding agents that build surrogate models",
+    "url": "http://arxiv.org/abs/2612.39727v1",
+    "arxiv_id": "2612.39727v1",
+    "authors": [
+      "Maxwell Bolt",
+      "Maurice Reimer",
+      "Ilias Bilionis"
+    ],
+    "published": "2026-12-23T18:47:43+00:00",
+    "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with coding agent software, such as Codex and Claude Code, provide the foundation to automate time-intensive scientific machine learning tasks. Evaluation of these agents needs careful consideration and formalism since an agent may choose to read its grader, reuse earlier work or score itself on data of its own choosing. Our contribution is a harness for agentic surrogate modeling, the fixed code around the agent, which we define mathematically using the category-theoretic formalism Harn. The definition states what is frozen for a fair evaluation and what may change. The task, the time limit, the isolation of each session and grading on a test set the agent never sees are frozen, and only the tooling given to the agent may change. We apply the harness to ten surrogate problems that range from tabular datasets to PDE solves. We use three levels of tooling, namely a bare coding agent, a guided agent with skills that encode surrogate modeling knowledge, and a planning agent that also has planning tools. Each problem is run ten times at each level, so that reliability is reported as a pass rate with a stated credibility. The agents deliver a passing surrogate model in 283 of the 300 sessions. Under this harness we find that coding agents are ready to take over the model-building part of the scientific machine learning expert's role on most of the problems we pose."
+  },
+  {
+    "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+    "url": "http://arxiv.org/abs/2612.39707v1",
+    "arxiv_id": "2612.39707v1",
+    "authors": [
+      "Muhammad Fazlur Rahman",
+      "Kemas Zakaria",
+      "Joost Ellerbroek",
+      "Jacco Hoekstra"
+    ],
+    "published": "2026-12-23T18:37:43+00:00",
+    "summary": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target. This paper formulates the requirement as the set of CNS configurations for which the loss-of-separation (LoS) probability does not exceed $10^{-3}$ across a specified encounter domain. Its boundary is estimated using level-set estimation with a mixed-variable Gaussian process. Analytical benchmarks demonstrate the benefit of correlating discrete categories and support the selection of dimension-wise hypersphere correlations. A campaign of 500 simulated configurations over six variables then evaluates a CDR system using Modified Voltage Potential resolution and probabilistic recovery. Velocity accuracy is the principal constraint, while shallow encounters constrain reception probability and fast head-on encounters constrain surveillance range. A practical specification is selected with a reception probability of at least 0.8, a surveillance range of at least 1.25 km, and position and velocity accuracy bounds of 30 m and 3 m/s or better. Independent simulations support this specification at the tested configurations, although uncertainty remains elsewhere in the estimated set. The framework provides a system-design tool for deriving joint CNS requirements conditional on the CDR system, uncertainty models, and encounter domain."
+  },
+  {
+    "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
+    "url": "http://arxiv.org/abs/2612.39637v1",
+    "arxiv_id": "2612.39637v1",
+    "authors": [
+      "Yuyang Liu",
+      "Meng Cao",
+      "Jian Zhang",
+      "Haoze Zhao"
+    ],
+    "published": "2026-12-23T18:03:57+00:00",
+    "summary": "Vision--language models can be confidently wrong, and their confidence scales transfer poorly across architectures and tasks. We study fixed-focal selective prediction, where heterogeneous peers help decide whether to accept or abstain on the fixed answer of a designated model (the focal VLM). Common multi-VLM uncertainty scores compress this evidence into scalar agreement, even though the same mean disagreement can arise when peers agree with one another but oppose the focal answer, or when they disagree among themselves. We introduce SPAR, a Structured Peer-Agreement-based Risk estimator for fixed-focal selective prediction. It decomposes focal disagreement into focal isolation and peer ambiguity, and combines this decomposition with relative peer confidence. Percentile-rank alignment makes continuous features comparable across models and datasets, allowing a single risk scorer to be applied unchanged across different settings. Across five focal VLMs and three multimodal benchmarks, SPAR achieves the best aggregate AURC and consistently outperforms the evaluated peer-based and repeated-sampling alternatives. Under simultaneous model-family and dataset shift, it reduces macro-AURC by 7.05% over the strongest baseline (Consensus Entropy), with gains in every setting, while achieving up to a $10.1\\times$ generation-time speedup over the strongest repeated-sampling comparison. Structured peer agreement thus provides a transferable signal for selective VLM prediction. We have released the code at https://github.com/Leo-Yuyang/SPAR."
+  },
+  {
+    "title": "Maximally universal quantum protocols",
+    "url": "http://arxiv.org/abs/2612.39635v1",
+    "arxiv_id": "2612.39635v1",
+    "authors": [
+      "Bjarne Bergh",
+      "Nicholas LaRacuente"
+    ],
+    "published": "2026-12-23T18:03:00+00:00",
+    "summary": "Asymptotic rates in quantum information theory are usually derived for i.i.d. sources $\u03c1^{\\otimes n}$ of a known state $\u03c1$, but protocols can often be made robust either against uncertainty in $\u03c1$, or a relaxation of the i.i.d. assumption. We ask, for a given task and rate: What is the largest class of sources, closed under permutations of the sites, on which a single universal protocol succeeds? For many tasks this has a surprisingly simple answer: It contains all (possibly non-i.i.d.) sources whose de Finetti measure after a random permutation is asymptotically supported on states for which the task is possible at the given rate in the i.i.d. setting. In particular, we show that an optimal universal protocol exists on this entire class that cannot be beaten by any protocol fine-tuned to individual sources, as long as one requires protocols to succeed equally on all permutations of a source. These results apply to: quantum data compression, purity distillation, quantum state merging (for classes closed under random permutations), classical compression with quantum side information, quantum hypothesis testing (also against composite alternative hypotheses, as in the generalised quantum Stein's lemma) and, under a measure-and-prepare condition, the distillation of golden units in a general resource theory. The main idea is a general relation between the de Finetti support of a source, and the tails of the statistics of weak Schur sampling, which turn out to control the success probability of these protocols. This can be seen as a one-sided form of typicality. We additionally study truly universal variable-rate protocols, which need no rate input at all, but determine their own rate by a measurement. For all of the above tasks, we establish either the existence or impossibility of such an optimal variable-rate protocol."
+  },
+  {
+    "title": "Event-Triggered Adaptive Neural Dynamic Surface Control with Butterworth Filtering for Six-DOF Manipulator Tracking",
+    "url": "http://arxiv.org/abs/2612.39577v1",
+    "arxiv_id": "2612.39577v1",
+    "authors": [
+      "Khac Long Nguyen",
+      "An Nguyen Huu",
+      "Nhat Dan Nguyen",
+      "Thuy Vo Thi Cam",
+      "Hai Le Xuan"
+    ],
+    "published": "2026-12-23T17:32:24+00:00",
+    "summary": "This paper proposes an event-triggered adaptive neural dynamic surface control scheme with a second-order Butterworth filter (ET-BF-ANDSC) for trajectory tracking of a six-DOF manipulator under dynamic uncertainties and external disturbances. An adaptive radial basis function neural network (RBFNN) approximates the lumped uncertainty, while the Butterworth filter reduces the amplitude of high-frequency components in the virtual velocity command, avoiding direct differentiation of the original command. The torque command is held between updates, which are triggered when the difference between the candidate and held commands reaches a prescribed threshold. Lyapunov analysis yields sufficient conditions for uniform ultimate boundedness (UUB) and a positive lower bound on inter-event times. In comparative simulations, event-triggered updating reduces the number of torque-command updates by 52.9%, with both schemes yielding an all-joint position RMSE of 0.07467 rad over the disturbed interval. Compared with first-order filtering, Butterworth filtering yields stronger high-frequency attenuation and up to 4.25% lower normalized RMS torque rate, with greater phase lag."
+  },
+  {
+    "title": "Gaussian Belief Propagation-based Task Allocation (GBPTA)",
+    "url": "http://arxiv.org/abs/2612.39551v1",
+    "arxiv_id": "2612.39551v1",
+    "authors": [
+      "Messiah Abolfazli Esfahani",
+      "Ay\u015fe Ba\u015far",
+      "Sajad Saeedi"
+    ],
+    "published": "2026-12-23T17:20:34+00:00",
+    "summary": "Multi-robot systems rely on efficient task allocation to operate in dynamic applications such as autonomous transportation and delivery. However, coordinating multiple robots in real-world environments is challenging when ground-truth state information is unavailable. Such environments require fully distributed methods capable of reasoning probabilistically under noisy observations and uncertainty.   In this paper, we propose GBPTA, a fully distributed framework for multi-robot task allocation (TA) using Gaussian Belief Propagation (GBP). It solves the one-to-one assignment problem through an end-to-end factor graph where all stages are represented as differentiable factors. The proposed framework is applied to two scenarios: multi-robot pursuit-evasion and package pickup and delivery. GBPTA can operate in different environments and under varying communication radii. Moreover, GBPTA handles task allocation with multiple criteria (e.g., distance, payload capacity, and energy). Across simulations and hardware experiments, GBPTA achieves near-optimal task assignments, reducing total travel distance by 23.95% over the distributed Hungarian method and makespan by 63.5% over DANCeRS."
+  },
+  {
+    "title": "Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.39528v1",
+    "arxiv_id": "2612.39528v1",
+    "authors": [
+      "Maksim Anisimov",
+      "Matthew Wicker",
+      "Francesco Belardinelli"
+    ],
+    "published": "2026-12-23T17:12:33+00:00",
+    "summary": "In continual reinforcement learning (CRL), it is often important to reduce the risk of losing the agent's previously acquired skills, commonly known as catastrophic forgetting. Most existing methods attempt to solve this problem with heuristics based on regularisation, replay or policy architecture. Instead, we propose a method which provides formal guarantees for catastrophic forgetting mitigation when training one shared policy without access to old-task data. We introduce Provably Unforgettable Reinforcement Learning (PURL), the first, to our knowledge, CRL approach that certifies the retained performance of RL policies while adapting to new tasks. Our method bridges together policy certification, model uncertainty and locally invariant domain framework. When compared to state-of-the-art methods, PURL achieves a competitive final average performance while exhibiting the lowest average forgetting, in addition to having a formal upper bound on how much the agent can forget."
+  },
+  {
+    "title": "Plug-in Posteriors: From Point Estimates to Structured and Interpretable Uncertainty",
+    "url": "http://arxiv.org/abs/2612.39430v1",
+    "arxiv_id": "2612.39430v1",
+    "authors": [
+      "Teo Deveney",
+      "Ivor Simpson",
+      "Neill Campbell"
+    ],
+    "published": "2026-12-23T16:12:18+00:00",
+    "summary": "Reconstructions from imaging inverse-problem solvers typically come with little or no usable notion of uncertainty. In this work we propose plug-in posteriors, a lightweight postprocessing method that can be added to any baseline reconstruction method to provide accurately structured and interpretable uncertainty quantification. Our method defines a local prior distribution, that is specified around an existing reconstruction and endows it with a learned, data-geometry-aware Gaussian trained to directly capture the local, second-order geometry of the data distribution. Conditioning this on the observations gives the plug-in posterior in closed form, an analytic and interpretable approximation with sufficient expressivity to visually describe the structure of the reconstruction error without requiring ground truth. The posterior mean improves on the baseline reconstruction in terms of accuracy in most cases, often by significant margins. The posterior covariance balances the local data distribution against the likelihood in a probabilistically consistent manner, giving posteriors that are calibrated in terms of pixelwise uncertainty and, more distinctively, spatial correlation lengthscales. This allows us to precisely understand how large (in pixels) a coherent yet uncertain correlated structure can be, as well as the amplitude and location of these structures, potentially giving greater insight into hallucinations. Across a range of image restoration and MRI reconstruction tasks, several datasets and a wide range of baseline estimation methods, one configuration used out of the box consistently improves pixelwise accuracy over the unaugmented baselines, while providing analytically tractable and spatially resolved uncertainty that existing methods cannot produce. Computationally our approach is fast and scalable, providing full posteriors from a point estimate in a fraction of a second."
+  },
+  {
+    "title": "Marginal Optimization Value of Evidence for Constrained Allocation",
+    "url": "http://arxiv.org/abs/2612.39396v1",
+    "arxiv_id": "2612.39396v1",
+    "authors": [
+      "Hengguan Huang",
+      "Yixuan Zhang",
+      "Yang Song",
+      "Jingqi Sun",
+      "Samir Bhatt"
+    ],
+    "published": "2026-12-23T15:54:58+00:00",
+    "summary": "Allocating limited resources under incomplete information requires choosing which evidence to acquire before choosing an allocation. Yet reducing uncertainty need not resolve which feasible allocation is preferable. We introduce Marginal Optimization Value of Evidence (MOVE), an acquisition rule that targets uncertainty in utility differences between feasible allocations. MOVE pairs predicted covariance reduction with the sensitivity of an entropy-smoothed allocation value, so that constraints shape which observations are useful. We establish an exact allocation-contrast interpretation and connect the implemented score to reoptimization value through explicit virtual-update and prediction-error terms, without assuming that the learned model is a coherent posterior. A masked-evidence model supplies query estimates, and an exact discrete solver returns the final allocation. In an end-to-end comparison across 96 held-out allocation instances spanning 32 county subsets and three objectives, MOVE achieves higher overall utility than all evaluated baselines with the same query budget."
+  },
+  {
+    "title": "Physics-Guided Wind Power Forecasting With Causal State Reconstruction Under Structured SCADA Outages",
+    "url": "http://arxiv.org/abs/2612.39377v1",
+    "arxiv_id": "2612.39377v1",
+    "authors": [
+      "Md Rezwan Parvez",
+      "Hamed Moayyed",
+      "Ahmed Abdelaziz Elsayed",
+      "Hussein Abdeltawab"
+    ],
+    "published": "2026-12-23T15:46:33+00:00",
+    "summary": "Prolonged outages in supervisory control and data acquisition (SCADA) streams remove the recent turbine-level observations required by data-driven wind power forecasters and limit the effectiveness of conventional imputation during extended data gaps. This paper proposes a physics-guided framework that exploits spatial information to compensate for missing temporal observations. Because inter-turbine wake interactions persist despite missing measurements, a differentiable Jensen-Park wake operator uses available observations to generate direction dependent, causal power estimates. Since these estimates are approximate, a physics-guided Kalman filter combines them with temporal predictions and available measurements through uncertainty-weighted updates to reconstruct missing power states and reduce measurement-noise effects. As reconstruction quality varies with gap duration and wake conditions, an adaptive reliability gate combines reconstructed and causally forward filled inputs to limit reliance on uncertain estimates and outdated observations. To capture inter-turbine dependencies beyond those represented by wake physics, a dual physical-data-driven graph combines wake interactions with learned spatial relationships. To account for variations in input confidence over time, a reliability weighted causal temporal encoder reduces the influence of low confidence time steps on multi-horizon forecasts. Evaluation on 18 months of operational data from a 42-turbine farm under random, block, and whole-turbine outages with missingness rates up to 80% demonstrates consistent reductions in forecasting error relative to the strongest imputation-based benchmark under structured outages across all evaluated horizons."
+  },
+  {
     "title": "$\\textit{Roman Space Telescope}$ Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au",
     "url": "http://arxiv.org/abs/2612.37733v1",
     "arxiv_id": "2612.37733v1",
