@@ -1,5 +1,128 @@
 [
   {
+    "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+    "url": "http://arxiv.org/abs/2612.41457v1",
+    "arxiv_id": "2612.41457v1",
+    "authors": [
+      "Shengqiong Wu",
+      "Michael Ying Yang",
+      "Long Chen",
+      "Angela Dai",
+      "Ranjay Krishna",
+      "Hao Fei"
+    ],
+    "published": "2026-12-24T18:59:57+00:00",
+    "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks."
+  },
+  {
+    "title": "Multivariable Post-Training Robustness Inheritance Certification for Neural Network Controllers",
+    "url": "http://arxiv.org/abs/2612.41403v1",
+    "arxiv_id": "2612.41403v1",
+    "authors": [
+      "Sebasti\u00e1n Madrigal; Antonio Visioli; Orlando Arrieta",
+      "Ramon Vilanova"
+    ],
+    "published": "2026-12-24T18:40:09+00:00",
+    "summary": "Neural network controllers can accurately reproduce the nominal closed-loop behavior of conventional controllers, yet behavioral imitation does not ensure preservation of the robustness properties of the original feedback system. This work develops a post-training framework for certifying multivariable robustness inheritance in neural network control. Extending a previously established single-loop formulation, input and output side multiloop balanced-disk robustness channels are derived for frozen local-affine neural controllers in general multiple-input multiple-output (MIMO) feedback systems. The resulting uncertainty representation is embedded in a norm-bounded full-block description, from which a teacher-referenced robustness-inheritance condition is obtained through an Integral Quadratic Constraint (IQC) formulation and an equivalent bounded-real Linear Matrix Inequality (LMI). The proposed certificate provides guaranteed input and output side inherited robustness margins without modifying the trained neural controller. The framework is evaluated on a nonlinear three-tank process using a structured MIMO teacher with decentralized regulation and dynamic decoupling. Component-level and complete neural-controller replacement are considered under batch supervised learning and enhanced scheduled sampling. The results show that controllers with closely matched nonlinear closed-loop behavior can exhibit markedly different levels of inherited multivariable robustness, highlighting the limitations of trajectory-level agreement as an indicator of robustness preservation."
+  },
+  {
+    "title": "The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging",
+    "url": "http://arxiv.org/abs/2612.41342v1",
+    "arxiv_id": "2612.41342v1",
+    "authors": [
+      "Golman Rahmanifar",
+      "Mostafa Mohammadi",
+      "Tom Van Woensel",
+      "Magnus Stalhane",
+      "Natalia Isaenko",
+      "Gaetano Fusco",
+      "Chiara Colombaroni"
+    ],
+    "published": "2026-12-24T18:00:17+00:00",
+    "summary": "Traffic uncertainty poses a particular challenge for electric vehicle routing, where travel-time fluctuations interact with customer time windows, battery constraints, and recharging operations. Historical traffic data can improve routing reliability, but richer traffic representations do not necessarily lead to better operational decisions. This paper investigates which characteristics of traffic uncertainty are worth learning and how their operational value depends on the flexibility of routing decisions and the stage at which traffic information is incorporated into the planning process. Using floating-car data from a real urban road network, we learn time-dependent travel-time patterns, their variability, and correlations between travel-time fluctuations across roads. We incorporate this information into a learning-enhanced adaptive large neighborhood search (ALNS) that optimizes vehicle routes, charging-station visits, and departure times, and further investigate physical path selection between consecutive stops. Reliability is assessed through customer lateness and route infeasibility. Out-of-sample evaluation on seven unseen traffic days shows that learned uncertainty reduces the infeasible-route rate from 9.56% to 2.02%, compared with mean-based planning with optimized departure times. When vehicle routes are held fixed, selecting road-network paths between consecutive stops independently based on historical mean costs reduces travel costs but increases battery-related route infeasibility. In contrast, route-aware path selection reduces penalized operational loss by 4.8% relative to the free-flow shortest-path baseline. Additional same-day traffic information provides only limited further improvements. The results highlight that the operational value of traffic learning depends not only on what is learned, but also on how that information is used in routing decisions."
+  },
+  {
+    "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.41298v1",
+    "arxiv_id": "2612.41298v1",
+    "authors": [
+      "Jiaqi Wen",
+      "Xi Chen",
+      "Laixi Shi",
+      "Jianyi Yang"
+    ],
+    "published": "2026-12-24T17:31:40+00:00",
+    "summary": "Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics. The uncertainty-set design is critical: it should capture diverse distribution shifts for robustness while excluding unrealistic shifts that lead to overly pessimistic policies. Existing methods often assume rectangular uncertainty, which can combine locally worst-case transitions that cannot coexist in a single environment. Many also rely on standard distribution discrepancy measures:\u03a6-divergences ignore support-space geometry, while Wasserstein sets can be computationally challenging in high-dimensional continuous settings. To capture non-rectangular, diverse yet plausible shifts, we construct a generative uncertainty set using flow models which can generate diverse and plausible trajectories. The proposed set captures temporally coupled dynamics shifts through shared model parameters while maintaining consistency with offline data via a tractable flow-matching constraint that implies a Wasserstein bound. Building on this uncertainty model, we develop Generative Uncertainty-Augmented Robust Offline RL (GURO-RL), which addresses value evaluation and adversarial optimization under flow-based uncertainty and finite offline data. Experiments across multiple applications demonstrate that GURO-RL improves policy robustness under diverse distribution shifts."
+  },
+  {
+    "title": "RL4BEM: a Reinforcement Learning Framework for Building Energy Management",
+    "url": "http://arxiv.org/abs/2612.41278v1",
+    "arxiv_id": "2612.41278v1",
+    "authors": [
+      "Tiziano Tezze",
+      "Alessandro Farinelli",
+      "Alberto Castellini"
+    ],
+    "published": "2026-12-24T17:14:04+00:00",
+    "summary": "Hybrid energy systems, such as multi-source heat pumps, can improve HVAC and Building Energy Management (BEM) efficiency by exploiting renewable energy sources. However, their availability may depend on several variable conditions, such as weather, which introduce substantial uncertainty. Reinforcement Learning (RL) can address this challenge by learning adaptive control policies that respond to changing operating conditions while improving occupant comfort and reducing energy and maintenance costs. Yet, dedicated environments for developing and benchmarking RL methods in HVAC and BEM remain limited. We address this gap with Reinforcement Learning for Building Energy Management (RL4BEM), a modular framework for designing, implementing, and evaluating RL-based BEM strategies. RL4BEM is compatible with standard RL algorithms, environments, and libraries, and provides an extensible interface for integrating custom Python-implemented systems with EnergyPlus, enabling physically grounded evaluation across residential buildings and operating conditions. As a proof of concept, we introduce Living Lab, an environment based on the real-world case study. Living Lab is equipped with a multi-source heat pump and thermal battery. The RL agent generates the required thermal load, selects the most suitable heat source, and regulates battery operation to maintain a user-defined comfort level. Experimental results demonstrate the potential of RL4BEM for developing and evaluating RL-based BEM controllers against rule-based strategies to exploit multiple available resources across complex device configurations and weather conditions."
+  },
+  {
+    "title": "Thermodynamics of Asset Allocation",
+    "url": "http://arxiv.org/abs/2612.41262v1",
+    "arxiv_id": "2612.41262v1",
+    "authors": [
+      "Revant Nayar",
+      "Ravindra Koneru"
+    ],
+    "published": "2026-12-24T17:06:17+00:00",
+    "summary": "Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation. Portfolio free energy incorporates two distinct temperatures: an allocation temperature, linked to economic policy uncertainty, controls diversification; a return temperature, linked to financial stress, governs the penalty on higher moments of returns. Together, they allow allocations to respond separately to forecast uncertainty and fat-tailed return risk, with applications including the Wealth Allocation Framework."
+  },
+  {
+    "title": "Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch",
+    "url": "http://arxiv.org/abs/2612.41248v1",
+    "arxiv_id": "2612.41248v1",
+    "authors": [
+      "Serik Iskakov"
+    ],
+    "published": "2026-12-24T16:53:01+00:00",
+    "summary": "Satellite images of nighttime lights are widely used to measure regional economic activity. NASA's Black Marble products, the main source of calibrated nighttime lights since 2012, were built from the VIIRS instrument on the Suomi NPP satellite, whose data delivery ended in November 2026; the series now continues from NOAA-20. I compare the two satellites' annual composites over 2018-2025, the years both observed, in 185 first-level regions of six countries that differ in latitude, climate, gas flaring and lighting: Kazakhstan, Uzbekistan, Italy, Egypt, Vietnam and Kenya. The two series drift apart in all of them. Outside gas flares, the ratio of NOAA-20 to Suomi NPP light fell by 7 to 17% between 2018-2020 and 2023-2025 and by 1.6 to 5.1% a year within regions, and NOAA-20 reads less than Suomi NPP in 183 of the 185 regions. The drift appears from the equator to 55 degrees N, with and without snow. Pixels lit in 2018 drift by 6 to 10%, most where lights are dim, and NOAA-20 records far less of the faint light that later appears in pixels dark in 2018, which adds 1 to 8 points. Against an independent product built from Suomi NPP's own observations, Black Marble's Suomi NPP series grows faster in lit pixels in all six countries while its NOAA-20 series stays closer, so much of the drift appears to arise in how the Suomi NPP series is produced. In Kazakhstan, studied in detail, the gap is widest in dimly lit districts, and monthly ratios do not repeat between years. A hierarchical calibration model gives correction factors with uncertainty. In a placebo switch, a naive change of satellite turns growth in lights of 12 log points into a fall of 2, while lights-GDP elasticities estimated with year effects barely move. I give practical recommendations, including on which satellite a spliced series should follow, and release the processing code as the open-source R package ntlpanel."
+  },
+  {
+    "title": "Mesoscopic irreversible thermodynamics: Microscopic foundations, macroscopic correspondence, and tests of coherent dynamics",
+    "url": "http://arxiv.org/abs/2612.41166v1",
+    "arxiv_id": "2612.41166v1",
+    "authors": [
+      "Giorgio Sonnino"
+    ],
+    "published": "2026-12-24T15:55:31+00:00",
+    "summary": "Canonical commutation relations and a dimensionless quantization coefficient were introduced as postulates in an earlier formulation of mesoscopic irreversible thermodynamics. We investigate their microscopic foundations, physical interpretation, and experimental consequences. First, calibrated quantum Brownian observables and collective fluctuation limits realize the canonical algebra under stated conditions. A quadratic tracer-reservoir model also recovers classical irreversible transport in a sequential limit. Second, equilibrium current correlations and finite molecular momentum transfers determine the material - and preparation-dependent coefficient $\u03b2_T$. In a nonlinear dressed band, collisional and dc-response calibrations give $\u03b2_T\\simeq3.08\\times10^{-4}$ but differ by $0.0218\\%$. Third, canonical uncertainties and thermodynamic uncertainty relations constrain different observables. Their coexistence is demonstrated in models with specified hypotheses. Fourth, we identify the coherent entropy-rate operator with calibrated kinetic energy in the Brownian model, establish its relation to the formal time derivative, and distinguish its spectral spacings from measurable reservoir heat exchange. The symmetric and skew parts of the transport tensor have different geometrical and dynamical roles; the microscopic identification of the local skew tensor remains open. Finally, the coherent equation predicts a vanishing fourth finite difference under canonical force translations. A conventional nonlinear band instead gives an ideal interferometric phase of $-1.37$ rad in 10 ms. With independent sector and force calibration, this provides a quantitative test of the proposed closure. The results connect the earlier mesoscopic postulates to microscopic transport and identify conditions under which their physical content can be tested."
+  },
+  {
+    "title": "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design",
+    "url": "http://arxiv.org/abs/2612.41079v1",
+    "arxiv_id": "2612.41079v1",
+    "authors": [
+      "Dimitrios Loukrezis"
+    ],
+    "published": "2026-12-24T14:50:08+00:00",
+    "summary": "Surrogate models replace expensive simulations in electric motor design, making their predictive uncertainty a reliability concern. This work combines Gaussian process (GP) regression with cross-conformal prediction based on the CV+ method, including its jackknife+ specialization, which guarantees distribution-free, finite-sample coverage while using all data for training and calibration. For locally adaptive intervals, nonconformity scores are normalized by either the GP predictive standard deviation or a learned scale function trained on nested cross-validation residuals. The coverage guarantee holds for hyperparameters estimated either independently of the training data, which enables closed-form fold-out expressions but reserves part of the data for tuning, or per fold, which is tractable only for CV+ with few folds. We prove that, for independently estimated hyperparameters and studentized residuals, jackknife+ coincides with full conformal prediction, improving its coverage guarantee. Applied to data-driven modeling and design screening of traction motors, cross-conformal intervals empirically attain the target coverage in both guarantee-preserving settings, whereas GP credible intervals undercover. Given a few hundred training designs and refitted hyperparameters, the learned scale function yields substantially more efficient intervals and improved local coverage. In design screening, it typically reduces either wrong admissions or undecided designs, compared with GP credible intervals and standard-deviation scaling."
+  },
+  {
+    "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+    "url": "http://arxiv.org/abs/2612.41065v1",
+    "arxiv_id": "2612.41065v1",
+    "authors": [
+      "Ao Li",
+      "Yongxin Ge",
+      "Huijun Liu",
+      "Shuanghong Huang",
+      "Heng Zhao",
+      "Joey Tianyi Zhou"
+    ],
+    "published": "2026-12-24T14:42:37+00:00",
+    "summary": "Multimodal large language models are now the prevailing approach to video temporal grounding, verbalizing the timestamps of a queried moment in a textual response. Such a response is equally fluent whether its timestamps are accurate or erroneous, providing no calibrated indication of how reliable the estimate is. In this paper, we formalize reliable temporal grounding as a risk control problem and turn the point estimate into an interval with a bound on the risk of missing the event. Making such intervals adapt to per-query difficulty requires estimating how far each boundary may deviate outward, typically by training an auxiliary regressor. We show that generative grounders already carry this signal. Sampling the same query multiple times produces a distribution over timestamps whose per-boundary spread estimates the required outward expansion. Building on this observation, we propose Conformal Temporal Grounding (ConfTG), a training-free framework with distribution-free, finite-sample risk guarantees. Specifically, ConfTG calibrates the expansion on calibration data via conformal risk control so that the expected recall exceeds a prescribed level. The validity of this guarantee rests entirely on the calibration step, and a poor spread estimate may widen the intervals but cannot compromise the bound. Experiments confirm that the realized risk matches every prescribed level within split-to-split variation and that the resulting intervals remain practically informative at modest overhead."
+  },
+  {
     "title": "A harness for evaluating coding agents that build surrogate models",
     "url": "http://arxiv.org/abs/2612.39727v1",
     "arxiv_id": "2612.39727v1",
