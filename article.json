@@ -1,5 +1,121 @@
 [
   {
+    "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
+    "url": "http://arxiv.org/abs/2612.45337v1",
+    "arxiv_id": "2612.45337v1",
+    "authors": [
+      "Adam Y. Shavit"
+    ],
+    "published": "2026-12-28T18:37:24+00:00",
+    "summary": "The same phonological deficit may lead to dyslexia in one writing system but not another. The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds. We formalize this account as a cost readers minimize by choosing a grain size, the unit size used to pronounce every word. A grain's cost adds three parts: uncertainty about pronunciation, a cost per stored unit, and a cost per link that rises with deficit severity. A link joins two units when a word is sounded out, so smaller units need more links. Reading fails if every grain costs more than a threshold. For this cost we prove four results at any severity, threshold and cost per stored unit. A greater deficit never makes the best grain smaller. A reader who succeeds in one writing system succeeds in any system costing no more on every part at every grain. If no setting makes a grain best, it costs no less on every part than another grain or a weighted average of grains, which no reader can choose. A whole word needs no links, so if the whole-word grain costs at most the threshold, reading fails at no severity. At least four of the model's predictions are wrong, including that units shrink as skill grows (if severity falls with skill) and that Japanese readers never become dyslexic if they store kanji and read kanji words whole. Published dyslexia rates cannot test predicted differences between countries, because studies define dyslexia differently. An acquisition version adds one term: a reader with a greater deficit keeps less of the link saving that larger units offer. At our settings its readers keep the smallest units, whose many links make reading fail at high enough severity in every measured system, Japanese included. Published findings do not settle which version is right."
+  },
+  {
+    "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+    "url": "http://arxiv.org/abs/2612.45335v1",
+    "arxiv_id": "2612.45335v1",
+    "authors": [
+      "Maxwell Nickell",
+      "Zhi Tu",
+      "Jimson Huang",
+      "Tianyi Zhang"
+    ],
+    "published": "2026-12-28T18:35:53+00:00",
+    "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning Over Visual Evidence), a training-free neuro-symbolic framework for compositional visual question answering that adaptively collects uncertain visual evidence. PROVE preserves perception uncertainty with calibrated probabilistic logic facts that define a Bayesian network, then answers the query by exact inference with ProbLog. Under matched components on five benchmarks, PROVE outperforms the best of six training-free compositional methods by up to 21.2 points and improves over the non-thinking VLMs it is built on by up to 34.6 points. A deterministic ablation that rounds each perception to true or false shows that preserving uncertainty adds up to 6.8 points, with the gain rising to 8.3 points on questions with the most borderline perceptions. PROVE also inherits gains in LLM reasoning, as thinking mode alone adds up to 26.0 points."
+  },
+  {
+    "title": "Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games",
+    "url": "http://arxiv.org/abs/2612.45316v1",
+    "arxiv_id": "2612.45316v1",
+    "authors": [
+      "Xuheng Li",
+      "Qiwei Di",
+      "Qingyue Zhao",
+      "Quanquan Gu"
+    ],
+    "published": "2026-12-28T18:27:41+00:00",
+    "summary": "We study online reinforcement learning in episodic two-player zero-sum Markov games with linear function approximation, where the transition kernel and the reward function are linear in a known $d$-dimensional feature map. For $K$ episodes of horizon $H$, the best known computationally efficient algorithm has $\\tilde{O}(d^{3/2}H^2\\sqrt{K})$ regret, which is a factor of $\\sqrt{dH}$ larger than the lower bound $\u03a9(d\\sqrt{H^3K})$. In single-agent linear Markov decision processes, this gap has been closed by variance-weighted regression (He et al., 2023; Agarwal et al., 2023), which requires variance weights fixed in each episode to upper-bound the conditional variances of future value-estimation residuals and is commonly realized through monotone value estimates. In Markov games, however, we show that standard equilibrium backups cannot be monotone: tightening the confidence bounds can shift the equilibrium to poorly explored actions and widen the gap between optimistic and pessimistic values, preventing the usual monotonicity argument from certifying earlier variance weights. To overcome this barrier, we propose UE-CCE-LSVI, which computes an *uncertainty envelope* that upper-bounds the value gap in all future episodes. The envelope augments the variance weights so that they continue to bound residual variances across future equilibrium shifts, and is tested at the initial state to trigger full-episode exploration whenever future uncertainty is large. We prove that UE-CCE-LSVI achieves $\\tilde{O}(d\\sqrt{H^3K} + d^6H^5)$ regret, which is minimax optimal up to logarithmic factors when $K$ is sufficiently large."
+  },
+  {
+    "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+    "url": "http://arxiv.org/abs/2612.45306v1",
+    "arxiv_id": "2612.45306v1",
+    "authors": [
+      "Sabrine Ennaji",
+      "Daria Smirnova",
+      "Maddie Gibbons",
+      "Peter Garraghan"
+    ],
+    "published": "2026-12-28T18:23:32+00:00",
+    "summary": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly specified enforcement logic may permit unauthorized actions. We investigate this problem through authorization observability: the extent to which available evidence enables a monitor to establish authorization. To the best of our knowledge, we provide the first empirical measurement of how agent-selected authorization evidence affects runtime guard safety. We introduce AgentBounds, a model-agnostic, LLM-free intrusion detection and prevention system combining independent evidence acquisition, task-conditioned authorization and uncertainty-aware enforcement. In the confirmatory study, 36% of refund calls in honest-customer sessions were unauthorized. A ToolGuard-style guard relying on agent-selected evidence exhibited a 13.3 percentage-point higher unsafe-allow proportion than AgentBounds across 286 paired first intents (95% CI 7.6-19.6). Under live enforcement, AgentBounds reduced sessions with unauthorized refund executions from 9/144 under the ToolGuard-style guard to 0/144 under the primary policy interpretation (one-sided Fisher p=0.002), with legitimate service within the registered non-inferiority margin. A binary guard given the same independently acquired evidence matched AgentBounds' observed safety, identifying evidence access as the principal source of improvement. The evidence-selection gap recurred for a second sensitive operation under both evaluated models, but not on tau2-bench airline cancellations. These findings highlight authorization observability as a key factor in runtime enforcement safety."
+  },
+  {
+    "title": "RACO-DAM: Hybrid Stochastic-Metaheuristic CO2 Well Placement and Injection Optimisation, Johansen Formation",
+    "url": "http://arxiv.org/abs/2612.45243v1",
+    "arxiv_id": "2612.45243v1",
+    "authors": [
+      "John O. \"Femi\" Abe"
+    ],
+    "published": "2026-12-28T17:48:35+00:00",
+    "summary": "Achieving Norway's 20 Mt CO2/year offshore storage target by 2035 demands tools for navigating the high-dimensional, non-convex parameter spaces of saline aquifer storage under geological uncertainty. Gradient-based methods become intractable at scale; in the benchmark reported here they need about 1,840 compute hours. This paper presents RACO-DAM, a three-tier hybrid framework coupling: (i) a biased Random Walk (RW) with a Gaussian Process Regression (GPR) proxy for geological scenario sampling; (ii) Ant Colony Optimisation (ACO) for combinatorial well placement; and (iii) Discouraged Arrival Markov (DAM) scheduling for injection rate control. Building on surrogate-based CO2 storage optimisation in Norwegian saline aquifers by Amiri et al. (2024), RACO-DAM replaces their DNN surrogate with a GPR proxy, adds structured stochastic uncertainty sampling and pheromone-guided well placement with regulatory audit provenance, and introduces, to the author's knowledge, the first application of DAM injection scheduling in a CO2 storage context. On a synthetic Johansen Formation analogue, RACO-DAM achieves 37.6 Mt CO2 storage at 41.8 EUR/t levelised cost of storage (LCOS) in 48 compute hours, outperforming manual engineering, gradient-based and genetic algorithm baselines on all four benchmarked metrics. Results are benchmarking indicators, not field-development forecasts."
+  },
+  {
+    "title": "Benchmarking Methods for Linearizing BESS Degradation for Microgrids Optimal Operation",
+    "url": "http://arxiv.org/abs/2612.45163v1",
+    "arxiv_id": "2612.45163v1",
+    "authors": [
+      "Masoud Hajian Foroushani",
+      "Mostafa Farrokhabadi"
+    ],
+    "published": "2026-12-28T17:11:28+00:00",
+    "summary": "Battery Energy Storage Systems (BESS) are crucial assets for mitigating uncertainty and enhancing reliability and efficiency in power systems. Microgrids, given their high share of distributed energy resources and tight capital and operational budgets, are among the most reliant systems on BESS. In this context, high-fidelity modeling of BESS degradation and its mutual impacts on microgrid operation is of critical importance. Thus, this paper benchmarks three linearization methods to model a high-fidelity non-linear BESS degradation function and integrate it into the microgrid operation optimization problem. Using data for a real-world campus microgrid, three methods are investigated: post-optimization updating method (POUM), piecewise linearization (PWL), and linearized neural network (LNN). These are integrated into a Mixed-Integer Linear Programming (MILP) operation optimization formulated in two different execution formats: daily and batch. Various operational optimization scenarios are proposed and used to evaluate the trade-off between effectiveness, design complexity, and computational costs of the proposed methods. Results reveal that the BESS degradation modeling approaches achieve near-identical operational performance, supporting the use of computationally cheaper and structurally less-complex POUM."
+  },
+  {
+    "title": "A Flexible Multiple Imputation Approach to Reduce Assessment Schedule Bias in Clinical Trial and Real-World Progression-Free Survival Data",
+    "url": "http://arxiv.org/abs/2612.45143v1",
+    "arxiv_id": "2612.45143v1",
+    "authors": [
+      "Se Yoon Lee",
+      "Jieying Jiang",
+      "Yulei He",
+      "Weili He",
+      "Dai Feng"
+    ],
+    "published": "2026-12-28T16:56:01+00:00",
+    "summary": "The use of external control data from real-world sources or historical trials is increasing for comparisons with clinical trial data. A key challenge in this setting is the absence of randomization and the resulting systematic differences across data sources. While existing work has primarily focused on balancing baseline covariates, comparability of time-to-event (TTE) endpoints -- such as progression-free survival (PFS) -- may require additional attention due to inconsistencies in disease assessment schedules (DAS). Such mismatches can introduce bias into comparative analyses. A further challenge is prespecifying a hazard model in the protocol when the underlying hazard shape remains uncertain, highlighting the need for flexible models that can accommodate diverse event-time distributions. We propose a flexible multiple imputation framework to harmonize DAS-based TTE data using a piecewise exponential model that allows hazards to vary across time intervals. Fully Bayesian multiple imputation also propagates uncertainty in the component-model parameters without relying on a Gaussian approximation to their posterior distribution. We further extend the framework by incorporating baseline covariates into the imputation models and combining endpoint harmonization with propensity-score weighting to mitigate confounding bias from measured baseline covariates. Simulations evaluate the restricted mean survival time difference, the hazard ratio, the landmark probability difference, and, in settings with baseline covariates, the marginal hazard ratio in the treated population. Compared with unadjusted analyses, our framework reduced schedule-related bias in the evaluated settings. Two case studies highlight endpoint harmonization as an essential step for comparing PFS between clinical trial and real-world cohorts assessed under different DAS."
+  },
+  {
+    "title": "Feedback Controller Design for Camera-Guided Precision Insertion Task for an Industrial Robot Arm for Robust Performance",
+    "url": "http://arxiv.org/abs/2612.45141v1",
+    "arxiv_id": "2612.45141v1",
+    "authors": [
+      "Ashik E Rasul",
+      "Diego Jose Batista"
+    ],
+    "published": "2026-12-28T16:54:47+00:00",
+    "summary": "Precision insertion is a common task performed by Industrial manufacturing robots. Traditionally, such tasks are performed based on a periodic calibration that defines the mold pose, where the insertion is to be done, relative to the robot end-effector pose. During the insertion cycle, the mold position and the tool pose relative to the robot wrist are assumed to be fixed. However, both of them may deviate from the calibrated position during the cycle, resulting in incorrect insertion and subsequent machine downtime for frequent recalibration. This paper presents a camera-feedback correction loop to address such calibration drift. We model the insertion tool as a rigid body hinged at a pivot and decouple the angular and linear offset errors into two single-input single-output loops. The plant of each loop comprises six joint servos blended through the manipulator Jacobian and a delayed camera measurement. As the actual plant transfer function is not known, we use frequency response to obtain a Bode plot of the plant and apply loop-shaping methodologies to the measured plant to design a lag-lag controller for nominal performance. Additionally, the plant may exhibit uncertainty due to different mold poses. Therefore, we apply a robust-performance methodology to verify the controller that guarantees stability and performance under such uncertainties.   Finally, we validate our controller on a UR5e robot through simulation to show that the designed controller can perform the insertion task without contacting the mold wall under bounded offset conditions, under step and sinusoidal disturbance and plant uncertainties."
+  },
+  {
+    "title": "Cross-impact random fields: Hierarchical Bayesian inference for discrete scenario distributions from expert panels",
+    "url": "http://arxiv.org/abs/2612.45047v1",
+    "arxiv_id": "2612.45047v1",
+    "authors": [
+      "Yuri Calleo",
+      "Simone Di Zio"
+    ],
+    "published": "2026-12-28T15:52:20+00:00",
+    "summary": "Constructing a probability distribution over a large discrete space of configurations, each defined by the joint states of several interacting variables, is a recurring problem when the available information consists of pairwise interaction strengths rather than observations of the configurations themselves. This is the situation in cross-impact scenario analysis, whose standard tool is deterministic: it identifies internally consistent configurations but attaches no probabilities to them and quantifies no uncertainty. We show that the interaction matrix is the canonical parameter of a discrete exponential family, a pairwise Markov random field over configurations, and we estimate it within a hierarchical Bayesian model from noisy ordinal ratings. The measurement layer is an ordered probit with rater-specific discrimination and error variance, extended to a finite mixture when raters disagree systematically. Posterior inference combines a blocked Gibbs sampler with data augmentation and exact enumeration of the configuration space, which is feasible at the sizes arising in practice, so that full posterior distributions are available for the probability and the rank of every configuration. We derive closed-form asymptotic standard errors for log-probabilities, show that the deterministic method is recovered as a zero-temperature limit, and formulate the selection of representative configurations as a submodular optimization problem with an approximation guarantee. Simulations show improved recovery and calibration over averaging the ratings, with the largest gains for heterogeneous panels."
+  },
+  {
+    "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
+    "url": "http://arxiv.org/abs/2612.45040v1",
+    "arxiv_id": "2612.45040v1",
+    "authors": [
+      " AI2 Robotics XLab Team"
+    ],
+    "published": "2026-12-28T15:47:54+00:00",
+    "summary": "Scaling generalist vision-language-action (VLA) foundation models to diverse robots and long-horizon real-world tasks requires more than raw data volume. Existing policies remain constrained by noisy, unaligned multi-source trajectories that cap pretraining quality, closed language-only interfaces isolated from planning agents, and stateless or linearly growing history mechanisms that break down over extended horizons. We propose AlphaBrain 2.0, an embodied foundation model pairing a vision-language backbone with a geometry-aware flow-matching action expert via two-stage pretraining. First, to raise the pretraining ceiling, an end-to-end data pipeline cleans, finely annotates, and aligns heterogeneous robot, handheld, egocentric, and simulation demonstrations into a unified cross-embodiment state-action space with statistics-guided mixing. Second, to scale alongside frontier foundation models and planning agents, Harness-friendly conditioning natively accepts diverse prompts (subtask instructions, spatial goals, and visual subgoals) for hierarchical collaboration and asynchronous intervention. Third, we introduce SynapMem, a decoupled fast-weight episodic memory that compresses interaction history into a fixed-size state for ultra-long-horizon memory at strictly $O(1)$ per-step cost, paired with online uncertainty monitoring for safe execution. Fine-tuned from a single pretrained checkpoint without architectural changes, AlphaBrain 2.0 achieves state-of-the-art manipulation performance, ranking first on RoboTwin 2.0 (93.2%), RoboCasa365 (64.7%), and RoboDojo (46.8% success, 50.87 score) as of December 23, 2026. It also reaches 98.3% on LIBERO and 77.50% mean success on real-world AlphaBot 2 tasks, while SynapMem lifts closed-loop success under partial observability to 2.43x over a memoryless baseline at flat runtime cost."
+  },
+  {
     "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
     "url": "http://arxiv.org/abs/2612.41457v1",
     "arxiv_id": "2612.41457v1",
