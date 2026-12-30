@@ -1,5 +1,134 @@
 [
   {
+    "title": "Predictive Information Beyond Output Statistics",
+    "url": "http://arxiv.org/abs/2612.47184v1",
+    "arxiv_id": "2612.47184v1",
+    "authors": [
+      "Hon Wai Lau"
+    ],
+    "published": "2026-12-29T18:59:28+00:00",
+    "summary": "In many physical systems, we can reduce our uncertainty about future observations by observing past outputs. This reduction is measured by the mutual information between past and future observations, known as predictive information. How much additional predictive information would we gain by recording the inputs alongside the outputs, and how much observation time could we save? We exhaustively enumerate transition structures in selected families of finite-state devices with independent inputs. Across the catalogue, we identify many groups of distinct structures with identical output statistics at every observation length but different gains. A single device can produce identical output statistics for all input distributions while the gain can change. Even when output-only and joint observers have the same full predictive information, recording inputs can still shorten the observation time and even prevent it from diverging. When the input distribution is adjusted or the response probabilities are perturbed, full predictive information can jump even though its finite-window counterpart varies continuously. Near such a jump, the opposing effects of different inputs on the output statistics can nearly cancel. From outputs alone, resolving the residual difference $\u03b5$ in state-dependent output probabilities takes time of order $\u03b5^{-2}$. Recording inputs can avoid this cancellation, keeping the observation time bounded."
+  },
+  {
+    "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+    "url": "http://arxiv.org/abs/2612.47170v1",
+    "arxiv_id": "2612.47170v1",
+    "authors": [
+      "Dongda Li",
+      "Senem Velipasalar"
+    ],
+    "published": "2026-12-29T18:53:44+00:00",
+    "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse. Neither correlation is significant under an exact permutation test, and counting suboptimal rollouts as successes swaps them and keeps both picks. A scorer that prefers shorter clips detects success better than every evaluator, yet its pick costs 18.2 points. On RoboArena, we use double-blind human comparisons over 5,106 episodes of seven policies. Every evaluator with a positive rank correlation picks the reference winner or a near-tied runner-up when it sees the exterior camera, so these picks cost little. Of 36 published evaluator-reality correlations over four or more policies, 25 cannot rule out zero. Each finding rests on one benchmark, and the RoboArena cost analyses are exploratory. We release the code, the human reference, and a report-card script at https://github.com/dongdongbh/selection-regret."
+  },
+  {
+    "title": "Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\\mathrm{spec} \\sim 7.5-14.5$ from full-depth JWST/MIRI imaging",
+    "url": "http://arxiv.org/abs/2612.47134v1",
+    "arxiv_id": "2612.47134v1",
+    "authors": [
+      "M. Sharma",
+      "M. Stefanon",
+      "I. Labb\u00e9",
+      "N. S. Martis",
+      "R. J. Bouwens",
+      "D. Marchesini",
+      "A. Muzzin",
+      "P. A. Oesch",
+      "K. A. Suess"
+    ],
+    "published": "2026-12-29T18:34:11+00:00",
+    "summary": "We characterise the stellar mass assembly of galaxies during the first $\\sim 700$ Myr using full-depth JWST/MIRI imaging at 5.6-10 $\u03bc$m, combining all publicly available observations and 1.1-4.4 $\u03bc$m NIRCam imaging across six legacy fields. Our sample includes 185 spectroscopically confirmed galaxies at $z \\sim 7.5-14.5$. At these redshifts MIRI probes the rest-frame optical, which constrains the stellar mass. We median stack the sample in bins of redshift and absolute UV magnitude ($M_\\mathrm{UV}$). The spectroscopic redshifts prevent a single photometric band from mixing line dominated and continuum only measurements, ensuring the correct interpretation of the observed colours. We find that the normalisation of the $M_*-M_\\mathrm{UV}$ relation shows no significant evolution across $z \\sim 7.5-14.5$ and lies up to $\\sim 1.0$ dex below the published JWST relations that reach $M_\\mathrm{UV} = -20$. Adding archival NIRSpec H$\u03b2$ and [OIII]$\u03bb\u03bb$4959,5007 fluxes to our stacked spectral energy distribution fits at $z \\lesssim 9$ reduces the spread in stellar mass at $M_\\mathrm{UV} = -20$ across star-formation histories (SFHs) by $\\sim 25-45$%. At these redshifts, the $M_*-L_\\mathrm{UV}$ slopes of the stacks remain within $1\u03c3$ of unity under four SFHs, with or without line constraints. The dust-corrected UV-based specific star-formation rate shows no significant evolution with cosmic time at $\\sim 33\\,\\mathrm{Gyr}^{-1}$ and is higher than the specific halo mass accretion rate at $z \\lesssim 10$. These results suggest that the stellar mass per unit UV luminosity of early galaxies is established by $z \\sim 14$ within the uncertainties, and more securely by $z \\sim 10$, with young, bursty star formation dominating the observed light, although outshining allows an older underlying component."
+  },
+  {
+    "title": "VoI-Guaranteed Task Computing for Massive IoT Under Demand and Resource Uncertainties",
+    "url": "http://arxiv.org/abs/2612.47058v1",
+    "arxiv_id": "2612.47058v1",
+    "authors": [
+      "Ali Nouruzi",
+      "Saeed Sheikhzadeh",
+      "Nader Mokari",
+      "Paeiz Azmi",
+      "Eduard A. Jorswieck",
+      "Melike Erol-Kantarci"
+    ],
+    "published": "2026-12-29T17:56:36+00:00",
+    "summary": "In large-scale Internet of Things (IoT) deployments, efficiently allocating computing resources to IoT devices, while preserving the integrity and utility of their data, remains a critical challenge. This paper introduces a novel online probabilistic model designed to handle uncertainties in both demand and resource availability within IoT networks, where the computing tasks of requesting devices (RDs) are fulfilled by serving devices (SDs). The proposed model integrates stochastic elements and formulates an optimization problem that aims to minimize the number of active serving devices required for task offloading, subject to the constraints of available computing resources. To further enhance decision-making, the model incorporates the concept of Value of Information (VoI) to ensure that the informational utility of each device's data remains above a predefined threshold during task processing. The optimization problem is addressed using a heuristic algorithm. In scenarios where no serving device is immediately available, tasks are temporarily stored in a buffer and deferred to the next time slot, with their waiting time being tracked. This task allocation process is inspired by bin-packing algorithms, which are known for their efficiency in resource management and task scheduling. Moreover, the paper evaluates the performance of the proposed solution under worst-case conditions through feasibility analysis, thereby demonstrating its robustness. Overall, the proposed framework provides a reliable and scalable task computing service, with each serving device capable of supporting, on average, four requesting devices under typical operating conditions."
+  },
+  {
+    "title": "Bayesian Goal-Oriented Optimal Experimental Design for Reducing Uncertainty in Model Validation",
+    "url": "http://arxiv.org/abs/2612.47021v1",
+    "arxiv_id": "2612.47021v1",
+    "authors": [
+      "Codie Fiedler Kawaguchi",
+      "Caleb Dahlke",
+      "Eric Johnsen",
+      "Xun Huan"
+    ],
+    "published": "2026-12-29T17:43:23+00:00",
+    "summary": "Validation assesses whether a computational model adequately represents a physical system by comparing its predictions with observations from a validation experiment. When the model parameters are uncertain, so is this assessment. We use Bayesian goal-oriented optimal experimental design to select a separate learning experiment whose data best reduce this uncertainty. The quantity of interest (QoI) is a user-chosen discrepancy between the model's predicted distribution of the validation data and a reference distribution constructed from these data. The learning design maximizes the expected information gain (EIG) in this QoI. If the validation experiment has been performed, the EIG uses the resulting reference. Otherwise, it is averaged over references built from prior-predictive validation data. We adapt a posterior Monte Carlo estimator and two forward-simulation estimators of this EIG. The latter approximate the density of the learning data given the discrepancy, using a likelihood kernel or a variational fit. We present four numerical examples, one of which is based on a thermal validation challenge problem. The validation EIG can select a different learning experiment from the parameter EIG, and the discrepancy measure and the reference can also change the optimal design. Compared with the posterior estimator, the forward-simulation estimators are more accurate and use fewer model runs, and they recover the exact optimal design in nearly all comparisons."
+  },
+  {
+    "title": "Three-dimensional dust density map of the Milky Way from Gaia DR4 XP reddenings",
+    "url": "http://arxiv.org/abs/2612.46992v1",
+    "arxiv_id": "2612.46992v1",
+    "authors": [
+      "Bingqiu Chen",
+      "Haibo Yuan",
+      "Jian Gao"
+    ],
+    "published": "2026-12-29T17:25:27+00:00",
+    "summary": "The three-dimensional (3D) distribution of interstellar dust is fundamental to studies of star formation, Galactic structure, and the correction of stellar extinction. We use Gaia DR4 parallaxes and XP reddenings to construct a 3D dust density map and study dust structures within 5 kpc of the Sun. We calibrate the Gaia DR4 XP reddenings against LAMOST star-pair measurements, accounting for systematic variations with stellar parameters and apparent magnitude. Using the calibrated reddenings and parallaxes of about 504 million stars, we reconstruct the 3D dust density distribution on a grid extending to 12 kpc from the Sun. We use a multiscale Bayesian model that accounts for uncertainties in both stellar distances and reddenings. Our all-sky maps of dust density and cumulative reddening use a 3.44' angular grid and 512 radial shells centered on the Sun. The first shell spans 0 - 50 pc, and the remaining 511 are logarithmically spaced from 50 pc to 12 kpc. The repository for the maps and query tool is https://nadc.china-vo.org/res/r101967/. Within 5 kpc, dense clouds trace kiloparsec-scale lanes separated by low-density cavities. Our dust density map clearly resolves filamentary structures in nearby molecular clouds. For the 3.05 million stars in the final test sample, stellar reddenings exceed map predictions by a median of only 0.94 mmag. For 2.80 million stars within 1.25 kpc, our map shows the closest agreement with spectroscopic star-pair reddenings among the five maps compared, with a normalized median absolute deviation of only 24 mmag. The all-sky 3D maps, conditional uncertainties, and query interface presented here provide a uniform resource for extinction correction, studies of Galactic dust lanes and spiral arms, and tests of stellar feedback."
+  },
+  {
+    "title": "Safe Policy Improvement Across Projection-Induced Switches",
+    "url": "http://arxiv.org/abs/2612.46989v1",
+    "arxiv_id": "2612.46989v1",
+    "authors": [
+      "Roya Khalili-Amirabadi",
+      "Mohsen Jalaeian-Farimani"
+    ],
+    "published": "2026-12-29T17:21:23+00:00",
+    "summary": "Projection-based safety filters can prevent continuous feasible policies from realizing a frozen policy-improvement target, even when their class contains an optimal controller. We establish separation and perturbation certificates and derive exact uniform defect floors in scalar and coupled linear--quadratic examples with moving safety constraints. Under switch-band, density and branch-extension assumptions, the minimum weighted defect has order $L^{-1}$ for $L$-Lipschitz policies despite a positive uniform floor. For convex constrained linear systems, feasible nodal improvement and interpolation yield a value-error recursion that tracks both old and updated continuations. A minimax extension quantifies the cost of additional stabilizing restrictions. A separate cone-compatible nodal contraction condition guarantees recursive feasibility and input-to-state stability under bounded model uncertainty, disturbances and actuation error. Exact rational certificates and numerical comparisons illustrate the structural obstruction, value transfer and deployment guarantees."
+  },
+  {
+    "title": "Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows",
+    "url": "http://arxiv.org/abs/2612.46950v1",
+    "arxiv_id": "2612.46950v1",
+    "authors": [
+      "Samik Mitra",
+      "Aniket Nath",
+      "Ramananda Santra"
+    ],
+    "published": "2026-12-29T17:01:47+00:00",
+    "summary": "Gas accreting onto a black hole normally passes through a sonic point, or through magnetosonic points if the flow is magnetised. In rotating low-angular-momentum flows, the competition between gravity, pressure and centrifugal support can produce several critical points. Finding their number and location is the first step in constructing transonic accretion solutions. We investigate how machine learning can simplify this step using Bondi accretion and 18,000 semi-analytical sub-Keplerian models in a Kerr effective potential. The intersections of the critical-energy curve with the Bernoulli parameter determine the critical radii, while its gradient distinguishes saddle-type and spiral-type (O-type) points. Among seven classification methods, a multilayer perceptron gives the best results. Predicting the number of critical points first and using separate neural networks to estimate the ordered radii of each family recovers the correct number and character, with every radius within 10 per cent of the direct value, for 99.3 per cent of models in three independent catalogues. A single neural network and the finer classical tabulation reach 97.6 and 97.9 per cent, respectively. Additional calculations guided by classifier uncertainty reduce the classification error from 1.11 to 0.43 per cent, compared with 0.99 per cent for random sampling. After training and calibration, predictions from the multilayer perceptron and Extra Trees guide numerical refinement and require 18--21 times fewer critical-energy evaluations than the adopted direct search on the test samples. This approach can be tested in more expensive transonic and transmagnetosonic accretion calculations."
+  },
+  {
+    "title": "Average Hazard with Survival Weight in Observational Studies: Analytic Variance Estimation under Inverse Probability of Treatment Weighting",
+    "url": "http://arxiv.org/abs/2612.46939v1",
+    "arxiv_id": "2612.46939v1",
+    "authors": [
+      "Hong Xiong",
+      "Xiang Meng",
+      "Jean M Connors",
+      "Deb Schrag",
+      "Hajime Uno"
+    ],
+    "published": "2026-12-29T16:56:37+00:00",
+    "summary": "The average hazard with survival weight (AH) summarizes a time-to-event distribution over a prespecified window $[0,\u03c4]$ and is interpretable as an average person-time incidence rate. In observational studies, AH can be estimated from confounding-adjusted survival curves and reported as group-specific AHs and their contrasts, including the difference (DAH) and ratio (RAH). Despite this appealing interpretation and the feasibility of combining AH with inverse probability of treatment weighting (IPTW), uncertainty quantification for IPTW-based AH analyses has currently relied on the bootstrap, which can be computationally burdensome and inconvenient for routine use. We derive analytic variance estimators for IPTW-based estimators of AH under right censoring. AH is estimated by plugging IPTW-adjusted survival curve estimators into the AH functional, and DAH and RAH are obtained as the difference and ratio of the resulting AH estimates, respectively. Variance estimators for DAH and log RAH are derived using influence function theory and the delta method, accounting for the sampling variability associated with propensity score estimation. In simulations focused on log RAH, the proposed analytic standard errors closely track empirical Monte Carlo variability, with slight undercoverage at smaller sample sizes and improved performance as sample size increased. In the CANVAS preference-cohort application, analytic confidence intervals were narrower than the corresponding bootstrap intervals, and both approaches yielded the same qualitative conclusion for the treatment comparison. These results provide a fast, fully analytic inference procedure for IPTW-based AH analyses, facilitating routine reporting of clinically interpretable hazard-scale summaries for censored time-to-event outcomes."
+  },
+  {
+    "title": "Minimax-Optimal Estimation and Online Inference for Varying-Coefficient Quantile Regression",
+    "url": "http://arxiv.org/abs/2612.46890v1",
+    "arxiv_id": "2612.46890v1",
+    "authors": [
+      "Haojie Dong",
+      "Xiaoqian Zheng",
+      "Xinyuan Song",
+      "Xinghui Wang"
+    ],
+    "published": "2026-12-29T16:24:49+00:00",
+    "summary": "Nonparametric quantile regression has attracted considerable interest and faces new challenges, including the increasing availability of data in a streaming manner. In this paper, we develop a one-pass projected stochastic subgradient descent method for varying-coefficient quantile regression models. The method uses a truncated orthonormal basis expansion to approximate coefficient functions, with the truncation dimension allowed to grow with the sample size. The basis coefficients are updated by stochastic approximation and then projected onto a constraint set to stabilize the online procedure. The method uses only the newly arrived data and the current estimate, and stores neither historical observations nor summary statistics. We establish non-asymptotic bounds on the $L_2$ estimation error and cumulative regret, together with matching minimax lower bounds. We further establish pointwise asymptotic normality of the estimator and a uniform Gaussian approximation to the estimator process. Moreover, we propose an online uncertainty quantification method based on the multiplier bootstrap. We also prove the bootstrap consistency, thereby establishing the asymptotic validity of the proposed online pointwise and simultaneous inference procedures. Simulation studies and a real-data application demonstrate the finite-sample performance and utility of the method."
+  },
+  {
     "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
     "url": "http://arxiv.org/abs/2612.45337v1",
     "arxiv_id": "2612.45337v1",
