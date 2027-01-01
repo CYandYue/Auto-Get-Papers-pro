@@ -1,5 +1,129 @@
 [
   {
+    "title": "Temperature reweighting of complex Langevin trajectories in the one-site Hubbard model",
+    "url": "http://arxiv.org/abs/2612.51142v1",
+    "arxiv_id": "2612.51142v1",
+    "authors": [
+      "Anosh Joseph",
+      "Arpith Kumar",
+      "Akash Singh"
+    ],
+    "published": "2026-12-31T18:50:09+00:00",
+    "summary": "We test whether temperature reweighting improves complex Langevin estimates of density and double occupancy in the one-site repulsive Hubbard model by comparing both observables with their exact thermal values. As the temperature decreases, direct complex Langevin estimates show larger discrepancies. Double occupancy can deviate substantially at chemical potentials where the density remains close to its exact value. We use the measured drift distributions to select $\u03b2_0 U = 0.5$ as the reference and check both observables against their exact values at this temperature. Reweighting to $\u03b2U=5$ and $10$ reproduces the chemical-potential dependence of both observables. At $\u03b2U=10$, it recovers the density plateaus missed by direct complex Langevin. At $\u03b2U = 15$, the uncertainties grow near the occupation steps. At $\u03b2U=20$, reweighting still improves the density on the singly occupied plateau, but phase cancellations near the steps can make the reweighted estimates unreliable."
+  },
+  {
+    "title": "Primordial magnetic fields through the Reheating conductivity gap",
+    "url": "http://arxiv.org/abs/2612.51124v1",
+    "arxiv_id": "2612.51124v1",
+    "authors": [
+      "Arko Bhaumik",
+      "Nilanjandev Bhaumik",
+      "Suddhasattwa Brahma"
+    ],
+    "published": "2026-12-31T18:43:10+00:00",
+    "summary": "The magnetic fields observed on cosmological scales, often explained with inflationary magnetogenesis mechanisms, are one of the most compelling avenues to probe the early universe. On the other hand, predicting observable quantities requires that we also take into account the post-inflationary evolution of the magnetic and electric fields generated during inflation. Working with simple Ratra-type models of magnetogenesis, we show that the uncertainty in the pre-BBN expansion and conductivity histories can shape observable primordial magnetic fields (PMFs) even on scales that later obey flux freezing. We perform exact mode-matching of the gauge field and its time derivative at the end of inflation, modeling the reheating stage with a constant effective equation of state and negligible conductivity. This reveals a scale-dependent redistribution of energy between the electric and magnetic sectors, governed by the non-conformal coupling. In the post-reheating radiation-dominated era, this modified spectrum survives via magnetic flux-freezing, substantially altering the late-time estimate of the observable PMF."
+  },
+  {
+    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "url": "http://arxiv.org/abs/2612.51084v1",
+    "arxiv_id": "2612.51084v1",
+    "authors": [
+      "Zhenyu Wang",
+      "Shahriar Nirjon"
+    ],
+    "published": "2026-12-31T18:28:11+00:00",
+    "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify the range of prompt lengths that favor switching. We further bound the additional latency due to output length prediction errors and characterize when the selected execution strategy remains optimal. To assess the sensitivity of these decisions to throughput uncertainty, we derive a worst-case handoff threshold under bounded variations. Applying this analysis to published measurements across 20 model--device configurations, we find that 19 have a positive handoff threshold under nominal conditions, with 16 retaining a positive threshold under hypothetical throughput variations of $\\pm 5\\%$. We connect these analytical insights to inference techniques including weight representation, compute kernels, memory management, speculative decoding, and scheduling. Comparisons within published studies illustrate the role of numerical precision in processor selection, the influence of kernel design on the benefits of key--value (KV) cache compression, and the ability of chunked prefill to balance first-token and inter-token latency."
+  },
+  {
+    "title": "$\\mathcal{R}(p,q)-$deformed Bose-Einstein and Fermi-Dirac statistics of two quantum gases of spin $\\left(\\frac{1}{2}\\right)$ type: hypergeometric representation, probability distributions and conditional entropies",
+    "url": "http://arxiv.org/abs/2612.51080v1",
+    "arxiv_id": "2612.51080v1",
+    "authors": [
+      "Kaw\u00e8yim Lankpetre",
+      "Isiaka Aremua",
+      "Joseph D\u00e9sir\u00e9 Bukweli Kyemba"
+    ],
+    "published": "2026-12-31T18:26:45+00:00",
+    "summary": "In our previous study of the $\\mathcal{R}(p,q)-$deformed beta functions of the first and second kind, we established their closed forms and the probability laws that they define. In this article, we show that these two functions describe the statistical physics of two quantum gases with equidistant levels. The function of the first kind is the grand partition function of a Bose gas; that of the second kind is the discrete Mellin transform of the inverse of that of a Fermi gas. When the fugacity fluctuates according to the deformed beta laws, one deformed P\u00f3lya urn realizes both gases. The generating functions of the particle numbers are then ${}_{2}\u03c6_{1}$ hypergeometric series with opposite first parameters: the normalization of the fermions is the Chu-Vandermonde summation, that of the bosons the Gauss summation, and conditioning on the fugacity gives Heine's transformation. We compute the laws of prediction and retrodiction, the conditional expectations and covariances, and the uncertainty that remains on the fugacity once all levels have been observed. The fugacity and the particle number form a pair of coupled modes whose partition function is the beta function. A level of the Fermi gas, empty or occupied, has only two states: it is of spin $\\left(\\frac{1}{2}\\right)$ type. Finally, we obtain the conditional and relative Shannon entropies of the two gases, and a deformed entropy that composes like the deformed numbers."
+  },
+  {
+    "title": "Behavioral Model Disagreement for Black-Box Test Input Prioritization of Deep Neural Networks",
+    "url": "http://arxiv.org/abs/2612.51015v1",
+    "arxiv_id": "2612.51015v1",
+    "authors": [
+      "Tiancheng Ma",
+      "Sheikh Md. Mushfiqur Rahman",
+      "Nasir U. Eisty"
+    ],
+    "published": "2026-12-31T17:59:51+00:00",
+    "summary": "Testing deep neural networks (DNNs) with label-only access presents a fundamental challenge: the available supervision comes from the potentially faulty model itself. Existing test input prioritization techniques predominantly rely on model internals or softmax probabilities, limiting their applicability under restricted access. We present LBT, a learning-based testing approach that trains two behavioral models using unlabeled seed inputs and predictions of the model under test (MUT), ranking test inputs by their disagreement with the MUT's predicted label. We evaluate LBT across ten MUTs, five datasets, and 87 candidate sets, including held-out studies on adversarial inputs and natural corruptions. LBT detects significantly more faults than 11 equal-access comparators, although its advantage over the strongest comparator is modest (fault detection rate: 0.891 vs. 0.875 on attacks, 0.864 vs. 0.839 on corruptions). Compared with ten greater-access techniques, LBT performs better on adversarial inputs, particularly gradient-based attacks, but shows no significant advantage over the strongest techniques on natural corruptions, where PRIMA (white-box, using labeled data) performs better. Our analysis reveals that disagreement with the MUT is more informative than uncertainty within the behavioral models. Ground-truth supervision improves fault detection by 0.02-0.03 on average, with larger gains for inaccurate MUTs, revealing the risk of inheriting their errors. Furthermore, effective prioritization does not necessarily imply accurate fault-count estimation. Because we simplified the original approach after examining the held-out results, the final evaluation is post hoc. These findings demonstrate the potential and limitations of learning from a black box's own predictions to guide testing without human-labeled training data."
+  },
+  {
+    "title": "Houston, We Have a Maybe: Reliable And Resource-Aware Uncertainty In Orbit",
+    "url": "http://arxiv.org/abs/2612.51007v1",
+    "arxiv_id": "2612.51007v1",
+    "authors": [
+      "Alexis Apostolakis",
+      "Georgios Athanasiou",
+      "Simon Vellas",
+      "Vasileios Botsos",
+      "Matthias R\u00f6tzer",
+      "Niklas W\u00f6lki",
+      "Pavlos Demetriou",
+      "Ioannis Papoutsis"
+    ],
+    "published": "2026-12-31T17:54:48+00:00",
+    "summary": "Satellites increasingly run deep networks onboard, yet these models cannot tell when their own predictions are wrong. Uncertainty quantification (UQ) can flag such errors, but most methods multiply inference cost, while onboard compute, energy, and processing time are constrained by the mission. We introduce a deployment-oriented framework that evaluates UQ methods jointly on uncertainty quality and measured onboard cost, and retains those that preserve task performance within a mission budget. We apply it to cloud segmentation of thermal infrared imagery from a commercial satellite constellation, comparing eight UQ methods on a Jetson Xavier NX across PyTorch and TensorRT FP32/FP16 backends. Within this framework, we adapt the evidential transformation network (ETN) to dense prediction and find that it gives the best error detection of all methods (AUROC 0.88, against 0.83 for the next best) at less than half the latency of that runner-up. Finally, we demonstrate that selected UQ methods can identify difficult samples for active fine-tuning, with gains over random selection. In our cloud segmentation use case, these include samples with low surface-cloud radiance contrast or from cold regions. Our findings show that trustworthy uncertainty is affordable on flight-class hardware, paving the way for more autonomous and reliable Earth-observation missions."
+  },
+  {
+    "title": "Robust inference for dynamic causal analysis: A Bayesian approach to weak instruments in macroeconomics",
+    "url": "http://arxiv.org/abs/2612.50964v1",
+    "arxiv_id": "2612.50964v1",
+    "authors": [
+      "Domenico Giannone",
+      "Michele Lenza",
+      "Giorgio E. Primiceri"
+    ],
+    "published": "2026-12-31T17:30:44+00:00",
+    "summary": "We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments. Our approach relies on a prior that is agnostic about instrument strength, so that posterior uncertainty appropriately reflects weak identification, a common problem in macroeconomics. We show how to implement this approach in local projections and structural vector autoregressions."
+  },
+  {
+    "title": "Improved $\u039b_b \\to p$ and $\u039b_b \\to \u039b_c$ form factors from lattice QCD and application to $|V_{ub}/V_{cb}|$ and $R(\u039b_c)$",
+    "url": "http://arxiv.org/abs/2612.50954v1",
+    "arxiv_id": "2612.50954v1",
+    "authors": [
+      "Stefan Meinel"
+    ],
+    "published": "2026-12-31T17:27:09+00:00",
+    "summary": "I present new lattice-QCD determinations of the $\u039b_b \\to p$ and $\u039b_b \\to \u039b_c$ vector and axial-vector form factors, based on RBC/UKQCD gauge configurations with 2+1 flavors of domain-wall fermions. Compared to the work published in 2015, the new calculations include three additional ensembles (one with an approximately physical pion mass, one with a finer lattice spacing, and one with another volume) and use only unitary light-quark masses with large $m_\u03c0L$. Further improvements include a more accurate tuning of the charm and bottom anisotropic clover action parameters, the use of model averaging in the correlation-function-ratio fits, and the use of Gopal-Gubernari $z$-expansion parametrizations with dispersive bounds and asymptotic-behavior constraints. From the LHCb measurement of the ratio of partially integrated $\u039b_b \\to p \u03bc^-\\bar\u03bd_\u03bc$ and $\u039b_b \\to \u039b_c \u03bc^-\\bar\u03bd_\u03bc$ decay rates with an updated normalization branching fraction that includes a new BESIII result, I obtain $|V_{ub}/V_{cb}|=0.0905 \\pm 0.0045$, which yields $|V_{ub}|=(3.68\\pm 0.22)\\times 10^{-3}$ when multiplied by the 2026 Particle Data Group average of $|V_{cb}|$. The Standard-Model prediction of the $\u03c4$-vs-$\u03bc$ ratio $R(\u039b_c)$ using the new form factors is $0.3131\\pm0.0085$, which is consistent with the LHCb measurement. The $\u039b_b \\to \u039b_c$ form factors at zero recoil are also compared to the operator-product expansion, and are found to have central values slightly below the sum-rule bounds, while being consistent with saturating them within the uncertainties."
+  },
+  {
+    "title": "CAWSA: Learning Robust Token-Probability Aggregation for Long-Form LLM Uncertainty",
+    "url": "http://arxiv.org/abs/2612.50922v1",
+    "arxiv_id": "2612.50922v1",
+    "authors": [
+      "Gaia Shen",
+      "Lihu Chen",
+      "Joe Stacey"
+    ],
+    "published": "2026-12-31T17:11:31+00:00",
+    "summary": "Robust uncertainty quantification (UQ) for long-form LLM generations remains challenging, as uncertainty signals are spread across many tokens. Unsupervised methods aggregating token probabilities are effective for short-form generations, but degrade on longer outputs, where no fixed aggregation rule works well across tasks and models. Supervised hidden-state probes perform well in-distribution (ID), but degrade quickly when tested out-of-distribution (OOD). To address this, we propose Constrained Activation-Weighted Surprisal Aggregation (CAWSA), an intermediate approach that retains token probabilities as the underlying uncertainty signal, but learns from hidden states how to aggregate them into a robust uncertainty score. We introduce ProbeDriftLong as a comprehensive evaluation framework to test the performance and robustness of CAWSA, including under challenging OOD settings that measure generalisation across question answering, summarisation and factual writing tasks. We find that CAWSA, which learns only the aggregation weights from labels, outperforms all training-free probability-based baselines across three models, both ID and on mean OOD. Moreover, CAWSA can easily be used as the token-probability component of existing hybrid methods, which combine probability-based scores with supervised probes. Combined with a hidden-state probe, it achieves the highest mean OOD performance among the methods we evaluate, improving on the strongest probe baseline by 8% (PRR 0.308 to 0.333)."
+  },
+  {
+    "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+    "url": "http://arxiv.org/abs/2612.50913v1",
+    "arxiv_id": "2612.50913v1",
+    "authors": [
+      "Gaole He",
+      "Yifan Zhang",
+      "Tianle Ren",
+      "Ying Huang",
+      "Brian Y. Lim"
+    ],
+    "published": "2026-12-31T17:06:29+00:00",
+    "summary": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under epistemic uncertainty requires users to mentally simulate how they may unfold and what alternatives might achieve, potentially encouraging deference to imperfect agents. To address this gap, we introduce Forescape (https://github.com/RichardHGL/Forescape_CHI2027), a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making. An empirical study (N=281) compared actions alone with four foresight presentations varying the presence of utility and rationale information. Foresight significantly improved human-agent team performance and reliance calibration, with utility information improving correct override in exploratory analyses. By operationalizing calibrated reliance within agentic workflows, our study informs the design and evaluation of effective oversight in human-agent collaboration."
+  },
+  {
     "title": "Twin Stars at 1.4 $M_\\odot$ from Medium-Dependent Diquark Pairing",
     "url": "http://arxiv.org/abs/2612.49136v1",
     "arxiv_id": "2612.49136v1",
